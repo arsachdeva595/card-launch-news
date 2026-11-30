@@ -1,5 +1,1521 @@
 [
   {
+    "id": "indusind-bank-error404",
+    "cardName": "ERROR404",
+    "issuerName": "IndusInd Bank",
+    "issuerSlug": "indusind-bank",
+    "officialUrl": "https://www.indusind.bank.in/",
+    "productPageUrl": "https://www.indusind.bank.in/in/en/microsites/platinum-aura-edge-goverment-credit-card.html",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:39:56.357Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "ERROR500"
+      },
+      {
+        "type": "added",
+        "text": "ERROR404"
+      },
+      {
+        "type": "added",
+        "text": "Investors"
+      },
+      {
+        "type": "added",
+        "text": "Credit card"
+      },
+      {
+        "type": "added",
+        "text": "OTHERS"
+      },
+      {
+        "type": "added",
+        "text": "Products"
+      },
+      {
+        "type": "added",
+        "text": "Individual Saving Account"
+      },
+      {
+        "type": "added",
+        "text": "Get more out of your savings. Discover endless benefits and privileges with IndusInd."
+      },
+      {
+        "type": "added",
+        "text": "Kickstart your savings journey with zero balances - easy access, no initial deposit required!"
+      },
+      {
+        "type": "added",
+        "text": "Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "Discover the benefits and special banking services available to the Uniformed Personnel"
+      },
+      {
+        "type": "added",
+        "text": "Convenient banking with enhanced benefits to suit the needs of our corporate salary customers"
+      },
+      {
+        "type": "added",
+        "text": "Indus Current Account"
+      },
+      {
+        "type": "added",
+        "text": "Flexible & Feature rich Current accounts designed to boost small & medium Business"
+      },
+      {
+        "type": "added",
+        "text": "Deposit"
+      },
+      {
+        "type": "added",
+        "text": "Secure your money and watch it grow. Flexible tenures and attractive interest rates"
+      },
+      {
+        "type": "added",
+        "text": "Build up your savings through regular, small deposits"
+      },
+      {
+        "type": "added",
+        "text": "Make optimal use of our Locker services to safeguard your valuables"
+      },
+      {
+        "type": "added",
+        "text": "Sweep in / Sweep Out"
+      },
+      {
+        "type": "added",
+        "text": "Make smarter choices when it comes to growing your investments"
+      },
+      {
+        "type": "added",
+        "text": "Senior Citizen Fixed Deposit"
+      },
+      {
+        "type": "added",
+        "text": "Age is no excuse. Exciting benefits and higher interest rates to make your money work harder"
+      },
+      {
+        "type": "added",
+        "text": "Easy and flexible finance options for vehicles, ranging from two wheelers, cars, commercial vehicles, earth movers to farm equipment"
+      },
+      {
+        "type": "added",
+        "text": "Your dream home is now in your budget. Super quick disbursals and attractive interest rates."
+      },
+      {
+        "type": "added",
+        "text": "Expand your business, pay for further education or meet medical needs with a Loan against Property"
+      },
+      {
+        "type": "added",
+        "text": "Put the power of gold to work. Instant financing with minimum documentation"
+      },
+      {
+        "type": "added",
+        "text": "Avail overdraft facility (OD) against your securities while staying invested."
+      },
+      {
+        "type": "added",
+        "text": "Customisable home loan designed for our customers"
+      },
+      {
+        "type": "added",
+        "text": "Enabling farmers to meet their credit needs, instantly Sow the seeds of a brighter future with a loan designed to help farmers"
+      },
+      {
+        "type": "added",
+        "text": "Now nothing can hold back your aspirations. Instant Personal Loans with attractive EMIs"
+      },
+      {
+        "type": "added",
+        "text": "Professional Loans to Doctors"
+      },
+      {
+        "type": "added",
+        "text": "Specially designed to fulfil financial needs of Doctor’s to meet professional and personal goals"
+      },
+      {
+        "type": "added",
+        "text": "Develop your healthcare facility and equip it with the latest technology in the industry"
+      },
+      {
+        "type": "added",
+        "text": "Discover endless benefits and privileges with our range of Credit Cards to suit your needs"
+      },
+      {
+        "type": "added",
+        "text": "Loan on Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Indus Easy Loan is a very convenient and quick option to get ready cash when you need it the most. Indus Easy EMI facility gives you the option to convert your high value credit card purchases into easy and flexible EMIs."
+      },
+      {
+        "type": "added",
+        "text": "A single card that’s double the awesome! Get a credit and debit card in one"
+      },
+      {
+        "type": "added",
+        "text": "Make fast and secure payments on the go, wherever you are, with ease!"
+      },
+      {
+        "type": "added",
+        "text": "Commercial Cards"
+      },
+      {
+        "type": "added",
+        "text": "IndusInd Bank’s Corporate Card is designed to keep the organization’s cost objectives in mind. With this primary objective, our Corporate Cards can monitor & control employee expenses in addition to making re-conciliation hassle free."
+      },
+      {
+        "type": "added",
+        "text": "Convenient access to credit for your business expenses."
+      },
+      {
+        "type": "added",
+        "text": "Carry convenience and security to wherever in the world choose to you go"
+      },
+      {
+        "type": "added",
+        "text": "E-Mandate on Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Easily automate recurring payments."
+      },
+      {
+        "type": "added",
+        "text": "Insurance"
+      },
+      {
+        "type": "added",
+        "text": "My Family & Me"
+      },
+      {
+        "type": "added",
+        "text": "Protect what really matters. Avail of insurance for your whole family"
+      },
+      {
+        "type": "added",
+        "text": "My Business"
+      },
+      {
+        "type": "added",
+        "text": "Whatever your business, whatever its size – we have a solution that fits"
+      },
+      {
+        "type": "added",
+        "text": "Investments"
+      },
+      {
+        "type": "added",
+        "text": "Your Investment Planner"
+      },
+      {
+        "type": "added",
+        "text": "Get smart and plan ahead. Calculate monthly instalments, investments and more"
+      },
+      {
+        "type": "added",
+        "text": "Systematic Investments Calculator"
+      },
+      {
+        "type": "added",
+        "text": "Calculate returns on your monthly SIP investments so you can plan ahead"
+      },
+      {
+        "type": "added",
+        "text": "Comfortably plan for your golden years, today"
+      },
+      {
+        "type": "added",
+        "text": "Investing gets easier when you have a systematic investment plan and a clear direction"
+      },
+      {
+        "type": "added",
+        "text": "Leverage on your savings for golden returns with attractive interest rates"
+      },
+      {
+        "type": "added",
+        "text": "Diversify and customize your investments with the help of your fund manager"
+      },
+      {
+        "type": "added",
+        "text": "Invest in Government Securities"
+      },
+      {
+        "type": "added",
+        "text": "Retail investors can invest in Government bonds and securities directly under RBI Retail Direct Scheme"
+      },
+      {
+        "type": "added",
+        "text": "Maximize your retirement corpus and enjoy your golden years with IndusInd"
+      },
+      {
+        "type": "added",
+        "text": "Guiding you every step of the way as you unlock the potentials of your investments"
+      },
+      {
+        "type": "added",
+        "text": "Payments Products"
+      },
+      {
+        "type": "added",
+        "text": "Avail of the finest selections of debit cards to make payments on the go and online"
+      },
+      {
+        "type": "added",
+        "text": "Why count currency when you can count experiences with a Multi-currency Forex Card"
+      },
+      {
+        "type": "added",
+        "text": "Cruise through toll plazas with FASTag, a cashless, convenient way of paying toll tax"
+      },
+      {
+        "type": "added",
+        "text": "Scan. Pay. Go. Bharat QR is the newest, fastest way to pay!"
+      },
+      {
+        "type": "added",
+        "text": "Secure, fast and reliable payments that are as simple as 1-2-3!"
+      },
+      {
+        "type": "added",
+        "text": "It is a form of digital currency used as a medium of exchange for transactions"
+      },
+      {
+        "type": "added",
+        "text": "Enjoy a faster, seamless transaction experience with UPI"
+      },
+      {
+        "type": "added",
+        "text": "Why count currency when you can count experiences with a Multi-currency Forex Card"
+      },
+      {
+        "type": "added",
+        "text": "Initiate wire transfer from your local bank through their online / offline facility mentioning our correspondent bank details."
+      },
+      {
+        "type": "added",
+        "text": "Send money around the globe, 24/7 at the click of a button"
+      },
+      {
+        "type": "added",
+        "text": "IndusForex-Online Forex Portal"
+      },
+      {
+        "type": "added",
+        "text": "One stop shop for all your Forex needs. Buy Forex Card, Send Money Abroad, Track your Card etc."
+      },
+      {
+        "type": "added",
+        "text": "Fx Retail – Online"
+      },
+      {
+        "type": "added",
+        "text": "An online platform for anonymous, order-based dealing in USDINR (Cash/Tom/Spot)."
+      },
+      {
+        "type": "added",
+        "text": "Let nothing hold you back from forging your path to prosperity"
+      },
+      {
+        "type": "added",
+        "text": "Designed with the best interest of you and your community at heart"
+      },
+      {
+        "type": "added",
+        "text": "Investing in your financial education so you can invest in your future"
+      },
+      {
+        "type": "added",
+        "text": "A friend you can bank on to bring financial services to you, wherever you are"
+      },
+      {
+        "type": "added",
+        "text": "Set up, automate, go! Never remember another bill due date again!"
+      },
+      {
+        "type": "added",
+        "text": "Now pay your vehicle loan and affordable home loan EMIs with ease in just a few clicks."
+      },
+      {
+        "type": "added",
+        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
+      },
+      {
+        "type": "added",
+        "text": "Pay off your EMIs on time with a few simple steps"
+      },
+      {
+        "type": "added",
+        "text": "SecurePay"
+      },
+      {
+        "type": "added",
+        "text": "Pay your insurance premium in a safe and secure manner instantly."
+      },
+      {
+        "type": "added",
+        "text": "It is a form of digital currency used as a medium of exchange for transactions"
+      },
+      {
+        "type": "added",
+        "text": "Set up, automate, go! Never remember another bill due date again!"
+      },
+      {
+        "type": "added",
+        "text": "Don’t worry about remembering due dates anymore. Set up an eMandate and let your EMIs be paid automatically"
+      },
+      {
+        "type": "added",
+        "text": "Payment NEFT / RTGS Facility"
+      },
+      {
+        "type": "added",
+        "text": "Make your Personal Loan/Business Loan account payment from any bank which offers NEFT / RTGS facility on their internet banking."
+      },
+      {
+        "type": "added",
+        "text": "Now pay your Direct Tax, GST, Customs Duty, Central Excise & Service Tax seamlessly through your IndusInd Bank account"
+      },
+      {
+        "type": "added",
+        "text": "Enjoy the freedom of managing your finances anywhere, anytime"
+      },
+      {
+        "type": "added",
+        "text": "We shrank the bank to fit your phone. Access a suite of banking services on the go"
+      },
+      {
+        "type": "added",
+        "text": "IndusAssist – Virtual Assistant"
+      },
+      {
+        "type": "added",
+        "text": "Chat with our Virtual Assistant to get your banking queries answered right away."
+      },
+      {
+        "type": "added",
+        "text": "Banking on WhatsApp"
+      },
+      {
+        "type": "added",
+        "text": "Say “hello” to IndusInd – now on Whatsapp"
+      },
+      {
+        "type": "added",
+        "text": "Video Branch"
+      },
+      {
+        "type": "added",
+        "text": "Bringing your bank to you, when you want it"
+      },
+      {
+        "type": "added",
+        "text": "Verify the integrity of a file or a data transfer"
+      },
+      {
+        "type": "added",
+        "text": "Set Up E-Mandate"
+      },
+      {
+        "type": "added",
+        "text": "Easily automate recurring payments"
+      },
+      {
+        "type": "added",
+        "text": "Google Pay"
+      },
+      {
+        "type": "added",
+        "text": "Make smart, simple and secure digital payments via IndusInd Bank Cards on Google Pay"
+      },
+      {
+        "type": "added",
+        "text": "IndusForex Online Portal"
+      },
+      {
+        "type": "added",
+        "text": "It is your most reliable one stop shop for all your forex needs by IndusInd Bank."
+      },
+      {
+        "type": "added",
+        "text": "Samsung Wallet"
+      },
+      {
+        "type": "added",
+        "text": "A mobile device based payment service"
+      },
+      {
+        "type": "added",
+        "text": "Quick and hassle-free account opening."
+      },
+      {
+        "type": "added",
+        "text": "Social security for citizens"
+      },
+      {
+        "type": "added",
+        "text": "Apply for a Personal Loan to meet your immediate cash needs"
+      },
+      {
+        "type": "added",
+        "text": "Get vehicle loans for bikes, cars, commercial vehicles, tractors and farm equipment with flexible financing options"
+      },
+      {
+        "type": "added",
+        "text": "Open a fixed deposit online and maintain it online, too."
+      },
+      {
+        "type": "added",
+        "text": "Save yourself the paperwork. Invest in mutual funds online"
+      },
+      {
+        "type": "added",
+        "text": "IndiQwik offers you easy insurance at preferential premium in just a few clicks!"
+      },
+      {
+        "type": "added",
+        "text": "Set Up E-Mandate"
+      },
+      {
+        "type": "added",
+        "text": "Easily automate recurring payments"
+      },
+      {
+        "type": "added",
+        "text": "A smart, efficient Forex Card so you enjoy your travels"
+      },
+      {
+        "type": "added",
+        "text": "Your dream home is now in your budget. Super quick disbursals and attractive interest rates."
+      },
+      {
+        "type": "added",
+        "text": "Credit Proposal Tracking System"
+      },
+      {
+        "type": "added",
+        "text": "Discover endless benefits and privileges"
+      },
+      {
+        "type": "added",
+        "text": "Cruise through toll plazas with FASTag, a cashless, convenient way of paying toll tax"
+      },
+      {
+        "type": "added",
+        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
+      },
+      {
+        "type": "added",
+        "text": "Register for Udyam or update your Udyog Aadhaar and avail priority sector lending benefits by as offered by the Government of India."
+      },
+      {
+        "type": "added",
+        "text": "Pre-owned vehicle sales platform. Now bid for your favorite pre-owned cars and two-wheelers, anytime anywhere."
+      },
+      {
+        "type": "added",
+        "text": "Register on Indus EasyWheels completely FREE of cost with just your email ID and phone number"
+      },
+      {
+        "type": "added",
+        "text": "Login to your Indus EasyWheels account"
+      },
+      {
+        "type": "added",
+        "text": "Detailed analysis, industry news and interesting hacks to help expedite your journey to own your pre-owned vehicle"
+      },
+      {
+        "type": "added",
+        "text": "View all LIVE auctions"
+      },
+      {
+        "type": "added",
+        "text": "Search. Bid. Win. Select from our extensive range of pre-owned vehicles"
+      },
+      {
+        "type": "added",
+        "text": "View all vehicles"
+      },
+      {
+        "type": "added",
+        "text": "We offer 360 degree vehicle information, inspection report and much more for you to make the right choice."
+      },
+      {
+        "type": "added",
+        "text": "View and select from our range of pre-owned two-wheeler vehicle options up for bidding"
+      },
+      {
+        "type": "added",
+        "text": "View all Cars"
+      },
+      {
+        "type": "added",
+        "text": "Choose from our range of pre-owned cars vehicle options up for bidding"
+      },
+      {
+        "type": "added",
+        "text": "Have doubts? Here’s a set of frequently asked questions to help you get started."
+      },
+      {
+        "type": "added",
+        "text": "Enjoy our partner services at discounted rates. Explore now!"
+      },
+      {
+        "type": "added",
+        "text": "Help Centre"
+      },
+      {
+        "type": "added",
+        "text": "Link your Aadhaar Card to your Bank Account with ease"
+      },
+      {
+        "type": "added",
+        "text": "Complete your formalities. Here’s everything you need in one place."
+      },
+      {
+        "type": "added",
+        "text": "The most efficient personal banking services by IndusInd Bank"
+      },
+      {
+        "type": "added",
+        "text": "Need help? Simply connect to an IndusInd representative"
+      },
+      {
+        "type": "added",
+        "text": "Find out where your nearest IndusInd Bank is"
+      },
+      {
+        "type": "added",
+        "text": "Issue with your transaction? Let us help you out"
+      },
+      {
+        "type": "added",
+        "text": "Got questions? We have answers! Browse through our FAQs"
+      },
+      {
+        "type": "added",
+        "text": "You make us better. Your opinion matters."
+      },
+      {
+        "type": "added",
+        "text": "Check out our Grievance Redressal Policy."
+      },
+      {
+        "type": "added",
+        "text": "Report the Unauthorized Digital Transactions to National Cyber Frauds Reporting and Management System"
+      },
+      {
+        "type": "added",
+        "text": "Issue with our Services? Let us help you out"
+      },
+      {
+        "type": "added",
+        "text": "Savings Account (up to) 4%*"
+      },
+      {
+        "type": "added",
+        "text": "Fixed Deposit 7.25%*"
+      },
+      {
+        "type": "added",
+        "text": "Products"
+      },
+      {
+        "type": "added",
+        "text": "Products"
+      },
+      {
+        "type": "added",
+        "text": "Individual Saving Account"
+      },
+      {
+        "type": "added",
+        "text": "Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "Indus Current Account"
+      },
+      {
+        "type": "added",
+        "text": "Deposit"
+      },
+      {
+        "type": "added",
+        "text": "Deposit"
+      },
+      {
+        "type": "added",
+        "text": "Sweep in / Sweep Out"
+      },
+      {
+        "type": "added",
+        "text": "Senior Citizen Fixed Deposit"
+      },
+      {
+        "type": "added",
+        "text": "Professional Loans to Doctors"
+      },
+      {
+        "type": "added",
+        "text": "Loan on Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Commercial Cards"
+      },
+      {
+        "type": "added",
+        "text": "E-Mandate on Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Insurance"
+      },
+      {
+        "type": "added",
+        "text": "Insurance"
+      },
+      {
+        "type": "added",
+        "text": "My Family & Me"
+      },
+      {
+        "type": "added",
+        "text": "My Business"
+      },
+      {
+        "type": "added",
+        "text": "Investments"
+      },
+      {
+        "type": "added",
+        "text": "Investments"
+      },
+      {
+        "type": "added",
+        "text": "Your Investment Planner"
+      },
+      {
+        "type": "added",
+        "text": "Systematic Investments Calculator"
+      },
+      {
+        "type": "added",
+        "text": "Invest in Government Securities"
+      },
+      {
+        "type": "added",
+        "text": "Payments Products"
+      },
+      {
+        "type": "added",
+        "text": "Payments Products"
+      },
+      {
+        "type": "added",
+        "text": "IndusForex-Online Forex Portal"
+      },
+      {
+        "type": "added",
+        "text": "Fx Retail – Online"
+      },
+      {
+        "type": "added",
+        "text": "SecurePay"
+      },
+      {
+        "type": "added",
+        "text": "Payment NEFT / RTGS Facility"
+      },
+      {
+        "type": "added",
+        "text": "IndusAssist – Virtual Assistant"
+      },
+      {
+        "type": "added",
+        "text": "Banking on WhatsApp"
+      },
+      {
+        "type": "added",
+        "text": "Video Branch"
+      },
+      {
+        "type": "added",
+        "text": "Set Up E-Mandate"
+      },
+      {
+        "type": "added",
+        "text": "Google Pay"
+      },
+      {
+        "type": "added",
+        "text": "IndusForex Online Portal"
+      },
+      {
+        "type": "added",
+        "text": "Samsung Wallet"
+      },
+      {
+        "type": "added",
+        "text": "Set Up E-Mandate"
+      },
+      {
+        "type": "added",
+        "text": "View all LIVE auctions"
+      },
+      {
+        "type": "added",
+        "text": "View all vehicles"
+      },
+      {
+        "type": "added",
+        "text": "View all Cars"
+      },
+      {
+        "type": "added",
+        "text": "Help Centre"
+      },
+      {
+        "type": "added",
+        "text": "Savings Account (up to) 4%*"
+      },
+      {
+        "type": "added",
+        "text": "Fixed Deposit 7%*"
+      },
+      {
+        "type": "added",
+        "text": "Products"
+      },
+      {
+        "type": "added",
+        "text": "Products"
+      },
+      {
+        "type": "added",
+        "text": "Individual Saving Account"
+      },
+      {
+        "type": "added",
+        "text": "Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "Indus Current Account"
+      },
+      {
+        "type": "ellipsis",
+        "text": "… diff truncated (257 more lines) …"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-tata-neu-infinity-hdfc-bank-credit-card",
+    "cardName": "Tata Neu Infinity HDFC Bank Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:37:13.664Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "FX Services"
+      },
+      {
+        "type": "context",
+        "text": "Empanelled AMCs for Alternate Products"
+      },
+      {
+        "type": "added",
+        "text": "Customer Rights Policy"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 5fc009ec-e42i-40b3-b0ae-e263a925fb11"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: f42c8037-e42i-4d60-956d-04110ef7196a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:28 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:23 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: e013df70-e42i-4982-9bde-656bb42ae33e"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: dfd42ddd-e42i-4855-8ea2-99fec10dcc5b"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:26 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:21 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 93493705-e42i-4c14-9824-ba5a653531f3"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 6cb99be3-e42i-4ca3-a05a-b33c4dca8377"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:24 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:20 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: bd54559b-e42i-4e68-a985-a95eb847c6c0"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: d9ba5654-e42i-4fb2-a6eb-1daa1d0ce3bd"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:25 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:20 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: b5655089-e42i-4ca5-948a-ac8c1503300e"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 714e228c-e42i-417c-9a30-6a32c9d5ffc8"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:27 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:22 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 12c188f3-e42i-45de-b297-4d9a1501fe1b"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 8f5d7862-e42i-4f0b-806c-c7acd782675b"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:21 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:16 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: c6104d4e-e42i-4b5b-bc4e-9e5d48678c32"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 3061c254-e42i-4bc6-adc7-ebbb6d12e237"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:22 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:17 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 7dba38c3-e42i-4f71-b3bf-20bdd3be1744"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: fe80aea5-e42i-4cea-bf74-8590dfe476c8"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:23 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:18 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 1921a456-e42i-4931-9332-c18e90c1aa3a"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 6919a9dd-e42i-4423-a181-06092162a6e7"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:23 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:19 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: c7e94f1f-e42i-44e9-8346-677f64ebf95e"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 820a10bc-e42i-467f-8044-ec71c2c63c88"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:20 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:16 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:36:23.384Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: a76b7d36-e42i-4703-b2d2-4371fb547454"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 37bc7a83-e42i-4a27-a21b-0c8a5a5aa34a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "November 29 2026, 11:58:19 UTC"
+      },
+      {
+        "type": "added",
+        "text": "November 30 2026, 13:36:14 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-business-supreme-visa",
+    "cardName": "Axis Bank Business Supreme Visa",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:35:28.860Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Card Benefits"
+      },
+      {
+        "type": "context",
+        "text": "Terms and Conditions"
+      },
+      {
+        "type": "removed",
+        "text": "A Commercial credit card which is"
+      },
+      {
+        "type": "removed",
+        "text": "easy on your pocket Tailored options basis your needs!"
+      },
+      {
+        "type": "added",
+        "text": "A commercial credit card which is"
+      },
+      {
+        "type": "added",
+        "text": "easy on your pocket"
+      },
+      {
+        "type": "context",
+        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
+      },
+      {
+        "type": "context",
+        "text": "Please click here to view the terms and conditions."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "amex-american-express-platinum-travel-credit-card",
+    "cardName": "American Express® Platinum Travel Credit Card",
+    "issuerName": "American Express (India)",
+    "issuerSlug": "amex",
+    "officialUrl": "https://www.americanexpress.com/en-in/",
+    "productPageUrl": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:34:41.736Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "American Express Platinum Travel Card | Amex Platinum"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "Travel Top Links"
+      },
+      {
+        "type": "context",
+        "text": "Book Travel"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Book International Airline Program"
+      },
+      {
+        "type": "context",
+        "text": "Manage My Bookings"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "Travel Top Links Book Travel"
+      },
+      {
+        "type": "context",
+        "text": "Book Fine Hotels + Resorts"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Manage My Bookings"
+      },
+      {
+        "type": "context",
+        "text": "Travel Services Travel Insurance"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "Book Travel"
+      },
+      {
+        "type": "context",
+        "text": "Book Fine Hotels + Resorts"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Book International Airline Program"
+      },
+      {
+        "type": "context",
+        "text": "Manage My Bookings"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "View all Cards American Express® Platinum Travel Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Welcome Gift 1 of 10,000 Membership Rewards points * redeemable for Platinum Travel Collection"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "amex-american-express-platinum-card",
+    "cardName": "American Express® Platinum Card",
+    "issuerName": "American Express (India)",
+    "issuerSlug": "amex",
+    "officialUrl": "https://www.americanexpress.com/en-in/",
+    "productPageUrl": "https://www.americanexpress.com/in/charge-cards/platinum-card/?linknav=in-amex-cardshop-details-browse-AmericanExpressPlatinum",
+    "status": "Active",
+    "detectedAt": "2026-11-30T13:34:41.734Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Platinum Charge Card| American Express India"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "Travel Top Links"
+      },
+      {
+        "type": "context",
+        "text": "Book Travel"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Book International Airline Program"
+      },
+      {
+        "type": "context",
+        "text": "Manage My Bookings"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "Travel Top Links Book Travel"
+      },
+      {
+        "type": "context",
+        "text": "Book Fine Hotels + Resorts"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Manage My Bookings"
+      },
+      {
+        "type": "context",
+        "text": "Travel Services Travel Insurance"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "Book Travel"
+      },
+      {
+        "type": "context",
+        "text": "Book Fine Hotels + Resorts"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Book International Airline Program"
+      },
+      {
+        "type": "context",
+        "text": "Manage My Bookings"
+      },
+      {
+        "type": "removed",
+        "text": "Activate Card and Create Account"
+      },
+      {
+        "type": "context",
+        "text": "The American Express ®"
+      },
+      {
+        "type": "context",
+        "text": "Platinum Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "hdfc-bank-phonepe-hdfc-bank-ultimo-credit-card",
     "cardName": "PhonePe HDFC Bank Ultimo Credit Card",
     "issuerName": "HDFC Bank",
@@ -64,702 +1580,6 @@
     }
   },
   {
-    "id": "hdfc-bank-tata-neu-infinity-hdfc-bank-credit-card",
-    "cardName": "Tata Neu Infinity HDFC Bank Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:59:42.584Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "FX Services"
-      },
-      {
-        "type": "context",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Rights Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: a6385549-e42i-4dea-a60b-012fd2d77c63"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 5fc009ec-e42i-40b3-b0ae-e263a925fb11"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:11 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:28 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 15ee62b3-e42i-4761-93c4-1d7069795c1c"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: e013df70-e42i-4982-9bde-656bb42ae33e"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:09 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:26 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 0c7626a4-e42i-48b1-8437-ba1d8c6473a8"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 93493705-e42i-4c14-9824-ba5a653531f3"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:07 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:24 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 3e35782d-e42i-4363-b744-ef9fcff6d5fa"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: bd54559b-e42i-4e68-a985-a95eb847c6c0"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:08 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:25 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 475bbd91-e42i-4ef5-8884-faae9fbb29ae"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: b5655089-e42i-4ca5-948a-ac8c1503300e"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:10 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:27 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8344f573-e42i-4715-b0ba-2875a75a8207"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 12c188f3-e42i-45de-b297-4d9a1501fe1b"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:04 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:21 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 780e4ebf-e42i-4678-8967-34819fc21318"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: c6104d4e-e42i-4b5b-bc4e-9e5d48678c32"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:05 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:22 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: f593e25d-e42i-4758-bcdd-99a82212193d"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 7dba38c3-e42i-4f71-b3bf-20bdd3be1744"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:06 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:23 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 696a3056-e42i-46d5-8580-212f6c0e1485"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 1921a456-e42i-4931-9332-c18e90c1aa3a"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:07 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:23 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 35333dd4-e42i-4daf-adc1-4db6afdd0aab"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: c7e94f1f-e42i-44e9-8346-677f64ebf95e"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:03 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:20 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:58:28.211Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 3e50dba5-e42i-4e1a-a287-237d818c46c8"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: a76b7d36-e42i-4703-b2d2-4371fb547454"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 28 2026, 11:44:03 UTC"
-      },
-      {
-        "type": "added",
-        "text": "November 29 2026, 11:58:19 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-business-supreme-visa",
-    "cardName": "Axis Bank Business Supreme Visa",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:55:56.079Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Card Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Terms and Conditions"
-      },
-      {
-        "type": "removed",
-        "text": "A commercial credit card which is"
-      },
-      {
-        "type": "removed",
-        "text": "easy on your pocket"
-      },
-      {
-        "type": "added",
-        "text": "A Commercial credit card which is"
-      },
-      {
-        "type": "added",
-        "text": "easy on your pocket Tailored options basis your needs!"
-      },
-      {
-        "type": "context",
-        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
-      },
-      {
-        "type": "context",
-        "text": "Please click here to view the terms and conditions."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "amex-american-express-platinum-travel-credit-card",
-    "cardName": "American Express® Platinum Travel Credit Card",
-    "issuerName": "American Express (India)",
-    "issuerSlug": "amex",
-    "officialUrl": "https://www.americanexpress.com/en-in/",
-    "productPageUrl": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:55:04.016Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "American Express Platinum Travel Card | Amex Platinum"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "Travel Top Links"
-      },
-      {
-        "type": "context",
-        "text": "Book Travel"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Book International Airline Program"
-      },
-      {
-        "type": "context",
-        "text": "Manage My Bookings"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "Travel Top Links Book Travel"
-      },
-      {
-        "type": "context",
-        "text": "Book Fine Hotels + Resorts"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Manage My Bookings"
-      },
-      {
-        "type": "context",
-        "text": "Travel Services Travel Insurance"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "Book Travel"
-      },
-      {
-        "type": "context",
-        "text": "Book Fine Hotels + Resorts"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Book International Airline Program"
-      },
-      {
-        "type": "context",
-        "text": "Manage My Bookings"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "View all Cards American Express® Platinum Travel Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Welcome Gift 1 of 10,000 Membership Rewards points * redeemable for Platinum Travel Collection"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "amex-american-express-platinum-card",
-    "cardName": "American Express® Platinum Card",
-    "issuerName": "American Express (India)",
-    "issuerSlug": "amex",
-    "officialUrl": "https://www.americanexpress.com/en-in/",
-    "productPageUrl": "https://www.americanexpress.com/in/charge-cards/platinum-card/?linknav=in-amex-cardshop-details-browse-AmericanExpressPlatinum",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:55:04.012Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Platinum Charge Card| American Express India"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "Travel Top Links"
-      },
-      {
-        "type": "context",
-        "text": "Book Travel"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Book International Airline Program"
-      },
-      {
-        "type": "context",
-        "text": "Manage My Bookings"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "Travel Top Links Book Travel"
-      },
-      {
-        "type": "context",
-        "text": "Book Fine Hotels + Resorts"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Manage My Bookings"
-      },
-      {
-        "type": "context",
-        "text": "Travel Services Travel Insurance"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "Book Travel"
-      },
-      {
-        "type": "context",
-        "text": "Book Fine Hotels + Resorts"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Book International Airline Program"
-      },
-      {
-        "type": "context",
-        "text": "Manage My Bookings"
-      },
-      {
-        "type": "added",
-        "text": "Activate Card and Create Account"
-      },
-      {
-        "type": "context",
-        "text": "The American Express ®"
-      },
-      {
-        "type": "context",
-        "text": "Platinum Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "standard-chartered-india-digismart-credit-card",
     "cardName": "DigiSmart Credit Card",
     "issuerName": "Standard Chartered India",
@@ -788,826 +1608,6 @@
       {
         "type": "context",
         "text": "Standard Chartered’s DigiSmart Card, is for online purchases with attractive offers on grocery, dining, travel & more."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "indusind-bank-error404",
-    "cardName": "ERROR404",
-    "issuerName": "IndusInd Bank",
-    "issuerSlug": "indusind-bank",
-    "officialUrl": "https://www.indusind.bank.in/",
-    "productPageUrl": "https://www.indusind.bank.in/in/en/microsites/platinum-aura-edge-goverment-credit-card.html",
-    "status": "Active",
-    "detectedAt": "2026-11-28T11:47:56.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "ERROR404"
-      },
-      {
-        "type": "removed",
-        "text": "Investors"
-      },
-      {
-        "type": "removed",
-        "text": "Credit card"
-      },
-      {
-        "type": "removed",
-        "text": "OTHERS"
-      },
-      {
-        "type": "removed",
-        "text": "Products"
-      },
-      {
-        "type": "removed",
-        "text": "Individual Saving Account"
-      },
-      {
-        "type": "removed",
-        "text": "Get more out of your savings. Discover endless benefits and privileges with IndusInd."
-      },
-      {
-        "type": "removed",
-        "text": "Kickstart your savings journey with zero balances - easy access, no initial deposit required!"
-      },
-      {
-        "type": "removed",
-        "text": "Salary Account"
-      },
-      {
-        "type": "removed",
-        "text": "Discover the benefits and special banking services available to the Uniformed Personnel"
-      },
-      {
-        "type": "removed",
-        "text": "Convenient banking with enhanced benefits to suit the needs of our corporate salary customers"
-      },
-      {
-        "type": "removed",
-        "text": "Indus Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "Flexible & Feature rich Current accounts designed to boost small & medium Business"
-      },
-      {
-        "type": "removed",
-        "text": "Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Secure your money and watch it grow. Flexible tenures and attractive interest rates"
-      },
-      {
-        "type": "removed",
-        "text": "Build up your savings through regular, small deposits"
-      },
-      {
-        "type": "removed",
-        "text": "Make optimal use of our Locker services to safeguard your valuables"
-      },
-      {
-        "type": "removed",
-        "text": "Sweep in / Sweep Out"
-      },
-      {
-        "type": "removed",
-        "text": "Make smarter choices when it comes to growing your investments"
-      },
-      {
-        "type": "removed",
-        "text": "Senior Citizen Fixed Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Age is no excuse. Exciting benefits and higher interest rates to make your money work harder"
-      },
-      {
-        "type": "removed",
-        "text": "Easy and flexible finance options for vehicles, ranging from two wheelers, cars, commercial vehicles, earth movers to farm equipment"
-      },
-      {
-        "type": "removed",
-        "text": "Your dream home is now in your budget. Super quick disbursals and attractive interest rates."
-      },
-      {
-        "type": "removed",
-        "text": "Expand your business, pay for further education or meet medical needs with a Loan against Property"
-      },
-      {
-        "type": "removed",
-        "text": "Put the power of gold to work. Instant financing with minimum documentation"
-      },
-      {
-        "type": "removed",
-        "text": "Avail overdraft facility (OD) against your securities while staying invested."
-      },
-      {
-        "type": "removed",
-        "text": "Customisable home loan designed for our customers"
-      },
-      {
-        "type": "removed",
-        "text": "Enabling farmers to meet their credit needs, instantly Sow the seeds of a brighter future with a loan designed to help farmers"
-      },
-      {
-        "type": "removed",
-        "text": "Now nothing can hold back your aspirations. Instant Personal Loans with attractive EMIs"
-      },
-      {
-        "type": "removed",
-        "text": "Professional Loans to Doctors"
-      },
-      {
-        "type": "removed",
-        "text": "Specially designed to fulfil financial needs of Doctor’s to meet professional and personal goals"
-      },
-      {
-        "type": "removed",
-        "text": "Develop your healthcare facility and equip it with the latest technology in the industry"
-      },
-      {
-        "type": "removed",
-        "text": "Discover endless benefits and privileges with our range of Credit Cards to suit your needs"
-      },
-      {
-        "type": "removed",
-        "text": "Loan on Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Indus Easy Loan is a very convenient and quick option to get ready cash when you need it the most. Indus Easy EMI facility gives you the option to convert your high value credit card purchases into easy and flexible EMIs."
-      },
-      {
-        "type": "removed",
-        "text": "A single card that’s double the awesome! Get a credit and debit card in one"
-      },
-      {
-        "type": "removed",
-        "text": "Make fast and secure payments on the go, wherever you are, with ease!"
-      },
-      {
-        "type": "removed",
-        "text": "Commercial Cards"
-      },
-      {
-        "type": "removed",
-        "text": "IndusInd Bank’s Corporate Card is designed to keep the organization’s cost objectives in mind. With this primary objective, our Corporate Cards can monitor & control employee expenses in addition to making re-conciliation hassle free."
-      },
-      {
-        "type": "removed",
-        "text": "Convenient access to credit for your business expenses."
-      },
-      {
-        "type": "removed",
-        "text": "Carry convenience and security to wherever in the world choose to you go"
-      },
-      {
-        "type": "removed",
-        "text": "E-Mandate on Debit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Easily automate recurring payments."
-      },
-      {
-        "type": "removed",
-        "text": "Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "My Family & Me"
-      },
-      {
-        "type": "removed",
-        "text": "Protect what really matters. Avail of insurance for your whole family"
-      },
-      {
-        "type": "removed",
-        "text": "My Business"
-      },
-      {
-        "type": "removed",
-        "text": "Whatever your business, whatever its size – we have a solution that fits"
-      },
-      {
-        "type": "removed",
-        "text": "Investments"
-      },
-      {
-        "type": "removed",
-        "text": "Your Investment Planner"
-      },
-      {
-        "type": "removed",
-        "text": "Get smart and plan ahead. Calculate monthly instalments, investments and more"
-      },
-      {
-        "type": "removed",
-        "text": "Systematic Investments Calculator"
-      },
-      {
-        "type": "removed",
-        "text": "Calculate returns on your monthly SIP investments so you can plan ahead"
-      },
-      {
-        "type": "removed",
-        "text": "Comfortably plan for your golden years, today"
-      },
-      {
-        "type": "removed",
-        "text": "Investing gets easier when you have a systematic investment plan and a clear direction"
-      },
-      {
-        "type": "removed",
-        "text": "Leverage on your savings for golden returns with attractive interest rates"
-      },
-      {
-        "type": "removed",
-        "text": "Diversify and customize your investments with the help of your fund manager"
-      },
-      {
-        "type": "removed",
-        "text": "Invest in Government Securities"
-      },
-      {
-        "type": "removed",
-        "text": "Retail investors can invest in Government bonds and securities directly under RBI Retail Direct Scheme"
-      },
-      {
-        "type": "removed",
-        "text": "Maximize your retirement corpus and enjoy your golden years with IndusInd"
-      },
-      {
-        "type": "removed",
-        "text": "Guiding you every step of the way as you unlock the potentials of your investments"
-      },
-      {
-        "type": "removed",
-        "text": "Payments Products"
-      },
-      {
-        "type": "removed",
-        "text": "Avail of the finest selections of debit cards to make payments on the go and online"
-      },
-      {
-        "type": "removed",
-        "text": "Why count currency when you can count experiences with a Multi-currency Forex Card"
-      },
-      {
-        "type": "removed",
-        "text": "Cruise through toll plazas with FASTag, a cashless, convenient way of paying toll tax"
-      },
-      {
-        "type": "removed",
-        "text": "Scan. Pay. Go. Bharat QR is the newest, fastest way to pay!"
-      },
-      {
-        "type": "removed",
-        "text": "Secure, fast and reliable payments that are as simple as 1-2-3!"
-      },
-      {
-        "type": "removed",
-        "text": "It is a form of digital currency used as a medium of exchange for transactions"
-      },
-      {
-        "type": "removed",
-        "text": "Enjoy a faster, seamless transaction experience with UPI"
-      },
-      {
-        "type": "removed",
-        "text": "Why count currency when you can count experiences with a Multi-currency Forex Card"
-      },
-      {
-        "type": "removed",
-        "text": "Initiate wire transfer from your local bank through their online / offline facility mentioning our correspondent bank details."
-      },
-      {
-        "type": "removed",
-        "text": "Send money around the globe, 24/7 at the click of a button"
-      },
-      {
-        "type": "removed",
-        "text": "IndusForex-Online Forex Portal"
-      },
-      {
-        "type": "removed",
-        "text": "One stop shop for all your Forex needs. Buy Forex Card, Send Money Abroad, Track your Card etc."
-      },
-      {
-        "type": "removed",
-        "text": "Fx Retail – Online"
-      },
-      {
-        "type": "removed",
-        "text": "An online platform for anonymous, order-based dealing in USDINR (Cash/Tom/Spot)."
-      },
-      {
-        "type": "removed",
-        "text": "Let nothing hold you back from forging your path to prosperity"
-      },
-      {
-        "type": "removed",
-        "text": "Designed with the best interest of you and your community at heart"
-      },
-      {
-        "type": "removed",
-        "text": "Investing in your financial education so you can invest in your future"
-      },
-      {
-        "type": "removed",
-        "text": "A friend you can bank on to bring financial services to you, wherever you are"
-      },
-      {
-        "type": "removed",
-        "text": "Set up, automate, go! Never remember another bill due date again!"
-      },
-      {
-        "type": "removed",
-        "text": "Now pay your vehicle loan and affordable home loan EMIs with ease in just a few clicks."
-      },
-      {
-        "type": "removed",
-        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
-      },
-      {
-        "type": "removed",
-        "text": "Pay off your EMIs on time with a few simple steps"
-      },
-      {
-        "type": "removed",
-        "text": "SecurePay"
-      },
-      {
-        "type": "removed",
-        "text": "Pay your insurance premium in a safe and secure manner instantly."
-      },
-      {
-        "type": "removed",
-        "text": "It is a form of digital currency used as a medium of exchange for transactions"
-      },
-      {
-        "type": "removed",
-        "text": "Set up, automate, go! Never remember another bill due date again!"
-      },
-      {
-        "type": "removed",
-        "text": "Don’t worry about remembering due dates anymore. Set up an eMandate and let your EMIs be paid automatically"
-      },
-      {
-        "type": "removed",
-        "text": "Payment NEFT / RTGS Facility"
-      },
-      {
-        "type": "removed",
-        "text": "Make your Personal Loan/Business Loan account payment from any bank which offers NEFT / RTGS facility on their internet banking."
-      },
-      {
-        "type": "removed",
-        "text": "Now pay your Direct Tax, GST, Customs Duty, Central Excise & Service Tax seamlessly through your IndusInd Bank account"
-      },
-      {
-        "type": "removed",
-        "text": "Enjoy the freedom of managing your finances anywhere, anytime"
-      },
-      {
-        "type": "removed",
-        "text": "We shrank the bank to fit your phone. Access a suite of banking services on the go"
-      },
-      {
-        "type": "removed",
-        "text": "IndusAssist – Virtual Assistant"
-      },
-      {
-        "type": "removed",
-        "text": "Chat with our Virtual Assistant to get your banking queries answered right away."
-      },
-      {
-        "type": "removed",
-        "text": "Banking on WhatsApp"
-      },
-      {
-        "type": "removed",
-        "text": "Say “hello” to IndusInd – now on Whatsapp"
-      },
-      {
-        "type": "removed",
-        "text": "Video Branch"
-      },
-      {
-        "type": "removed",
-        "text": "Bringing your bank to you, when you want it"
-      },
-      {
-        "type": "removed",
-        "text": "Verify the integrity of a file or a data transfer"
-      },
-      {
-        "type": "removed",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "removed",
-        "text": "Easily automate recurring payments"
-      },
-      {
-        "type": "removed",
-        "text": "Google Pay"
-      },
-      {
-        "type": "removed",
-        "text": "Make smart, simple and secure digital payments via IndusInd Bank Cards on Google Pay"
-      },
-      {
-        "type": "removed",
-        "text": "IndusForex Online Portal"
-      },
-      {
-        "type": "removed",
-        "text": "It is your most reliable one stop shop for all your forex needs by IndusInd Bank."
-      },
-      {
-        "type": "removed",
-        "text": "Samsung Wallet"
-      },
-      {
-        "type": "removed",
-        "text": "A mobile device based payment service"
-      },
-      {
-        "type": "removed",
-        "text": "Quick and hassle-free account opening."
-      },
-      {
-        "type": "removed",
-        "text": "Social security for citizens"
-      },
-      {
-        "type": "removed",
-        "text": "Apply for a Personal Loan to meet your immediate cash needs"
-      },
-      {
-        "type": "removed",
-        "text": "Get vehicle loans for bikes, cars, commercial vehicles, tractors and farm equipment with flexible financing options"
-      },
-      {
-        "type": "removed",
-        "text": "Open a fixed deposit online and maintain it online, too."
-      },
-      {
-        "type": "removed",
-        "text": "Save yourself the paperwork. Invest in mutual funds online"
-      },
-      {
-        "type": "removed",
-        "text": "IndiQwik offers you easy insurance at preferential premium in just a few clicks!"
-      },
-      {
-        "type": "removed",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "removed",
-        "text": "Easily automate recurring payments"
-      },
-      {
-        "type": "removed",
-        "text": "A smart, efficient Forex Card so you enjoy your travels"
-      },
-      {
-        "type": "removed",
-        "text": "Your dream home is now in your budget. Super quick disbursals and attractive interest rates."
-      },
-      {
-        "type": "removed",
-        "text": "Credit Proposal Tracking System"
-      },
-      {
-        "type": "removed",
-        "text": "Discover endless benefits and privileges"
-      },
-      {
-        "type": "removed",
-        "text": "Cruise through toll plazas with FASTag, a cashless, convenient way of paying toll tax"
-      },
-      {
-        "type": "removed",
-        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
-      },
-      {
-        "type": "removed",
-        "text": "Register for Udyam or update your Udyog Aadhaar and avail priority sector lending benefits by as offered by the Government of India."
-      },
-      {
-        "type": "removed",
-        "text": "Pre-owned vehicle sales platform. Now bid for your favorite pre-owned cars and two-wheelers, anytime anywhere."
-      },
-      {
-        "type": "removed",
-        "text": "Register on Indus EasyWheels completely FREE of cost with just your email ID and phone number"
-      },
-      {
-        "type": "removed",
-        "text": "Login to your Indus EasyWheels account"
-      },
-      {
-        "type": "removed",
-        "text": "Detailed analysis, industry news and interesting hacks to help expedite your journey to own your pre-owned vehicle"
-      },
-      {
-        "type": "removed",
-        "text": "View all LIVE auctions"
-      },
-      {
-        "type": "removed",
-        "text": "Search. Bid. Win. Select from our extensive range of pre-owned vehicles"
-      },
-      {
-        "type": "removed",
-        "text": "View all vehicles"
-      },
-      {
-        "type": "removed",
-        "text": "We offer 360 degree vehicle information, inspection report and much more for you to make the right choice."
-      },
-      {
-        "type": "removed",
-        "text": "View and select from our range of pre-owned two-wheeler vehicle options up for bidding"
-      },
-      {
-        "type": "removed",
-        "text": "View all Cars"
-      },
-      {
-        "type": "removed",
-        "text": "Choose from our range of pre-owned cars vehicle options up for bidding"
-      },
-      {
-        "type": "removed",
-        "text": "Have doubts? Here’s a set of frequently asked questions to help you get started."
-      },
-      {
-        "type": "removed",
-        "text": "Enjoy our partner services at discounted rates. Explore now!"
-      },
-      {
-        "type": "removed",
-        "text": "Help Centre"
-      },
-      {
-        "type": "removed",
-        "text": "Link your Aadhaar Card to your Bank Account with ease"
-      },
-      {
-        "type": "removed",
-        "text": "Complete your formalities. Here’s everything you need in one place."
-      },
-      {
-        "type": "removed",
-        "text": "The most efficient personal banking services by IndusInd Bank"
-      },
-      {
-        "type": "removed",
-        "text": "Need help? Simply connect to an IndusInd representative"
-      },
-      {
-        "type": "removed",
-        "text": "Find out where your nearest IndusInd Bank is"
-      },
-      {
-        "type": "removed",
-        "text": "Issue with your transaction? Let us help you out"
-      },
-      {
-        "type": "removed",
-        "text": "Got questions? We have answers! Browse through our FAQs"
-      },
-      {
-        "type": "removed",
-        "text": "You make us better. Your opinion matters."
-      },
-      {
-        "type": "removed",
-        "text": "Check out our Grievance Redressal Policy."
-      },
-      {
-        "type": "removed",
-        "text": "Report the Unauthorized Digital Transactions to National Cyber Frauds Reporting and Management System"
-      },
-      {
-        "type": "removed",
-        "text": "Issue with our Services? Let us help you out"
-      },
-      {
-        "type": "removed",
-        "text": "Savings Account (up to) 4%*"
-      },
-      {
-        "type": "removed",
-        "text": "Fixed Deposit 7.25%*"
-      },
-      {
-        "type": "removed",
-        "text": "Products"
-      },
-      {
-        "type": "removed",
-        "text": "Products"
-      },
-      {
-        "type": "removed",
-        "text": "Individual Saving Account"
-      },
-      {
-        "type": "removed",
-        "text": "Salary Account"
-      },
-      {
-        "type": "removed",
-        "text": "Indus Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Sweep in / Sweep Out"
-      },
-      {
-        "type": "removed",
-        "text": "Senior Citizen Fixed Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Professional Loans to Doctors"
-      },
-      {
-        "type": "removed",
-        "text": "Loan on Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Commercial Cards"
-      },
-      {
-        "type": "removed",
-        "text": "E-Mandate on Debit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "My Family & Me"
-      },
-      {
-        "type": "removed",
-        "text": "My Business"
-      },
-      {
-        "type": "removed",
-        "text": "Investments"
-      },
-      {
-        "type": "removed",
-        "text": "Investments"
-      },
-      {
-        "type": "removed",
-        "text": "Your Investment Planner"
-      },
-      {
-        "type": "removed",
-        "text": "Systematic Investments Calculator"
-      },
-      {
-        "type": "removed",
-        "text": "Invest in Government Securities"
-      },
-      {
-        "type": "removed",
-        "text": "Payments Products"
-      },
-      {
-        "type": "removed",
-        "text": "Payments Products"
-      },
-      {
-        "type": "removed",
-        "text": "IndusForex-Online Forex Portal"
-      },
-      {
-        "type": "removed",
-        "text": "Fx Retail – Online"
-      },
-      {
-        "type": "removed",
-        "text": "SecurePay"
-      },
-      {
-        "type": "removed",
-        "text": "Payment NEFT / RTGS Facility"
-      },
-      {
-        "type": "removed",
-        "text": "IndusAssist – Virtual Assistant"
-      },
-      {
-        "type": "removed",
-        "text": "Banking on WhatsApp"
-      },
-      {
-        "type": "removed",
-        "text": "Video Branch"
-      },
-      {
-        "type": "removed",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "removed",
-        "text": "Google Pay"
-      },
-      {
-        "type": "removed",
-        "text": "IndusForex Online Portal"
-      },
-      {
-        "type": "removed",
-        "text": "Samsung Wallet"
-      },
-      {
-        "type": "removed",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "removed",
-        "text": "View all LIVE auctions"
-      },
-      {
-        "type": "removed",
-        "text": "View all vehicles"
-      },
-      {
-        "type": "removed",
-        "text": "View all Cars"
-      },
-      {
-        "type": "removed",
-        "text": "Help Centre"
-      },
-      {
-        "type": "removed",
-        "text": "Savings Account (up to) 4%*"
-      },
-      {
-        "type": "removed",
-        "text": "Fixed Deposit 7%*"
-      },
-      {
-        "type": "removed",
-        "text": "Products"
-      },
-      {
-        "type": "removed",
-        "text": "Products"
-      },
-      {
-        "type": "removed",
-        "text": "Individual Saving Account"
-      },
-      {
-        "type": "removed",
-        "text": "Salary Account"
-      },
-      {
-        "type": "removed",
-        "text": "Indus Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "Deposit"
-      },
-      {
-        "type": "ellipsis",
-        "text": "… diff truncated (257 more lines) …"
       }
     ],
     "community": {

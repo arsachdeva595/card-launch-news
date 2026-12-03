@@ -7,31 +7,1115 @@
     "officialUrl": "https://www.rbl.bank.in/",
     "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/nova-credit-card",
     "status": "Active",
-    "detectedAt": "2026-12-01T21:12:12.044Z",
+    "detectedAt": "2026-12-03T02:24:09.780Z",
     "diffHunks": [
       {
-        "type": "context",
-        "text": "Every purchase becomes an opportunity to indulge, turning everyday transactions into moments of reward. Earn 4 Reward Points for every INR 200 spent on purchases anywhere."
-      },
-      {
-        "type": "context",
-        "text": "With a powerful 1 Reward Point = INR 1 redemption value, indulge in luxury handbags, unforgettable getaways, and exquisite Jewellery."
-      },
-      {
         "type": "removed",
-        "text": "Exclusions: Fuel & Auto, Education, Utilities, Insurance, Quasi-Cash, Real Estate/Rental, Wallet/Service Providers,Government Services, Contracted Services, Cash, Miscellaneous, Bills2Pay, EMI."
+        "text": "Nova Credit Card | RBL Bank"
       },
       {
         "type": "added",
-        "text": "Exclusions: Fuel & Auto, Education, Insurance, Quasi-Cash, Wallet/Service Providers, Government Services, Contracted Services, Cash, Miscellaneous, EMI."
+        "text": "RBL Nova Credit Card – Benefits, Lounge Access, Fees & Apply"
       },
       {
         "type": "context",
-        "text": "a rewarding start to a remarkable journey"
+        "text": "NOVATM Credit Card"
       },
       {
         "type": "context",
-        "text": "Every journey feels different when it starts with something special."
+        "text": "STEP INTO A WORLD THAT GETS YOU."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "rbl-bank-lumi-re-credit-card",
+    "cardName": "Lumière Credit Card",
+    "issuerName": "RBL Bank",
+    "issuerSlug": "rbl-bank",
+    "officialUrl": "https://www.rbl.bank.in/",
+    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/lumiere-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:24:09.780Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Lumière Credit Card | RBL Bank"
+      },
+      {
+        "type": "added",
+        "text": "RBL Lumière Metal Credit Card – Benefits, Fees & Eligibility"
+      },
+      {
+        "type": "context",
+        "text": "LUMIÈRETM Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "A WORLD ONLY A FEW WILL EVER EXPERIENCE"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "rbl-bank-rbl-bank-shoppers-stop-black-credit-card",
+    "cardName": "RBL Bank Shoppers Stop Black Credit Card",
+    "issuerName": "RBL Bank",
+    "issuerSlug": "rbl-bank",
+    "officialUrl": "https://www.rbl.bank.in/",
+    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-shoppers-stop-black-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:24:09.780Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "RBL Bank Shoppers Stop Black Credit Card – Benefits & Apply Online"
+      },
+      {
+        "type": "added",
+        "text": "RBL Shoppers Stop Black Credit Card: Benefits & Apply Online"
+      },
+      {
+        "type": "context",
+        "text": "RBL Bank Shoppers Stop Black Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "RBL Bank Shoppers Stop Black Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "rbl-bank-lumiere-credit-card",
+    "cardName": "Lumiere Credit Card",
+    "issuerName": "RBL Bank",
+    "issuerSlug": "rbl-bank",
+    "officialUrl": "https://www.rbl.bank.in/",
+    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/lumiere-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:24:09.779Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Lumière Credit Card | RBL Bank"
+      },
+      {
+        "type": "added",
+        "text": "RBL Lumière Metal Credit Card – Benefits, Fees & Eligibility"
+      },
+      {
+        "type": "context",
+        "text": "LUMIÈRETM Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "A WORLD ONLY A FEW WILL EVER EXPERIENCE"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "kotak-mahindra-bank-811-dream-different-credit-card",
+    "cardName": "811 Dream Different Credit Card",
+    "issuerName": "Kotak Mahindra Bank",
+    "issuerSlug": "kotak-mahindra-bank",
+    "officialUrl": "https://www.kotak.bank.in/",
+    "productPageUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/811-dream-different-credit-card.html",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:19:44.976Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "The joining fee for the Dream Different Credit Card w.e.f. 1st Sept 2026 is ₹ 500 (incl. GST). There is no annual fee."
+      },
+      {
+        "type": "context",
+        "text": "How much do I need to spend to earn cashback?"
+      },
+      {
+        "type": "removed",
+        "text": "Spend ₹15,000 or more in a billing cycle to be eligible for 2% cashback on spends made during that billing cycle. The maximum cashback per billing cycle is ₹500, including a maximum UPI cashback of ₹200 per billing cycle. The maximum cashback per transaction is ₹100."
+      },
+      {
+        "type": "added",
+        "text": "Spend ₹10,000 or more in a billing cycle to be eligible for 2% cashback on spends made during that billing cycle. The maximum cashback per billing cycle is ₹500, including a maximum UPI cashback of ₹200 per billing cycle. The maximum cashback per transaction is ₹100."
+      },
+      {
+        "type": "context",
+        "text": "How do I claim my cashback?"
+      },
+      {
+        "type": "context",
+        "text": "You can claim your cashback by 15th of every month via Kotak811 App for your statement generated in previous month. Unredeemed cashback shall expire if not redeemed within 30 days from the date it is made available for redemption. Eligibility for cashback is subject to the cardholder having paid the minimum amount due."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "indusind-bank-cred-indusind-bank-rupay-credit-card",
+    "cardName": "CRED IndusInd Bank RuPay Credit Card",
+    "issuerName": "IndusInd Bank",
+    "issuerSlug": "indusind-bank",
+    "officialUrl": "https://www.indusind.bank.in/",
+    "productPageUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/CRED-IndusInd-Bank-ruPay-credit-card.html",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:19:08.137Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "CRED IndusInd Bank RuPay Credit card"
+      },
+      {
+        "type": "removed",
+        "text": "it pays to be you."
+      },
+      {
+        "type": "added",
+        "text": "It pays to be you"
+      },
+      {
+        "type": "context",
+        "text": "Cred IndusInd Bank RuPay Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "CRED IndusInd Bank RuPay Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-pm-svanidhi-rupay-credit-card",
+    "cardName": "PM SVANidhi RuPay Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/pm-svanidhi-rupay-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:18:05.113Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "PM SVANidhi RuPay Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Fees and Chargs"
+      },
+      {
+        "type": "added",
+        "text": "best for"
+      },
+      {
+        "type": "added",
+        "text": "benefit"
+      },
+      {
+        "type": "added",
+        "text": "charges"
+      },
+      {
+        "type": "context",
+        "text": "ICICI Bank Parakram Select Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "ICICI Bank Parakram Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-manchester-united-platinum-credit-card",
+    "cardName": "Manchester United Platinum Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/manchester-platinum-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:18:05.109Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Domestic lounge access with your Debit Card"
+      },
+      {
+        "type": "context",
+        "text": "Preferential offerings on Demat and Loan processing fees"
+      },
+      {
+        "type": "removed",
+        "text": "Preferential offerings on Loans: Extend benefits to your family members"
+      },
+      {
+        "type": "added",
+        "text": "Extend benefits to your family members"
+      },
+      {
+        "type": "context",
+        "text": "Private Banking & Family Office"
+      },
+      {
+        "type": "context",
+        "text": "Relationship team for your financial needs"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-manchester-united-signature-credit-card",
+    "cardName": "Manchester United Signature Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/manchester-signature-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:18:05.109Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Domestic lounge access with your Debit Card"
+      },
+      {
+        "type": "context",
+        "text": "Preferential offerings on Demat and Loan processing fees"
+      },
+      {
+        "type": "removed",
+        "text": "Preferential offerings on Loans: Extend benefits to your family members"
+      },
+      {
+        "type": "added",
+        "text": "Extend benefits to your family members"
+      },
+      {
+        "type": "context",
+        "text": "Private Banking & Family Office"
+      },
+      {
+        "type": "context",
+        "text": "Relationship team for your financial needs"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
+    "cardName": "PhonePe HDFC Bank Uno Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:16:51.000Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Capital Gains Accounts Scheme (CGAS)"
+      },
+      {
+        "type": "context",
+        "text": "Reinvest gains without losing tax exemption"
+      },
+      {
+        "type": "removed",
+        "text": "Used Car Loan"
+      },
+      {
+        "type": "removed",
+        "text": "Used Car Loan"
+      },
+      {
+        "type": "context",
+        "text": "Bajaj General Health Guard - Family Floater"
+      },
+      {
+        "type": "context",
+        "text": "Bajaj General Health Guard - Individual"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Proceed"
+      },
+      {
+        "type": "context",
+        "text": "FX Services"
+      },
+      {
+        "type": "removed",
+        "text": "Empanelled AMCs for Alternate Products"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: fd8bfe00-e42i-4aa1-bfcc-fdeeebbb5874"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 5e9ec123-e42i-4c51-9fde-d1ec117dc008"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:54 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:51 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 63d660fd-e42i-4faa-8efb-52bc52a69541"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 31041a6a-e42i-4b80-8e08-0360222d990b"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:53 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:50 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: c0100a5f-e42i-43f8-b44e-ee192f5994e7"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 6e6ac593-e42i-401f-a24c-43227e3258ae"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:51 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:48 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 4d238346-e42i-4f1e-917f-94b449fa4812"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 69d7f95f-e42i-489a-b9fd-a06ed302b5ed"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:52 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:49 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: afe77a47-e42i-42ce-a4c2-90007800d956"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 95412d08-e42i-4b1d-975a-c38ec69eed2a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:54 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:51 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 0f96b92b-e42i-43b9-a369-74f22762dde8"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: a9d60080-e42i-44f9-90d8-452d78d804f8"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:48 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:45 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 9b1fe9c0-e42i-4e00-aa3c-b8485c127eb4"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: ce41a338-e42i-4a9e-951e-b1b299673d3a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:49 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:46 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d148748a-e42i-41cb-8972-c562f9909771"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: b16b5589-e42i-4805-880a-4daeb76645c4"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:50 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:47 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: bff3ab5a-e42i-41d5-907f-610a3fc77303"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 880c689b-e42i-4ae6-8a60-0e63c418e41a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:50 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:47 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.834Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d80bef4a-e42i-4f1a-bb5f-5b9be52f346b"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 8c2b49ae-e42i-4d55-9e86-3d8645272731"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:47 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:44 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:15:51.833Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 0850785d-e42i-405f-83f7-c7c89982b99a"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 2c31635e-e42i-4659-836e-6ce22e454200"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 01 2026, 21:03:46 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 03 2026, 02:15:43 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-travel-credit-card",
+    "cardName": "Travel Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/travel-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:13:11.158Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Buy one get one offer on movie tickets booked via District app. Up to ₹250 off, valid once a month"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "A Travel Credit Card focuses on rewarding travel spending while offering convenience, safety, and global usability. These features are especially valuable for frequent flyers and international travellers."
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "Your Axis Credit Card awaits you!"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-dining-credit-card",
+    "cardName": "Dining Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/dining-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:13:11.158Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Axis Bank REWARDS Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "context",
+        "text": "FLIPKART AXIS BANK Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "Your Axis Credit Card awaits you!"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-lic-axis-bank-signature-credit-card",
+    "cardName": "LIC Axis Bank Signature Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:13:11.152Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "context",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "removed",
+        "text": "Joining Fee: ₹0"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-pride-signature-credit-card",
+    "cardName": "Axis Bank Pride Signature Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:13:11.144Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Annual fee waiver on spends of ₹50,000 in preceding card anniversary year"
+      },
+      {
+        "type": "context",
+        "text": "Joining Fee: ₹350"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "context",
+        "text": "Food & Dining"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-my-zone-easy-credit-card",
+    "cardName": "Axis Bank MY Zone Easy Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/my-zone-easy-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-03T02:13:11.140Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Annual fee waiver on spends of ₹50,000 in preceding card anniversary year"
+      },
+      {
+        "type": "context",
+        "text": "Joining Fee: ₹350"
+      },
+      {
+        "type": "removed",
+        "text": "Annual Fee: ₹0"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "context",
+        "text": "Food & Dining"
       }
     ],
     "community": {
@@ -396,866 +1480,6 @@
     }
   },
   {
-    "id": "indusind-bank-cred-indusind-bank-rupay-credit-card",
-    "cardName": "CRED IndusInd Bank RuPay Credit Card",
-    "issuerName": "IndusInd Bank",
-    "issuerSlug": "indusind-bank",
-    "officialUrl": "https://www.indusind.bank.in/",
-    "productPageUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/CRED-IndusInd-Bank-ruPay-credit-card.html",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:07:17.520Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "CRED IndusInd Bank RuPay Credit card"
-      },
-      {
-        "type": "added",
-        "text": "it pays to be you."
-      },
-      {
-        "type": "added",
-        "text": "Cred IndusInd Bank RuPay Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "CRED IndusInd Bank RuPay Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "5% back as CRED Reward Points on E-commerce transactions*"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-manchester-united-platinum-credit-card",
-    "cardName": "Manchester United Platinum Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/manchester-platinum-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:06:15.469Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
-      },
-      {
-        "type": "removed",
-        "text": "accounts"
-      },
-      {
-        "type": "removed",
-        "text": "accounts"
-      },
-      {
-        "type": "removed",
-        "text": "cards"
-      },
-      {
-        "type": "removed",
-        "text": "cards"
-      },
-      {
-        "type": "removed",
-        "text": "loans"
-      },
-      {
-        "type": "removed",
-        "text": "loans"
-      },
-      {
-        "type": "removed",
-        "text": "deposit"
-      },
-      {
-        "type": "removed",
-        "text": "deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Investment"
-      },
-      {
-        "type": "removed",
-        "text": "investment"
-      },
-      {
-        "type": "removed",
-        "text": "Investment"
-      },
-      {
-        "type": "removed",
-        "text": "investment"
-      },
-      {
-        "type": "removed",
-        "text": "Get support"
-      },
-      {
-        "type": "removed",
-        "text": "Get support"
-      },
-      {
-        "type": "removed",
-        "text": "Offers for you!"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card for you!"
-      },
-      {
-        "type": "removed",
-        "text": "Enjoy discounts on BookMyShow, electronics, dining and more!"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Get a Home Loan of up to ₹5 crore* with quick processing"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Get instant disbursement with no foreclosure charges after 24 EMIs"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Drive your new car with 100% on-road funding"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Go to Previous Offers"
-      },
-      {
-        "type": "removed",
-        "text": "Go to Next Offers"
-      },
-      {
-        "type": "removed",
-        "text": "Home upgrades,"
-      },
-      {
-        "type": "removed",
-        "text": "healthcare, holidays"
-      },
-      {
-        "type": "removed",
-        "text": "A Personal Loan with a 100% digital process, is all you need"
-      },
-      {
-        "type": "removed",
-        "text": "Previous Banner"
-      },
-      {
-        "type": "removed",
-        "text": "Pause"
-      },
-      {
-        "type": "removed",
-        "text": "Next Banner"
-      },
-      {
-        "type": "added",
-        "text": "Personal Loan with quick approval"
-      },
-      {
-        "type": "context",
-        "text": "Something else?"
-      },
-      {
-        "type": "context",
-        "text": "For NRI"
-      },
-      {
-        "type": "context",
-        "text": "For Business"
-      },
-      {
-        "type": "added",
-        "text": "WHAT DO YOU NEED TODAY?"
-      },
-      {
-        "type": "added",
-        "text": "Every financial need,"
-      },
-      {
-        "type": "added",
-        "text": "one trusted bank"
-      },
-      {
-        "type": "added",
-        "text": "Savings, Demat and Trading"
-      },
-      {
-        "type": "added",
-        "text": "100% Digital & Quick Disbursement"
-      },
-      {
-        "type": "added",
-        "text": "Explore and Unlock Privileges"
-      },
-      {
-        "type": "added",
-        "text": "Safe and Assured Returns"
-      },
-      {
-        "type": "context",
-        "text": "Service request"
-      },
-      {
-        "type": "context",
-        "text": "Track applications / Service requests"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "%"
-      },
-      {
-        "type": "context",
-        "text": ":"
-      },
-      {
-        "type": "removed",
-        "text": "Choose your Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Looking for a Business Card?"
-      },
-      {
-        "type": "removed",
-        "text": "View"
-      },
-      {
-        "type": "removed",
-        "text": "Explore all Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Explore all Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Looking for a Business Card?"
-      },
-      {
-        "type": "removed",
-        "text": "View"
-      },
-      {
-        "type": "added",
-        "text": "Enjoy extra privileges with our exclusive programmes"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship Team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Client focused investment solutions across all asset classes validated through Group Investment Council"
-      },
-      {
-        "type": "added",
-        "text": "Family Banking: Extend benefits that you enjoy, to your family"
-      },
-      {
-        "type": "added",
-        "text": "Wealth Management"
-      },
-      {
-        "type": "added",
-        "text": "Personalised solutions"
-      },
-      {
-        "type": "added",
-        "text": "Wealth Management"
-      },
-      {
-        "type": "added",
-        "text": "Relationship manager and priority assistance for your banking needs"
-      },
-      {
-        "type": "added",
-        "text": "Diversified range of financial options that balance growth and safety"
-      },
-      {
-        "type": "added",
-        "text": "Family Banking: Extend benefits that you enjoy, to your family"
-      },
-      {
-        "type": "added",
-        "text": "Select"
-      },
-      {
-        "type": "added",
-        "text": "Banking"
-      },
-      {
-        "type": "added",
-        "text": "Preferential Offerings on Loans"
-      },
-      {
-        "type": "added",
-        "text": "Select"
-      },
-      {
-        "type": "added",
-        "text": "Banking"
-      },
-      {
-        "type": "added",
-        "text": "Domestic lounge access with your Debit Card"
-      },
-      {
-        "type": "added",
-        "text": "Preferential offerings on Demat and Loan processing fees"
-      },
-      {
-        "type": "added",
-        "text": "Preferential offerings on Loans: Extend benefits to your family members"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship Team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Client focused investment solutions across all asset classes validated through Group Investment Council"
-      },
-      {
-        "type": "added",
-        "text": "Family Banking: Extend benefits that you enjoy, to your family"
-      },
-      {
-        "type": "added",
-        "text": "The spirit behind our service"
-      },
-      {
-        "type": "added",
-        "text": "71 years of fiduciary responsibility, recognized by the"
-      },
-      {
-        "type": "added",
-        "text": "highest regulatory and industry bodies in the world"
-      },
-      {
-        "type": "added",
-        "text": "7,655&#43;"
-      },
-      {
-        "type": "added",
-        "text": "Branches Across India"
-      },
-      {
-        "type": "added",
-        "text": "20,49,874 Cr"
-      },
-      {
-        "type": "added",
-        "text": "Total Deposits"
-      },
-      {
-        "type": "added",
-        "text": "18,31,580 Cr"
-      },
-      {
-        "type": "added",
-        "text": "Loan and Advances"
-      },
-      {
-        "type": "added",
-        "text": "4.6"
-      },
-      {
-        "type": "added",
-        "text": "App rating. 6.6M reviews"
-      },
-      {
-        "type": "added",
-        "text": "*Data as of September 30, 2026 | Q2 FY27"
-      },
-      {
-        "type": "context",
-        "text": "Close panel"
-      },
-      {
-        "type": "context",
-        "text": "add more"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-manchester-united-signature-credit-card",
-    "cardName": "Manchester United Signature Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/manchester-signature-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:06:15.468Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
-      },
-      {
-        "type": "removed",
-        "text": "accounts"
-      },
-      {
-        "type": "removed",
-        "text": "accounts"
-      },
-      {
-        "type": "removed",
-        "text": "cards"
-      },
-      {
-        "type": "removed",
-        "text": "cards"
-      },
-      {
-        "type": "removed",
-        "text": "loans"
-      },
-      {
-        "type": "removed",
-        "text": "loans"
-      },
-      {
-        "type": "removed",
-        "text": "deposit"
-      },
-      {
-        "type": "removed",
-        "text": "deposit"
-      },
-      {
-        "type": "removed",
-        "text": "Investment"
-      },
-      {
-        "type": "removed",
-        "text": "investment"
-      },
-      {
-        "type": "removed",
-        "text": "Investment"
-      },
-      {
-        "type": "removed",
-        "text": "investment"
-      },
-      {
-        "type": "removed",
-        "text": "Get support"
-      },
-      {
-        "type": "removed",
-        "text": "Get support"
-      },
-      {
-        "type": "removed",
-        "text": "Offers for you!"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card for you!"
-      },
-      {
-        "type": "removed",
-        "text": "Enjoy discounts on BookMyShow, electronics, dining and more!"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Get a Home Loan of up to ₹5 crore* with quick processing"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Get instant disbursement with no foreclosure charges after 24 EMIs"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Drive your new car with 100% on-road funding"
-      },
-      {
-        "type": "removed",
-        "text": "Ongoing offer"
-      },
-      {
-        "type": "removed",
-        "text": "Go to Previous Offers"
-      },
-      {
-        "type": "removed",
-        "text": "Go to Next Offers"
-      },
-      {
-        "type": "removed",
-        "text": "Home upgrades,"
-      },
-      {
-        "type": "removed",
-        "text": "healthcare, holidays"
-      },
-      {
-        "type": "removed",
-        "text": "A Personal Loan with a 100% digital process, is all you need"
-      },
-      {
-        "type": "removed",
-        "text": "Previous Banner"
-      },
-      {
-        "type": "removed",
-        "text": "Pause"
-      },
-      {
-        "type": "removed",
-        "text": "Next Banner"
-      },
-      {
-        "type": "added",
-        "text": "Personal Loan with quick approval"
-      },
-      {
-        "type": "context",
-        "text": "Something else?"
-      },
-      {
-        "type": "context",
-        "text": "For NRI"
-      },
-      {
-        "type": "context",
-        "text": "For Business"
-      },
-      {
-        "type": "added",
-        "text": "WHAT DO YOU NEED TODAY?"
-      },
-      {
-        "type": "added",
-        "text": "Every financial need,"
-      },
-      {
-        "type": "added",
-        "text": "one trusted bank"
-      },
-      {
-        "type": "added",
-        "text": "Savings, Demat and Trading"
-      },
-      {
-        "type": "added",
-        "text": "100% Digital & Quick Disbursement"
-      },
-      {
-        "type": "added",
-        "text": "Explore and Unlock Privileges"
-      },
-      {
-        "type": "added",
-        "text": "Safe and Assured Returns"
-      },
-      {
-        "type": "context",
-        "text": "Service request"
-      },
-      {
-        "type": "context",
-        "text": "Track applications / Service requests"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "%"
-      },
-      {
-        "type": "context",
-        "text": ":"
-      },
-      {
-        "type": "removed",
-        "text": "Choose your Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Looking for a Business Card?"
-      },
-      {
-        "type": "removed",
-        "text": "View"
-      },
-      {
-        "type": "removed",
-        "text": "Explore all Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Explore all Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Looking for a Business Card?"
-      },
-      {
-        "type": "removed",
-        "text": "View"
-      },
-      {
-        "type": "added",
-        "text": "Enjoy extra privileges with our exclusive programmes"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship Team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Client focused investment solutions across all asset classes validated through Group Investment Council"
-      },
-      {
-        "type": "added",
-        "text": "Family Banking: Extend benefits that you enjoy, to your family"
-      },
-      {
-        "type": "added",
-        "text": "Wealth Management"
-      },
-      {
-        "type": "added",
-        "text": "Personalised solutions"
-      },
-      {
-        "type": "added",
-        "text": "Wealth Management"
-      },
-      {
-        "type": "added",
-        "text": "Relationship manager and priority assistance for your banking needs"
-      },
-      {
-        "type": "added",
-        "text": "Diversified range of financial options that balance growth and safety"
-      },
-      {
-        "type": "added",
-        "text": "Family Banking: Extend benefits that you enjoy, to your family"
-      },
-      {
-        "type": "added",
-        "text": "Select"
-      },
-      {
-        "type": "added",
-        "text": "Banking"
-      },
-      {
-        "type": "added",
-        "text": "Preferential Offerings on Loans"
-      },
-      {
-        "type": "added",
-        "text": "Select"
-      },
-      {
-        "type": "added",
-        "text": "Banking"
-      },
-      {
-        "type": "added",
-        "text": "Domestic lounge access with your Debit Card"
-      },
-      {
-        "type": "added",
-        "text": "Preferential offerings on Demat and Loan processing fees"
-      },
-      {
-        "type": "added",
-        "text": "Preferential offerings on Loans: Extend benefits to your family members"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Private Banking & Family Office"
-      },
-      {
-        "type": "added",
-        "text": "Relationship Team for your financial needs"
-      },
-      {
-        "type": "added",
-        "text": "Client focused investment solutions across all asset classes validated through Group Investment Council"
-      },
-      {
-        "type": "added",
-        "text": "Family Banking: Extend benefits that you enjoy, to your family"
-      },
-      {
-        "type": "added",
-        "text": "The spirit behind our service"
-      },
-      {
-        "type": "added",
-        "text": "71 years of fiduciary responsibility, recognized by the"
-      },
-      {
-        "type": "added",
-        "text": "highest regulatory and industry bodies in the world"
-      },
-      {
-        "type": "added",
-        "text": "7,655&#43;"
-      },
-      {
-        "type": "added",
-        "text": "Branches Across India"
-      },
-      {
-        "type": "added",
-        "text": "20,49,874 Cr"
-      },
-      {
-        "type": "added",
-        "text": "Total Deposits"
-      },
-      {
-        "type": "added",
-        "text": "18,31,580 Cr"
-      },
-      {
-        "type": "added",
-        "text": "Loan and Advances"
-      },
-      {
-        "type": "added",
-        "text": "4.6"
-      },
-      {
-        "type": "added",
-        "text": "App rating. 6.6M reviews"
-      },
-      {
-        "type": "added",
-        "text": "*Data as of September 30, 2026 | Q2 FY27"
-      },
-      {
-        "type": "context",
-        "text": "Close panel"
-      },
-      {
-        "type": "context",
-        "text": "add more"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "icici-bank-coral-credit-card",
     "cardName": "Coral Credit Card",
     "issuerName": "ICICI Bank",
@@ -1396,738 +1620,6 @@
     }
   },
   {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: f42c8037-e42i-4d60-956d-04110ef7196a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: fd8bfe00-e42i-4aa1-bfcc-fdeeebbb5874"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:23 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:54 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: dfd42ddd-e42i-4855-8ea2-99fec10dcc5b"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 63d660fd-e42i-4faa-8efb-52bc52a69541"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:21 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:53 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 6cb99be3-e42i-4ca3-a05a-b33c4dca8377"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: c0100a5f-e42i-43f8-b44e-ee192f5994e7"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:20 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:51 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: d9ba5654-e42i-4fb2-a6eb-1daa1d0ce3bd"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 4d238346-e42i-4f1e-917f-94b449fa4812"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:20 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:52 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 714e228c-e42i-417c-9a30-6a32c9d5ffc8"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: afe77a47-e42i-42ce-a4c2-90007800d956"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:22 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:54 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8f5d7862-e42i-4f0b-806c-c7acd782675b"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 0f96b92b-e42i-43b9-a369-74f22762dde8"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:16 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:48 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 3061c254-e42i-4bc6-adc7-ebbb6d12e237"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 9b1fe9c0-e42i-4e00-aa3c-b8485c127eb4"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:17 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:49 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: fe80aea5-e42i-4cea-bf74-8590dfe476c8"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d148748a-e42i-41cb-8972-c562f9909771"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:18 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:50 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 6919a9dd-e42i-4423-a181-06092162a6e7"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: bff3ab5a-e42i-41d5-907f-610a3fc77303"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:19 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:50 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 820a10bc-e42i-467f-8044-ec71c2c63c88"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d80bef4a-e42i-4f1a-bb5f-5b9be52f346b"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:16 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:47 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:03:54.883Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 37bc7a83-e42i-4a27-a21b-0c8a5a5aa34a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 0850785d-e42i-405f-83f7-c7c89982b99a"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "November 30 2026, 13:36:14 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 01 2026, 21:03:46 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-travel-credit-card",
-    "cardName": "Travel Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/travel-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:01:15.697Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Get additional 10,000 EDGE REWARD Points on spends of ₹2.5 lakhs"
-      },
-      {
-        "type": "context",
-        "text": "Buy one get one offer on movie tickets booked via District app. Up to ₹250 off, valid once a month"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "context",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Flat ₹120 off* on Swiggy; twice a month"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Your Axis Credit Card awaits you!"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-dining-credit-card",
-    "cardName": "Dining Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/dining-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:01:15.696Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Flat ₹120 off* on Swiggy; twice a month"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Axis Bank REWARDS Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "FLIPKART AXIS BANK Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Flat ₹120 off* on Swiggy; twice a month"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Your Axis Credit Card awaits you!"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-lic-axis-bank-signature-credit-card",
-    "cardName": "LIC Axis Bank Signature Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:01:15.686Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Flat ₹120 off* on Swiggy; twice a month"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime free offer valid till 31st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "axis-bank-axis-bank-freecharge-plus-credit-card",
     "cardName": "Axis Bank Freecharge Plus Credit Card",
     "issuerName": "Axis Bank",
@@ -2204,42 +1696,6 @@
     }
   },
   {
-    "id": "axis-bank-axis-bank-pride-signature-credit-card",
-    "cardName": "Axis Bank Pride Signature Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:01:15.673Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Annual fee waiver on spends of ₹50,000 in preceding card anniversary year"
-      },
-      {
-        "type": "context",
-        "text": "Joining Fee: ₹350"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "Food & Dining"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "axis-bank-axis-bank-atlas-credit-card",
     "cardName": "Axis Bank Atlas Credit Card",
     "issuerName": "Axis Bank",
@@ -2268,42 +1724,6 @@
       {
         "type": "context",
         "text": "Special Features"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-my-zone-easy-credit-card",
-    "cardName": "Axis Bank MY Zone Easy Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/my-zone-easy-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-01T21:01:15.665Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Annual fee waiver on spends of ₹50,000 in preceding card anniversary year"
-      },
-      {
-        "type": "context",
-        "text": "Joining Fee: ₹350"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "Food & Dining"
       }
     ],
     "community": {
@@ -3968,62 +3388,6 @@
       {
         "type": "added",
         "text": "Customer Protection Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
-    "cardName": "PhonePe HDFC Bank Uno Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-28T11:45:08.764Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Capital Gains Accounts Scheme (CGAS)"
-      },
-      {
-        "type": "context",
-        "text": "Reinvest gains without losing tax exemption"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "Bajaj General Health Guard - Family Floater"
-      },
-      {
-        "type": "context",
-        "text": "Bajaj General Health Guard - Individual"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Proceed"
-      },
-      {
-        "type": "context",
-        "text": "FX Services"
-      },
-      {
-        "type": "added",
-        "text": "Empanelled AMCs for Alternate Products"
       }
     ],
     "community": {
@@ -10600,282 +9964,6 @@
       {
         "type": "context",
         "text": "Multi-Currency Forex card is the perfect choice for trouble-free Travelling. Enjoy various benefits & features."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "kotak-mahindra-bank-811-dream-different-credit-card",
-    "cardName": "811 Dream Different Credit Card",
-    "issuerName": "Kotak Mahindra Bank",
-    "issuerSlug": "kotak-mahindra-bank",
-    "officialUrl": "https://www.kotak.bank.in/",
-    "productPageUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/811-dream-different-credit-card.html",
-    "status": "Active",
-    "detectedAt": "2026-11-26T12:35:02.214Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Credit Card Against FD (Fixed Deposit) – Lifetime Free Credit Card in November 2026 | Kotak 811 | Kotak Bank Savings"
-      },
-      {
-        "type": "added",
-        "text": "Credit Card Against FD (Fixed Deposit) – Lifetime Free Credit Card | Check November 2026 Offers | Kotak 811 | Kotak Bank Savings"
-      },
-      {
-        "type": "context",
-        "text": "811 Zero Balance Digital Savings Account"
-      },
-      {
-        "type": "context",
-        "text": "811 Super Savings Account"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Get attractive cashbacks, rewards & more"
-      },
-      {
-        "type": "context",
-        "text": "Get your card today"
-      },
-      {
-        "type": "removed",
-        "text": "Kotak811 Dream Different Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Lifetime Free."
-      },
-      {
-        "type": "removed",
-        "text": "Credit card against FD."
-      },
-      {
-        "type": "added",
-        "text": "KOTAK811 DREAM DIFFERENT CREDIT CARD"
-      },
-      {
-        "type": "added",
-        "text": "Lifetime Free"
-      },
-      {
-        "type": "added",
-        "text": "Credit card against FD"
-      },
-      {
-        "type": "context",
-        "text": "Secure your lifetime free credit card with a ₹10,000 fixed deposit"
-      },
-      {
-        "type": "context",
-        "text": "and start building your credit score today."
-      },
-      {
-        "type": "removed",
-        "text": "Get Kotak811 A/c Existing Customer? Apply now"
-      },
-      {
-        "type": "added",
-        "text": "Get your card today Existing Customer? Apply now"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free Credit Card with no annual charges"
-      },
-      {
-        "type": "context",
-        "text": "Earn high interest on your FD"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Powered by RuPay, pay smartly via UPI with your"
-      },
-      {
-        "type": "context",
-        "text": "FD-backed credit card."
-      },
-      {
-        "type": "removed",
-        "text": "Apply here"
-      },
-      {
-        "type": "added",
-        "text": "Get your card today"
-      },
-      {
-        "type": "context",
-        "text": "Experience the power"
-      },
-      {
-        "type": "context",
-        "text": "of both worlds"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Eligibility Criteria for Credit Card Against FD"
-      },
-      {
-        "type": "context",
-        "text": "Age Requirement: 18 to 75 years for primary cardholders, 18+ for add-on cardholders."
-      },
-      {
-        "type": "removed",
-        "text": "Minimum FD Amount: ?10,000 with a minimum tenure of 181 days."
-      },
-      {
-        "type": "added",
-        "text": "Minimum FD Amount: Rs.10,000 with a minimum tenure of 181 days."
-      },
-      {
-        "type": "context",
-        "text": "Indian Residents Only: NRIs can apply via offline process only."
-      },
-      {
-        "type": "context",
-        "text": "Eligible FDs: Individual Term Deposits only."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Interest Charges: 3.75% per month (Annualised 45%)."
-      },
-      {
-        "type": "context",
-        "text": "Foreign Currency Markup: 0.035%."
-      },
-      {
-        "type": "removed",
-        "text": "Late Payment Charges: ?500 for dues of ?100 or more."
-      },
-      {
-        "type": "removed",
-        "text": "Processing Fee for Cash Withdrawal / Fund Transfer: ?100 per instance."
-      },
-      {
-        "type": "added",
-        "text": "Late Payment Charges: Rs.500 for dues of Rs.100 or more."
-      },
-      {
-        "type": "added",
-        "text": "Processing Fee for Cash Withdrawal / Fund Transfer: Rs.100 per instance."
-      },
-      {
-        "type": "context",
-        "text": "Over Limit Charge: Nil."
-      },
-      {
-        "type": "removed",
-        "text": "Rent Payments: 2% of the transaction amount + GST (effective 15th April 2024 for new cardholders and 1st June 2024 for existing cardholders)."
-      },
-      {
-        "type": "added",
-        "text": "Rent Payments: 2% of the transaction amount + GST."
-      },
-      {
-        "type": "context",
-        "text": "Pre-closure Charges: 3% on outstanding principal of personal loan on credit card."
-      },
-      {
-        "type": "context",
-        "text": "How to apply for a Credit Card Against FD?"
-      },
-      {
-        "type": "context",
-        "text": "Applying for your FD credit card with Kotak811 is simple and fully digital. You can apply for the Credit Card Against FD in two ways:"
-      },
-      {
-        "type": "removed",
-        "text": "Kotak811 Mobile Banking App: Log in to the Kotak Bank 811 App , navigate to the Credit Card section, and follow the steps to apply."
-      },
-      {
-        "type": "added",
-        "text": "Kotak Bank 811 Mobile App: Log in to the Kotak Bank 811 App , navigate to the Credit Card section, and follow the steps to apply."
-      },
-      {
-        "type": "context",
-        "text": "Website: Visit the Dream Different Credit Card Page on Kotak811 website, click on ' Apply Now ', and share your details."
-      },
-      {
-        "type": "context",
-        "text": "With Kotak811, you can apply for a FD credit card online. This FD backed credit card is perfect for those looking to build credit, enjoy flexibility, and gain access to premium benefits."
-      },
-      {
-        "type": "removed",
-        "text": "If you are not an existing 811 customer, simply open savings account or download the 811 mobile banking app and proceed with the credit card application."
-      },
-      {
-        "type": "added",
-        "text": "If you don't already have a Kotak 811 account, simply click on Get Your Card or download the Kotak 811 mobile app to apply for your credit card today."
-      },
-      {
-        "type": "context",
-        "text": "Step-by-Step application guide"
-      },
-      {
-        "type": "context",
-        "text": "Step 1: Prepare your Fixed Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "If you don't already have an FD with Kotak811, you'll need to create one first. The minimum amount is ?10,000 with a tenure of at least 181 days. You can open this online through the mobile app or website."
-      },
-      {
-        "type": "added",
-        "text": "If you don't already have an FD with Kotak811, you'll need to create one first. The minimum amount is Rs.10,000 with a tenure of at least 181 days. You can open this online through the mobile app or website."
-      },
-      {
-        "type": "context",
-        "text": "Step 2: Gather required information"
-      },
-      {
-        "type": "context",
-        "text": "While minimal documentation is needed, have your PAN card details ready. Make sure your PAN is linked and operative. If you're a new customer, you'll also need to complete your KYC."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Earn rewards, milestone vouchers, and surcharge waivers as you spend."
-      },
-      {
-        "type": "context",
-        "text": "Strengthen your financial profile by opting for a credit card against FD."
-      },
-      {
-        "type": "removed",
-        "text": "Apply today through our website or the Kotak Bank 811 Mobile Banking App and start enjoying the benefits of your FD credit card!"
-      },
-      {
-        "type": "added",
-        "text": "Apply today through our website or the Kotak Bank 811 Mobile App and start enjoying the benefits of your FD credit card!"
-      },
-      {
-        "type": "context",
-        "text": "Dream Different Credit Card: All You Need to Know!"
-      },
-      {
-        "type": "context",
-        "text": "The Dream Different Credit Card is an FD-backed card, which means it is issued against a Fixed Deposit. Your credit limit is 90% of your FD amount. So, you can easily increase your credit limit by linking multiple FDs to your card."
       }
     ],
     "community": {
@@ -22275,462 +21363,6 @@
     "summaryVerification": {
       "status": "unverified",
       "candidateSummary": "Added a ₹1000 joining fee and a ₹1000 annual fee to the card."
-    }
-  },
-  {
-    "id": "axis-bank-privilege-easy-credit-card",
-    "cardName": "Privilege Easy Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/privilege-easy-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-10-31T09:38:24.336Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Loss of Check-In Baggage Cover upto $500"
-      },
-      {
-        "type": "context",
-        "text": "Terms and Conditions apply. Click here for detailed Cover and Claim Procedure."
-      },
-      {
-        "type": "added",
-        "text": "Buy one get one offer on movie tickets"
-      },
-      {
-        "type": "added",
-        "text": "Enjoy 100% discount on your second movie ticket booked via District app using your Axis Bank Privilege credit card"
-      },
-      {
-        "type": "added",
-        "text": "Get up to Rs. 250 off, valid once a month. Applicable on spends of 25K in previous 3 calendar months. For more details, please click here ."
-      },
-      {
-        "type": "added",
-        "text": "Apply the code AXISPRIVILEGE to get this discount."
-      },
-      {
-        "type": "context",
-        "text": "Beat the mid-week blues with exciting offers every Wednesday."
-      },
-      {
-        "type": "context",
-        "text": "Instant savings of up to 15% on flights & hotels via MakeMyTrip"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Milestone benefit of 1500 EDGE REWARD Points"
-      },
-      {
-        "type": "context",
-        "text": "₹150 instant discount on Swiggy"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹1000"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹1000"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Amex Network)"
-      },
-      {
-        "type": "context",
-        "text": "Kwik Axis Bank Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    },
-    "summaryVerification": {
-      "status": "unverified",
-      "candidateSummary": "Added a ₹1000 joining fee and a ₹1000 annual fee to the card."
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-rewards-credit-card",
-    "cardName": "Axis Bank REWARDS Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-10-31T09:38:24.329Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Click here to avail the offers"
-      },
-      {
-        "type": "context",
-        "text": "Fees Charges"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee ₹NIL (Limited period offer on Amex Network)"
-      },
-      {
-        "type": "removed",
-        "text": "Standard annual Fee (2nd year Onwards) ₹NIL (Limited period offer on Amex Network)"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee ₹1,000"
-      },
-      {
-        "type": "added",
-        "text": "Standard annual Fee (2nd year Onwards) ₹1,000"
-      },
-      {
-        "type": "context",
-        "text": "Add-on card joining fee Nil"
-      },
-      {
-        "type": "context",
-        "text": "Add-on card annual fee Nil"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Annual Fee: ₹3000"
-      },
-      {
-        "type": "context",
-        "text": "(NIL for Burgundy Customers)"
-      },
-      {
-        "type": "removed",
-        "text": "Sep 9, 2026"
-      },
-      {
-        "type": "removed",
-        "text": "5 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Equifax credit score: Meaning and how to check it?"
-      },
-      {
-        "type": "removed",
-        "text": "Sep 9, 2026"
-      },
-      {
-        "type": "added",
-        "text": "Sep 27, 2026"
-      },
-      {
-        "type": "added",
-        "text": "STD full form & meaning in CIBIL report"
-      },
-      {
-        "type": "added",
-        "text": "Sep 27, 2026"
-      },
-      {
-        "type": "context",
-        "text": "6 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Credit bureau meaning and how it functions?"
-      },
-      {
-        "type": "removed",
-        "text": "5 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Understanding your CRIF score – Meaning, full form, importance and improvement tips"
-      },
-      {
-        "type": "removed",
-        "text": "Sep 9, 2026"
-      },
-      {
-        "type": "removed",
-        "text": "5 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Experian credit score – Meaning, report details, importance & how to improve it"
-      },
-      {
-        "type": "added",
-        "text": "Commercial CIBIL report - Meaning & features"
-      },
-      {
-        "type": "added",
-        "text": "Sep 28, 2026"
-      },
-      {
-        "type": "added",
-        "text": "6 min read"
-      },
-      {
-        "type": "added",
-        "text": "DBT in CIBIL report: Meaning, impact, and how to fix it"
-      },
-      {
-        "type": "added",
-        "text": "Sep 27, 2026"
-      },
-      {
-        "type": "added",
-        "text": "776 credit score: Is it good or bad?"
-      },
-      {
-        "type": "context",
-        "text": "Got more questions?"
-      },
-      {
-        "type": "context",
-        "text": "For any queries, locate the nearest branch."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    },
-    "summaryVerification": {
-      "status": "unverified",
-      "candidateSummary": "Joining fee increased to ₹1,000"
-    }
-  },
-  {
-    "id": "axis-bank-neo-credit-card",
-    "cardName": "Neo Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-10-31T09:38:24.326Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Enjoy the 'Power of 10'"
-      },
-      {
-        "type": "context",
-        "text": "10% off on Blinkit &ndash; Up to ₹250 off on min spends of ₹750, valid once per month."
-      },
-      {
-        "type": "removed",
-        "text": "10% off on every purchase of movie ticket on BookMyShow with maximum monthly benefits up to ₹100."
-      },
-      {
-        "type": "added",
-        "text": "10% off on every purchase of movie ticket on BookMyShow with maximum monthly benefit up to ₹100. Benefit is applicable upon achieving ₹25,000 spends in the preceding 3 calendar months."
-      },
-      {
-        "type": "context",
-        "text": "For detailed terms and conditions, click here"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy exceptional dining experiences at top restaurants across India with the Axis Bank Dining Delights Program. Valid till 30th July 2026"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    },
-    "summaryVerification": {
-      "status": "unverified",
-      "candidateSummary": "Added spend threshold requirement for movie ticket discount benefit."
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-privilege-credit-card",
-    "cardName": "AXIS BANK PRIVILEGE Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
-    "status": "Discontinued",
-    "detectedAt": "2026-10-31T09:38:24.322Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Buy one get one offer on movie tickets"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy 100% discount on your second movie ticket booked via District app using your Axis Bank Privilege Credit Card."
-      },
-      {
-        "type": "removed",
-        "text": "Get up to ₹250 off, valid once a month"
-      },
-      {
-        "type": "removed",
-        "text": "Apply the code AXISPRIVILEGE to get this discount. The offer will be valid wef 20th June 2025"
-      },
-      {
-        "type": "added",
-        "text": "Get up to Rs. 250 off, valid once a month. Applicable on spends of 25K in previous 3 calendar months. For more details, please click here ."
-      },
-      {
-        "type": "added",
-        "text": "Apply the code AXISPRIVILEGE to get this discount."
-      },
-      {
-        "type": "context",
-        "text": "Annual fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "Annual fee waiver on achieving spends of ₹5 lakhs in a card anniversary year."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Milestone benefit of 1500 EDGE REWARD Points"
-      },
-      {
-        "type": "context",
-        "text": "₹150 instant discount on Swiggy"
-      },
-      {
-        "type": "added",
-        "text": "Joining Fee: ₹1000"
-      },
-      {
-        "type": "added",
-        "text": "Annual Fee: ₹1000"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Amex Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Annual Fee: ₹499"
-      },
-      {
-        "type": "context",
-        "text": "Add-On Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Sep 9, 2026"
-      },
-      {
-        "type": "removed",
-        "text": "5 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Equifax credit score: Meaning and how to check it?"
-      },
-      {
-        "type": "removed",
-        "text": "Sep 9, 2026"
-      },
-      {
-        "type": "added",
-        "text": "Sep 27, 2026"
-      },
-      {
-        "type": "added",
-        "text": "STD full form & meaning in CIBIL report"
-      },
-      {
-        "type": "added",
-        "text": "Sep 27, 2026"
-      },
-      {
-        "type": "context",
-        "text": "6 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Credit bureau meaning and how it functions?"
-      },
-      {
-        "type": "removed",
-        "text": "5 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Understanding your CRIF score – Meaning, full form, importance and improvement tips"
-      },
-      {
-        "type": "removed",
-        "text": "Sep 9, 2026"
-      },
-      {
-        "type": "removed",
-        "text": "5 min read"
-      },
-      {
-        "type": "removed",
-        "text": "Experian credit score – Meaning, report details, importance & how to improve it"
-      },
-      {
-        "type": "added",
-        "text": "Commercial CIBIL report - Meaning & features"
-      },
-      {
-        "type": "added",
-        "text": "Sep 28, 2026"
-      },
-      {
-        "type": "added",
-        "text": "6 min read"
-      },
-      {
-        "type": "added",
-        "text": "DBT in CIBIL report: Meaning, impact, and how to fix it"
-      },
-      {
-        "type": "added",
-        "text": "Sep 27, 2026"
-      },
-      {
-        "type": "added",
-        "text": "776 credit score: Is it good or bad?"
-      },
-      {
-        "type": "context",
-        "text": "Your Axis Privilege Credit Card awaits you!"
-      },
-      {
-        "type": "context",
-        "text": "Check Eligibility"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    },
-    "summaryVerification": {
-      "status": "unverified",
-      "candidateSummary": "Added a joining fee of ₹1000 and an annual fee of ₹1000 to the card."
     }
   }
 ]

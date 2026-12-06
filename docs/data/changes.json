@@ -1,5 +1,1061 @@
 [
   {
+    "id": "hdfc-bank-giga-business-credit-card-apply-for-giga-business-card-online",
+    "cardName": "Giga Business Credit Card: Apply for Giga Business Card Online",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/giga-business-credit-card/onboarding",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.764Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Giga Business Credit Card: Apply for Giga Business Card Online | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Giga Business Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Onboarding"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-key-fact-statement",
+    "cardName": "Key fact Statement",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/services/key-fact-statement-purchase-cards",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.762Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Key fact Statement - Purchase Card"
+      },
+      {
+        "type": "context",
+        "text": "Key fact Statement - Purchase Card"
+      },
+      {
+        "type": "removed",
+        "text": "Key fact Statement - Purchase Card"
+      },
+      {
+        "type": "context",
+        "text": "KFS in English"
+      },
+      {
+        "type": "context",
+        "text": "KFS in Assamese"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
+    "cardName": "Diners Club Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card-test",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.756Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black METAL Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "2X Rewards on Weekend Dining"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Annual memberships of Club Marriott, Amazon Prime and Swiggy One on 1.5 Lakh spends in first 90 days"
+      },
+      {
+        "type": "context",
+        "text": "Lounge Benefits"
+      },
+      {
+        "type": "removed",
+        "text": "Unlimited lounge access to 1,300+ lounges in India and abroad for primary and add-on card members."
+      },
+      {
+        "type": "added",
+        "text": "Unlimited lounge access to 1,300&#43; lounges in India and abroad for primary and add-on card members."
+      },
+      {
+        "type": "context",
+        "text": "For Domestic lounge list, click here"
+      },
+      {
+        "type": "context",
+        "text": "For International lounge list, please check Diners Travel Tool App"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Additional Benefits"
+      },
+      {
+        "type": "context",
+        "text": "Travel Benefits"
+      },
+      {
+        "type": "removed",
+        "text": "Unlimited Airport lounge access to 1300+ Lounges in India and worldwide for primary and add-on card members"
+      },
+      {
+        "type": "added",
+        "text": "Unlimited Airport lounge access to 1300&#43; Lounges in India and worldwide for primary and add-on card members"
+      },
+      {
+        "type": "context",
+        "text": "2% on all your foreign currency spends*"
+      },
+      {
+        "type": "context",
+        "text": "Up to 10X Reward Points on spending via SmartBuy . Redeem up to 70% of booking value through Reward Points"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Reward Points Redemption against each category can be redeemed at:"
+      },
+      {
+        "type": "context",
+        "text": "1 Reward point Equivalent to"
+      },
+      {
+        "type": "removed",
+        "text": "SmartBuy (Flight and hotel bookings)"
+      },
+      {
+        "type": "removed",
+        "text": "₹1"
+      },
+      {
+        "type": "removed",
+        "text": "Airmiles conversion"
+      },
+      {
+        "type": "removed",
+        "text": "Up to 1.0 airmile"
+      },
+      {
+        "type": "removed",
+        "text": "Products and Voucher"
+      },
+      {
+        "type": "removed",
+        "text": "up to ₹0.50"
+      },
+      {
+        "type": "removed",
+        "text": "Cashback"
+      },
+      {
+        "type": "removed",
+        "text": "up to ₹0.30"
+      },
+      {
+        "type": "added",
+        "text": "SmartBuy (Flight and hotel bookings) ₹1"
+      },
+      {
+        "type": "added",
+        "text": "Airmiles conversion Up to 1.0 airmile"
+      },
+      {
+        "type": "added",
+        "text": "Products and Voucher up to ₹0.50"
+      },
+      {
+        "type": "added",
+        "text": "Cashback up to ₹0.30"
+      },
+      {
+        "type": "context",
+        "text": "Redemption Limit"
+      },
+      {
+        "type": "context",
+        "text": "Reward Points can be redeemed up to 70% of the booking value for Flights and Hotel booking. The remaining amount will have to be paid via Credit Card."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-phonepe-hdfc-bank-ultimo-credit-card",
+    "cardName": "PhonePe HDFC Bank Ultimo Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.748Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "PhonePe Credit Card: Apply for PhonePe Ultimo Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Get 10% Reward Points on select PhonePe Categories Spends."
+      },
+      {
+        "type": "context",
+        "text": "Get 5% Reward Points on select online brands Spends."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
+    "cardName": "PhonePe HDFC Bank Uno Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.747Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "PhonePe HDFC Bank Uno Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "PhonePe HDFC Uno Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Get 2% Reward Points on select PhonePe Categories Spends."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-flipkart-wholesale-credit-card",
+    "cardName": "Flipkart Wholesale Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/flipkart-wholesale-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.746Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Flipkart Wholesale Credit Card - Apply for Flipkart Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Flipkart Wholesale Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Dear Customers, Flipkart Wholesale HDFC Bank Credit Card is being phased out. We are in the process of migrating all existing customers to another HDFC Bank Credit Card."
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "What is the credit limit of Flipkart Wholesale Card?"
+      },
+      {
+        "type": "context",
+        "text": "The credit limit on your Flipkart Wholesale HDFC Bank Credit Card will be determined based on various factors such as your income, credit history, and existing relationship with the bank. The bank will inform you of your approved credit limit after your application is processed."
+      },
+      {
+        "type": "removed",
+        "text": "FX Services (New)"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-pixel-go-credit-card",
+    "cardName": "Pixel Go Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/pixel-go-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.743Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "PIXEL Go Credit Card - Get Customised Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy your card Lifetime Free"
+      },
+      {
+        "type": "context",
+        "text": "1% CashBack on eligible transactions"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-paytm-select-business-credit-card",
+    "cardName": "Paytm Select Business Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-select-business-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.737Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Paytm Select Business Credit Card Benefits | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Paytm Select Business Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Interest-free Credit Period of up to 50 Days"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Age :  21 - 65 years"
+      },
+      {
+        "type": "context",
+        "text": "Annual ITR :  > ₹8,00,000"
+      },
+      {
+        "type": "removed",
+        "text": "Save up to ₹15,000* annually Just like 22 lakh+ HDFC Bank cardholders"
+      },
+      {
+        "type": "added",
+        "text": "Save up to ₹15,000* annually Just like 22 lakh&#43; HDFC Bank cardholders"
+      },
+      {
+        "type": "context",
+        "text": "Check Now"
+      },
+      {
+        "type": "context",
+        "text": "Documents required to get you started"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "1% cashpoints upon spending Rs. 10,000 every month (Capped at Rs. 100 per month)"
+      },
+      {
+        "type": "context",
+        "text": "Apply Now"
+      },
+      {
+        "type": "removed",
+        "text": "FX Services (New)"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-doctor-s-regalia-credit-card",
+    "cardName": "Doctor’s Regalia Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/doctors-regalia-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-06T11:55:47.734Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Doctor's Regalia Credit Card - Enjoy Premium Travel & Lifestyle Privileges | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Doctors Regalia Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Doctor's Regalia Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-platinum-plus-credit-card",
+    "cardName": "Platinum Plus Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/platinum-plus-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-06T11:55:47.733Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Platinum Plus Credit Card Rewards and Benefits | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Platinum Plus Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Platinum Plus Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-maruti-suzuki-nexa-allmiles-credit-card",
+    "cardName": "Maruti Suzuki NEXA AllMiles Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/maruti-suzuki-nexa-allmiles-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-06T11:55:47.731Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Maximise your Mileage with Maruti Suzuki Nexa AllMiles Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Maruti Suzuki Nexa AllMiles Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Maruti Suzuki NEXA AllMiles Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-privilege-credit-card-old-url",
+    "cardName": "Diners Privilege Credit Card (old URL)",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-privilege-old-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.729Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Apply for Diners Privilege Credit Card Online – Credit Cards | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Diners Privilege Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "'Buy One Get One' On BookMyShow"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-retailio-hdfc-bank-credit-card",
+    "cardName": "Retailio HDFC Bank Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/retailio-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-06T11:55:47.718Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Retailio HDFC Bank Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Retailio HDFC Bank Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Retailio Business Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-privilege-credit-card",
+    "cardName": "Diners Privilege Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.710Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Apply for Diners Privilege Credit Card Online – Credit Cards | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Diners Privilege Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "'Buy One Get One' On BookMyShow"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-tata-neu-plus-hdfc-bank-credit-card",
+    "cardName": "Tata Neu Plus HDFC Bank Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:55:47.708Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Tata Card - Apply for Tata Neu Plus Credit Card Online | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Tata Neu Plus Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Tata Neu Plus Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.915Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d97d3f76-e42i-443d-8299-8dfc0d65867f"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 2a76e7e3-e42i-44b7-a481-60412e6e97d2"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:09 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:51 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 5922b704-e42i-4327-b983-7bf8bb67019c"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: b669464c-e42i-4d3e-8d55-68c380810488"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:07 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:49 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 5ff737d2-e42i-4000-81ab-6b999564475c"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: f850798e-e42i-4590-be6c-6f20fa9b30bc"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:06 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:48 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: a0487434-e42i-41ba-9a31-a6820d41a060"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 9646d356-e42i-43f1-b67d-b463823c2c43"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:06 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:49 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: e9997afe-e42i-4343-bc16-18ca6cb0ee9a"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 4290c9d7-e42i-45c3-8e31-f552a86b312c"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:08 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:50 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 226c1763-e42i-4f25-867e-0644f68f7e06"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 7cccf081-e42i-4972-b881-88255d821f20"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:03 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:45 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 712ca6b4-e42i-43b2-a365-8d2d1d93a3c5"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: b02aadf8-e42i-4370-9424-e17b2231bf9f"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:04 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:46 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 2d8e780d-e42i-4e9d-a572-eb9a3e9625cf"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 9295cedd-e42i-4eb8-b7e5-14370f74ab7d"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:05 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:47 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 407d145c-e42i-42b4-808c-0c76c4608f5f"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 1c4126bf-e42i-421a-8f40-c4ca5b921fd6"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:03 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:44 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: dc14d748-e42i-4c8f-86d7-b489e3d11cb4"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 6decf784-e42i-4166-bcde-f48dc3c28235"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:02 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:44 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:54:51.914Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: ef8f4728-e42i-410a-b000-4dc6899af961"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: a96dac0c-e42i-4169-b790-2c29169afa08"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 05 2026, 11:56:01 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 06 2026, 11:54:43 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-business-supreme-visa",
+    "cardName": "Axis Bank Business Supreme Visa",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-06T11:52:16.762Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Card Benefits"
+      },
+      {
+        "type": "context",
+        "text": "Terms and Conditions"
+      },
+      {
+        "type": "removed",
+        "text": "A Commercial credit card which is"
+      },
+      {
+        "type": "removed",
+        "text": "easy on your pocket Tailored options basis your needs!"
+      },
+      {
+        "type": "added",
+        "text": "A commercial credit card which is"
+      },
+      {
+        "type": "added",
+        "text": "easy on your pocket"
+      },
+      {
+        "type": "context",
+        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
+      },
+      {
+        "type": "context",
+        "text": "Please click here to view the terms and conditions."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "icici-bank-makemytrip-credit-card",
     "cardName": "MakeMyTrip Credit Card",
     "issuerName": "ICICI Bank",
@@ -116,58 +1172,6 @@
       {
         "type": "removed",
         "text": "Customer Rights Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-giga-business-credit-card-apply-for-giga-business-card-online",
-    "cardName": "Giga Business Credit Card: Apply for Giga Business Card Online",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/giga-business-credit-card/onboarding",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.436Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Reward Point/Cashback Redemption & Validity"
-      },
-      {
-        "type": "context",
-        "text": "Application Channels"
-      },
-      {
-        "type": "removed",
-        "text": "2. Send the text &#34;Credit Card&#34; to this number."
-      },
-      {
-        "type": "context",
-        "text": "Card features that enable your Business"
-      },
-      {
-        "type": "context",
-        "text": "Upto 55 days Extended Interest Free Credit Period."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Credit card for freelancers"
-      },
-      {
-        "type": "context",
-        "text": "Benefits of business credit card"
-      },
-      {
-        "type": "removed",
-        "text": "FX Services"
       }
     ],
     "community": {
@@ -500,42 +1504,6 @@
       {
         "type": "context",
         "text": "HDFC Bank Credit Card Reviews"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-key-fact-statement",
-    "cardName": "Key fact Statement",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/services/key-fact-statement-corporate-cards",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.433Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Key fact Statement - Corporate Card"
-      },
-      {
-        "type": "context",
-        "text": "Key fact Statement - Corporate Card"
-      },
-      {
-        "type": "removed",
-        "text": "Key fact Statement - Corporate Card"
-      },
-      {
-        "type": "context",
-        "text": "KFS in English"
-      },
-      {
-        "type": "context",
-        "text": "KFS in Assamese"
       }
     ],
     "community": {
@@ -2272,62 +3240,6 @@
     }
   },
   {
-    "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
-    "cardName": "PhonePe HDFC Bank Uno Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.424Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "PhonePe HDFC Bank Uno Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "PhonePe HDFC Uno Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Get 2% Reward Points on select PhonePe Categories Spends."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Disclaimer - You are being redirected to a third-party website outside HDFC Bank's domain"
-      },
-      {
-        "type": "context",
-        "text": "Proceed"
-      },
-      {
-        "type": "removed",
-        "text": "FX Services"
-      },
-      {
-        "type": "removed",
-        "text": "Empanelled AMCs for Alternate Products"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-tata-neu-infinity-hdfc-bank-credit-card",
     "cardName": "Tata Neu Infinity HDFC Bank Credit Card",
     "issuerName": "HDFC Bank",
@@ -2376,34 +3288,6 @@
       {
         "type": "removed",
         "text": "Empanelled AMCs for Alternate Products"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-flipkart-wholesale-credit-card",
-    "cardName": "Flipkart Wholesale Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/flipkart-wholesale-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.423Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "The credit limit on your Flipkart Wholesale HDFC Bank Credit Card will be determined based on various factors such as your income, credit history, and existing relationship with the bank. The bank will inform you of your approved credit limit after your application is processed."
-      },
-      {
-        "type": "context",
-        "text": "FX Services (New)"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card Customer Care"
       }
     ],
     "community": {
@@ -2648,162 +3532,6 @@
       {
         "type": "context",
         "text": "For 1% CashBack on all other spends (except EMI spends, Rental, Fuel, and Education Spends) – CashBack accrual capped at ₹1000 per month."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-pixel-go-credit-card",
-    "cardName": "Pixel Go Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/pixel-go-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.421Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Access PIXEL Go: Look for the in-app nudge or notification on the PayZapp Home Page to access PIXEL Go."
-      },
-      {
-        "type": "context",
-        "text": "Set it up by selecting your billing cycle date."
-      },
-      {
-        "type": "removed",
-        "text": "Activate & Go – Verify your email ID and click \"Activate & Proceed\"."
-      },
-      {
-        "type": "added",
-        "text": "Activate & Go – Verify your email ID and click &#34;Activate & Proceed&#34;."
-      },
-      {
-        "type": "context",
-        "text": "Done! Your PIXEL Go Credit Card is instantly activated and ready for use."
-      },
-      {
-        "type": "context",
-        "text": "(Note: Customers applying for PIXEL Credit Card via PayZapp will be issued with both RuPay & Visa network cards with RuPay as a Digital Card and Visa as a physical plastic card to your registered postal address as a standard issuance process. Please note a single consolidated PIXEL statement will be generated for both the cards together every month.)"
-      },
-      {
-        "type": "context",
-        "text": "Set-up UPI PIN"
-      },
-      {
-        "type": "context",
-        "text": "Set Up Your UPI PIN in a few steps:"
-      },
-      {
-        "type": "removed",
-        "text": "Open PayZapp and tap on \"View PIXEL Home\" on the home screen"
-      },
-      {
-        "type": "removed",
-        "text": "Navigate to Settings > \"Set RuPay UPI\""
-      },
-      {
-        "type": "added",
-        "text": "Open PayZapp and tap on &#34;View PIXEL Home&#34; on the home screen"
-      },
-      {
-        "type": "added",
-        "text": "Navigate to Settings > &#34;Set RuPay UPI&#34;"
-      },
-      {
-        "type": "context",
-        "text": "Verify your OTP, set your card PIN, and you're all set!"
-      },
-      {
-        "type": "context",
-        "text": "MyCards Benefits​"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "If you find your Card is not Auto-linked, please follow 4 simple steps to link your HDFC Bank PIXEL RuPay Card on PayZapp:​"
-      },
-      {
-        "type": "context",
-        "text": "Open PayZapp and tap the menu bar on the top left corner. ​"
-      },
-      {
-        "type": "removed",
-        "text": "Go to \"UPI Accounts\" under Account Management.​"
-      },
-      {
-        "type": "removed",
-        "text": "Under Credit Cards, tap \"Add New\" and select HDFC Bank Credit Card.​"
-      },
-      {
-        "type": "added",
-        "text": "Go to &#34;UPI Accounts&#34; under Account Management.​"
-      },
-      {
-        "type": "added",
-        "text": "Under Credit Cards, tap &#34;Add New&#34; and select HDFC Bank Credit Card.​"
-      },
-      {
-        "type": "context",
-        "text": "Enter the last 6 digits of your HDFC Bank PIXEL RuPay Credit Card and its expiry date, then proceed.​"
-      },
-      {
-        "type": "context",
-        "text": "Verify with OTP, enter your credit card PIN, and create your UPI PIN.​"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "You can also raise a query ticket within the app if you need more help by clicking “Raise a Ticket”, and the service team will respond to your query in the app."
-      },
-      {
-        "type": "context",
-        "text": "How to Raise a Ticket?"
-      },
-      {
-        "type": "removed",
-        "text": "Tap \"?\" on the PIXEL Play Credit Card Home Page."
-      },
-      {
-        "type": "added",
-        "text": "Tap &#34;?&#34; on the PIXEL Play Credit Card Home Page."
-      },
-      {
-        "type": "context",
-        "text": "Choose the relevant category and query."
-      },
-      {
-        "type": "removed",
-        "text": "If your query isn’t listed, select \"My query is not listed\" to raise a ticket."
-      },
-      {
-        "type": "removed",
-        "text": "Joining/Renewal Membership Fee: ₹250/- + Applicable Taxes"
-      },
-      {
-        "type": "added",
-        "text": "If your query isn’t listed, select &#34;My query is not listed&#34; to raise a ticket."
-      },
-      {
-        "type": "added",
-        "text": "Joining/Renewal Membership Fee: ₹250/- &#43; Applicable Taxes"
-      },
-      {
-        "type": "context",
-        "text": "Spend ₹10,000 in the first 90 days and get Joining fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "Spend ₹50,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off."
       }
     ],
     "community": {
@@ -3948,234 +4676,6 @@
     }
   },
   {
-    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
-    "cardName": "Diners Club Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.418Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black METAL Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "2X Rewards on Weekend Dining"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Annual memberships of Club Marriott, Amazon Prime and Swiggy One on 1.5 Lakh spends in first 90 days"
-      },
-      {
-        "type": "context",
-        "text": "Lounge Benefits"
-      },
-      {
-        "type": "removed",
-        "text": "Unlimited lounge access to 1,300+ lounges in India and abroad for primary and add-on card members."
-      },
-      {
-        "type": "added",
-        "text": "Unlimited lounge access to 1,300&#43; lounges in India and abroad for primary and add-on card members."
-      },
-      {
-        "type": "context",
-        "text": "For Domestic lounge list, click here"
-      },
-      {
-        "type": "context",
-        "text": "For International lounge list, please check Diners Travel Tool App"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Additional Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Travel Benefits"
-      },
-      {
-        "type": "removed",
-        "text": "Unlimited Airport lounge access to 1300+ Lounges in India and worldwide for primary and add-on card members"
-      },
-      {
-        "type": "added",
-        "text": "Unlimited Airport lounge access to 1300&#43; Lounges in India and worldwide for primary and add-on card members"
-      },
-      {
-        "type": "context",
-        "text": "2% on all your foreign currency spends*"
-      },
-      {
-        "type": "context",
-        "text": "Up to 10X Reward Points on spending via SmartBuy . Redeem up to 70% of booking value through Reward Points"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Cashback Benefit - 1% Cashback on International transactions (up to Rs.1,000/- per statement cycle)."
-      },
-      {
-        "type": "context",
-        "text": "Milestone Benefit – Get Rs. 2,000 worth Make My Trip/Clear Trip/Yatra/Ease My Trip voucher on Rs.1,50,000 in a year International spends after activating GVP."
-      },
-      {
-        "type": "removed",
-        "text": "Registration / Annual Fee: Rs. 199 + GST"
-      },
-      {
-        "type": "added",
-        "text": "Registration / Annual Fee: Rs. 199 &#43; GST"
-      },
-      {
-        "type": "context",
-        "text": "Insurance Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Air accident insurance worth ₹2 crore"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "context",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "removed",
-        "text": "Send \" Credit Card \"."
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "context",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "context",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points Redemption against each category can be redeemed at:"
-      },
-      {
-        "type": "context",
-        "text": "1 Reward point Equivalent to"
-      },
-      {
-        "type": "removed",
-        "text": "SmartBuy (Flight and hotel bookings)"
-      },
-      {
-        "type": "removed",
-        "text": "₹1"
-      },
-      {
-        "type": "removed",
-        "text": "Airmiles conversion"
-      },
-      {
-        "type": "removed",
-        "text": "Up to 1.0 airmile"
-      },
-      {
-        "type": "removed",
-        "text": "Products and Voucher"
-      },
-      {
-        "type": "removed",
-        "text": "up to ₹0.50"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback"
-      },
-      {
-        "type": "removed",
-        "text": "up to ₹0.30"
-      },
-      {
-        "type": "added",
-        "text": "SmartBuy (Flight and hotel bookings) ₹1"
-      },
-      {
-        "type": "added",
-        "text": "Airmiles conversion Up to 1.0 airmile"
-      },
-      {
-        "type": "added",
-        "text": "Products and Voucher up to ₹0.50"
-      },
-      {
-        "type": "added",
-        "text": "Cashback up to ₹0.30"
-      },
-      {
-        "type": "context",
-        "text": "Redemption Limit"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points can be redeemed up to 70% of the booking value for Flights and Hotel booking. The remaining amount will have to be paid via Credit Card."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "10,000 Bonus Reward Points"
-      },
-      {
-        "type": "context",
-        "text": "Apply Now"
-      },
-      {
-        "type": "removed",
-        "text": "FX Services (New)"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card Customer Care"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-business-corporate-regalia-credit-card",
     "cardName": "Business Corporate Regalia Credit Card",
     "issuerName": "HDFC Bank",
@@ -5024,34 +5524,6 @@
     }
   },
   {
-    "id": "hdfc-bank-paytm-select-business-credit-card",
-    "cardName": "Paytm Select Business Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-select-business-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.415Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Apply Now"
-      },
-      {
-        "type": "context",
-        "text": "FX Services (New)"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card Customer Care"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-paytm-select-credit-card",
     "cardName": "Paytm Select Credit Card",
     "issuerName": "HDFC Bank",
@@ -5404,154 +5876,6 @@
       {
         "type": "context",
         "text": "First Year Fee waived upon spending ₹45,000 (Non-EMI Spends) within the first 90 days"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-doctor-s-regalia-credit-card",
-    "cardName": "Doctor’s Regalia Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/doctors-regalia-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-12-05T11:57:07.413Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Dining Delights"
-      },
-      {
-        "type": "context",
-        "text": "Exclusive complimentary Dineout Passport Membership."
-      },
-      {
-        "type": "removed",
-        "text": "Assured flat 25% off at 2000+ premium restaurants"
-      },
-      {
-        "type": "removed",
-        "text": "1+1 on buffet at 200+ restaurants"
-      },
-      {
-        "type": "added",
-        "text": "Assured flat 25% off at 2000&#43; premium restaurants"
-      },
-      {
-        "type": "added",
-        "text": "1&#43;1 on buffet at 200&#43; restaurants"
-      },
-      {
-        "type": "context",
-        "text": "Banking Benefits"
-      },
-      {
-        "type": "context",
-        "text": "As part of our elite circle, you enjoy world-class privileges and great saving opportunities."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Click Here to check the list of lounges"
-      },
-      {
-        "type": "context",
-        "text": "Using Priority Pass, you and your add on member can together avail up to 6 Complimentary Lounge Access per calendar year, outside India."
-      },
-      {
-        "type": "removed",
-        "text": "If you exceed the 6 Complimentary visits, you will be charged at US $27 + GST per visit"
-      },
-      {
-        "type": "added",
-        "text": "If you exceed the 6 Complimentary visits, you will be charged at US $27 &#43; GST per visit"
-      },
-      {
-        "type": "context",
-        "text": "Please note: Priority Pass in India will attract charges on your Credit Card. Click here to know more. You can visit www.prioritypass.com for list of lounge details."
-      },
-      {
-        "type": "context",
-        "text": "To know about your lounge access history"
-      },
-      {
-        "type": "removed",
-        "text": "Please write a mail to pp@prioritypass.com.hk . Please provide name, complete 18 digit Priority Pass number and state that PP Membership is via HDFC Bank program. If there is more than 1 Priority Pass number (belonging to add on PP holders), then please provide all the PP Numbers."
-      },
-      {
-        "type": "added",
-        "text": "Please write a mail to pp&#64;prioritypass.com.hk . Please provide name, complete 18 digit Priority Pass number and state that PP Membership is via HDFC Bank program. If there is more than 1 Priority Pass number (belonging to add on PP holders), then please provide all the PP Numbers."
-      },
-      {
-        "type": "context",
-        "text": "Visa/Mastercard Lounge Access Program"
-      },
-      {
-        "type": "context",
-        "text": "Complimentary Airport Lounge Access within India"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "You can customise your travel, shopping and business experiences with our Concierge Assistance"
-      },
-      {
-        "type": "context",
-        "text": "Toll Free No.: 1860 425 1188"
-      },
-      {
-        "type": "removed",
-        "text": "Email ID: regalia.support@smartbuyoffers.co"
-      },
-      {
-        "type": "added",
-        "text": "Email ID: regalia.support&#64;smartbuyoffers.co"
-      },
-      {
-        "type": "context",
-        "text": "EXCLUSIVE TRAVEL PORTAL"
-      },
-      {
-        "type": "context",
-        "text": "Unleash the power of your Reward Points like never before on https://offers.smartbuy.hdfc.bank.in/v2/regalia/home , an exclusive portal for Regalia credit cardholders."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "You can use your card to make quick transactions at merchant locations accepting contactless cards."
-      },
-      {
-        "type": "context",
-        "text": "Please note that in India, payment through contactless mode is allowed for a maximum of ₹ 5000 for a single transaction where you are not asked to input your Credit Card PIN. However, if the amount is higher than or equal to ₹ 5000, the card holder has to enter the Credit Card PIN for security reasons."
-      },
-      {
-        "type": "removed",
-        "text": "First Year Membership Fee – ₹ 2500/- + Applicable Taxes, Renewal Membership Fee – ₹ 2500/- + Applicable Taxes"
-      },
-      {
-        "type": "added",
-        "text": "First Year Membership Fee – ₹ 2500/- &#43; Applicable Taxes, Renewal Membership Fee – ₹ 2500/- &#43; Applicable Taxes"
-      },
-      {
-        "type": "context",
-        "text": "Welcome Benefit of 2500 Reward Points and renewal benefit of 2500 Reward Points (applicable only after the membership fee is realised and not applicable when the fee is waived off)* Terms & Conditions Apply"
-      },
-      {
-        "type": "context",
-        "text": "Spend ₹ 3L in 12 Months and get Renewal Fee waived for next renewal year."
       }
     ],
     "community": {
@@ -6140,54 +6464,6 @@
       {
         "type": "context",
         "text": "Renewal Year Fee waived upon spending ₹25,000 in the 12 months period"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-maruti-suzuki-nexa-allmiles-credit-card",
-    "cardName": "Maruti Suzuki NEXA AllMiles Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/maruti-suzuki-nexa-allmiles-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-12-05T11:57:07.410Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Card Safety"
-      },
-      {
-        "type": "context",
-        "text": "Fees & Renewal"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Membership Fee: ₹500 + Applicable Taxes"
-      },
-      {
-        "type": "removed",
-        "text": "Membership Renewal Fee 2nd year onwards: ₹500+ Applicable Taxes per year"
-      },
-      {
-        "type": "added",
-        "text": "Joining Membership Fee: ₹500 &#43; Applicable Taxes"
-      },
-      {
-        "type": "added",
-        "text": "Membership Renewal Fee 2nd year onwards: ₹500&#43; Applicable Taxes per year"
-      },
-      {
-        "type": "context",
-        "text": "On annual spends of ₹2,00,000 or more renewal fee is waived off on your Swiggy HDFC Bank Credit Card."
-      },
-      {
-        "type": "context",
-        "text": "Annual fees: Waiver on first year's membership on card spends of ₹15,000 within the first 90 days"
       }
     ],
     "community": {
@@ -8344,94 +8620,6 @@
     }
   },
   {
-    "id": "hdfc-bank-retailio-hdfc-bank-credit-card",
-    "cardName": "Retailio HDFC Bank Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/retailio-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-12-05T11:57:07.398Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Retailio HDFC Bank Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "Retailio HDFC Bank Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Retailio Business Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Important information"
-      },
-      {
-        "type": "context",
-        "text": "Important Terms and Conditions"
-      },
-      {
-        "type": "removed",
-        "text": "2. Send the text &#34;Credit Card&#34; to this number."
-      },
-      {
-        "type": "context",
-        "text": "Reward Points"
-      },
-      {
-        "type": "context",
-        "text": "View and redeem points at the push of a button"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Scenario 2: Suppose the merchant spends ₹10,000 on business essentials 5% of ₹10​, 000 &#61; ₹500"
-      },
-      {
-        "type": "context",
-        "text": "Cashback given to merchant &#61; ₹250 (Capping at ₹250)"
-      },
-      {
-        "type": "removed",
-        "text": "FX Services"
-      },
-      {
-        "type": "removed",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Rights Policy"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Protection Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-moneyback-credit-card",
     "cardName": "MoneyBack Credit Card",
     "issuerName": "HDFC Bank",
@@ -9856,62 +10044,6 @@
     }
   },
   {
-    "id": "hdfc-bank-tata-neu-plus-hdfc-bank-credit-card",
-    "cardName": "Tata Neu Plus HDFC Bank Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.388Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Tata Card - Apply for Tata Neu Plus Credit Card Online | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "Tata Neu Plus Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Tata Neu Plus Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "₹499 welcome NeuCoins"
-      },
-      {
-        "type": "context",
-        "text": "Apply Now"
-      },
-      {
-        "type": "removed",
-        "text": "FX Services"
-      },
-      {
-        "type": "removed",
-        "text": "Empanelled AMCs for Alternate Products"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-swiggy-hdfc-bank-credit-card",
     "cardName": "Swiggy HDFC Bank Credit Card",
     "issuerName": "HDFC Bank",
@@ -10052,450 +10184,6 @@
       {
         "type": "removed",
         "text": "Customer Rights Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: cff940a9-e42i-4722-81a5-6e660e71a809"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d97d3f76-e42i-443d-8299-8dfc0d65867f"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:17 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:09 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: a53e9972-e42i-409c-ba2e-0f25495c10b7"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 5922b704-e42i-4327-b983-7bf8bb67019c"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:15 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:07 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 351ea179-e42i-487f-acc2-8df94b246d0f"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 5ff737d2-e42i-4000-81ab-6b999564475c"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:14 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:06 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 99fc4ae0-e42i-4d7f-b3a6-b4edb13b4d24"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: a0487434-e42i-41ba-9a31-a6820d41a060"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:15 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:06 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 9846b69d-e42i-4d4a-8cc1-1d80d27669b2"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: e9997afe-e42i-4343-bc16-18ca6cb0ee9a"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:16 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:08 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: deb9290f-e42i-4495-9aac-188c01d9d65c"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 226c1763-e42i-4f25-867e-0644f68f7e06"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:12 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:03 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: d2a400a2-e42i-4aa0-be14-0d353dbd42df"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 712ca6b4-e42i-43b2-a365-8d2d1d93a3c5"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:13 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:04 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 2eff026a-e42i-4103-9167-b2e94f7eaaa7"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 2d8e780d-e42i-4e9d-a572-eb9a3e9625cf"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:13 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:05 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 15f326c0-e42i-4fe1-ad7c-46096a6683fd"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 407d145c-e42i-42b4-808c-0c76c4608f5f"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:11 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:03 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.321Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: c9f64072-e42i-4f8b-a276-23512d3cc9a1"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: dc14d748-e42i-4c8f-86d7-b489e3d11cb4"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:10 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:02 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:56:09.320Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 411bb712-e42i-46a3-9e16-fdf1bbc9a356"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: ef8f4728-e42i-410a-b000-4dc6899af961"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 04 2026, 04:19:10 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 05 2026, 11:56:01 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-business-supreme-visa",
-    "cardName": "Axis Bank Business Supreme Visa",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:55:17.655Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Card Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Terms and Conditions"
-      },
-      {
-        "type": "removed",
-        "text": "A commercial credit card which is"
-      },
-      {
-        "type": "removed",
-        "text": "easy on your pocket"
-      },
-      {
-        "type": "added",
-        "text": "A Commercial credit card which is"
-      },
-      {
-        "type": "added",
-        "text": "easy on your pocket Tailored options basis your needs!"
-      },
-      {
-        "type": "context",
-        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
-      },
-      {
-        "type": "context",
-        "text": "Please click here to view the terms and conditions."
       }
     ],
     "community": {
@@ -13408,70 +13096,6 @@
       {
         "type": "context",
         "text": "Platinum Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-phonepe-hdfc-bank-ultimo-credit-card",
-    "cardName": "PhonePe HDFC Bank Ultimo Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-29T11:59:42.586Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Capital Gains Accounts Scheme (CGAS)"
-      },
-      {
-        "type": "context",
-        "text": "Reinvest gains without losing tax exemption"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "Bajaj General Health Guard - Family Floater"
-      },
-      {
-        "type": "context",
-        "text": "Bajaj General Health Guard - Individual"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Proceed"
-      },
-      {
-        "type": "context",
-        "text": "FX Services"
-      },
-      {
-        "type": "added",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "added",
-        "text": "Customer Rights Policy"
-      },
-      {
-        "type": "added",
-        "text": "Customer Protection Policy"
       }
     ],
     "community": {
@@ -18364,734 +17988,6 @@
     }
   },
   {
-    "id": "hdfc-bank-diners-privilege-credit-card-old-url",
-    "cardName": "Diners Privilege Credit Card (old URL)",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-privilege-old-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-27T12:19:20.183Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Apply for Diners Privilege Credit Card Online – Credit Cards | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "Popular 8"
-      },
-      {
-        "type": "context",
-        "text": "Kids 2"
-      },
-      {
-        "type": "added",
-        "text": "Others 13"
-      },
-      {
-        "type": "added",
-        "text": "Capital Gains Accounts Scheme (CGAS)"
-      },
-      {
-        "type": "added",
-        "text": "Reinvest gains without losing tax exemption"
-      },
-      {
-        "type": "added",
-        "text": "Capital Gains Accounts Scheme (CGAS)"
-      },
-      {
-        "type": "added",
-        "text": "Reinvest gains without losing tax exemption"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Health Guard - Family Floater"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Health Guard - Individual"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Two-Wheeler Insurance"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Private Car Insurance Policy"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Long Term Two Wheeler Insurance"
-      },
-      {
-        "type": "added",
-        "text": "PayZapp for NRIs"
-      },
-      {
-        "type": "context",
-        "text": "Diners Privilege Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "'Buy One Get One' On BookMyShow"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Cashback Benefit - 1% Cashback on International transactions (up to Rs.1,000/- per statement cycle)."
-      },
-      {
-        "type": "context",
-        "text": "Milestone Benefit – Get Rs. 2,000 worth Make My Trip/Clear Trip/Yatra/Ease My Trip voucher on Rs.1,50,000 in a year International spends after activating GVP."
-      },
-      {
-        "type": "removed",
-        "text": "Registration / Annual Fee: Rs. 199 + GST"
-      },
-      {
-        "type": "added",
-        "text": "Registration / Annual Fee: Rs. 199 &#43; GST"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points & Redemption Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points Accrual:"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Reward Point Redemption:"
-      },
-      {
-        "type": "context",
-        "text": "You can redeem your Reward Points on Smartbuy or NetBanking."
-      },
-      {
-        "type": "removed",
-        "text": "Flights and hotel bookings via Smartbuy at a value of 1 RP = Rs 0.5"
-      },
-      {
-        "type": "added",
-        "text": "Flights and hotel bookings via Smartbuy at a value of 1 RP &#61; Rs 0.5"
-      },
-      {
-        "type": "context",
-        "text": "Redeem Rewards Points on exclusive reward redemption catalogue for HDFC Bank Diners Club Privilege Credit Card 1 RP upto Rs 0.35"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback at a value of 1 RP = Rs 0.20."
-      },
-      {
-        "type": "added",
-        "text": "Cashback at a value of 1 RP &#61; Rs 0.20."
-      },
-      {
-        "type": "context",
-        "text": "To access SmartBuy, please click on Visit https://offers.smartbuy.hdfc.bank.in/v2/diners_privilege/home"
-      },
-      {
-        "type": "context",
-        "text": "Insurance & Comprehensive Protection Benefits"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "context",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "removed",
-        "text": "Send \" Credit Card \"."
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "context",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "context",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Revolving Credit"
-      },
-      {
-        "type": "context",
-        "text": "Application Channels"
-      },
-      {
-        "type": "removed",
-        "text": "Joining/Renewal Membership Fee – ₹1,000/- + Applicable Taxes"
-      },
-      {
-        "type": "added",
-        "text": "Joining/Renewal Membership Fee – ₹1,000/- &#43; Applicable Taxes"
-      },
-      {
-        "type": "context",
-        "text": "Spend ₹3,00,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off."
-      },
-      {
-        "type": "context",
-        "text": "Click here to view details of HDFC Bank Diners Club Privilege Credit Card Fees and Charges."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points Redemption against each category can be redeemed at:"
-      },
-      {
-        "type": "context",
-        "text": "1 Reward Point Equivalent to"
-      },
-      {
-        "type": "removed",
-        "text": "SmartBuy (Flight and hotel bookings)"
-      },
-      {
-        "type": "removed",
-        "text": "₹0.5"
-      },
-      {
-        "type": "removed",
-        "text": "Exclusive Catalogue"
-      },
-      {
-        "type": "removed",
-        "text": "Up to ₹0.35"
-      },
-      {
-        "type": "removed",
-        "text": "Select restaurants"
-      },
-      {
-        "type": "removed",
-        "text": "₹0.50"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback"
-      },
-      {
-        "type": "removed",
-        "text": "up to ₹0.20"
-      },
-      {
-        "type": "added",
-        "text": "SmartBuy (Flight and hotel bookings) ₹0.5"
-      },
-      {
-        "type": "added",
-        "text": "Exclusive Catalogue Up to ₹0.35"
-      },
-      {
-        "type": "added",
-        "text": "Cashback up to ₹0.20"
-      },
-      {
-        "type": "context",
-        "text": "*For detailed TandC on Reward Points Program Click here"
-      },
-      {
-        "type": "context",
-        "text": "Click here, for further details on the process to redeem Reward Points"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "The Diners Club Privilege Credit Card offers several exclusive benefits. Cardholders enjoy a range of privileges, including 'Buy 1 Get 1 Free' on entertainment through BookMyShow, 5X reward points on popular dining platforms, and quarterly vouchers as milestone benefits on spends, along with two complimentary airport lounge accesses every quarter, enhancing the travel experience, and so much more!"
-      },
-      {
-        "type": "context",
-        "text": "Is the Diners Club Privilege Credit Card free?"
-      },
-      {
-        "type": "removed",
-        "text": "While the HDFC Bank Diners Club Privilege Credit Card comes with a lot of benefits, it is not free. Cardholders typically incur an annual fee/renewal membership of ₹1000+ GST, giving access to the exclusive features and rewards associated with this Credit Card. The annual fee is compensated by a range of benefits such as welcome bonus, milestone benefits and reward points."
-      },
-      {
-        "type": "added",
-        "text": "While the HDFC Bank Diners Club Privilege Credit Card comes with a lot of benefits, it is not free. Cardholders typically incur an annual fee/renewal membership of ₹1000&#43; GST, giving access to the exclusive features and rewards associated with this Credit Card. The annual fee is compensated by a range of benefits such as welcome bonus, milestone benefits and reward points."
-      },
-      {
-        "type": "context",
-        "text": "What are the documents required for the HDFC Bank Diners Club Privilege Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "Documents required for the Diners Club Privilege Credit Card include:"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Bank statements"
-      },
-      {
-        "type": "context",
-        "text": "What are the annual Fee and Charges for the HDFC Bank Diners Club Privilege Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Membership Fee: ₹1,000 + applicable taxes"
-      },
-      {
-        "type": "added",
-        "text": "Membership Fee: ₹1,000 &#43; applicable taxes"
-      },
-      {
-        "type": "context",
-        "text": "Renewal Fee Waiver: Spend ₹3,00,000 or more in a year before renewal and enjoy a fee waiver, rewarding your spending."
-      },
-      {
-        "type": "context",
-        "text": "How to Use the HDFC Bank Diners Club Privilege Credit Card?"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Welcome vouchers"
-      },
-      {
-        "type": "context",
-        "text": "Apply Now"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card Customer Care"
-      },
-      {
-        "type": "added",
-        "text": "FX Services"
-      },
-      {
-        "type": "added",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "added",
-        "text": "Customer Rights Policy"
-      },
-      {
-        "type": "added",
-        "text": "Customer Protection Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-privilege-credit-card",
-    "cardName": "Diners Privilege Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-27T12:19:20.169Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Apply for Diners Privilege Credit Card Online – Credit Cards | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "Popular 8"
-      },
-      {
-        "type": "context",
-        "text": "Kids 2"
-      },
-      {
-        "type": "added",
-        "text": "Others 13"
-      },
-      {
-        "type": "added",
-        "text": "Capital Gains Accounts Scheme (CGAS)"
-      },
-      {
-        "type": "added",
-        "text": "Reinvest gains without losing tax exemption"
-      },
-      {
-        "type": "added",
-        "text": "Capital Gains Accounts Scheme (CGAS)"
-      },
-      {
-        "type": "added",
-        "text": "Reinvest gains without losing tax exemption"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "added",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Health Guard - Family Floater"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Health Guard - Individual"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Two-Wheeler Insurance"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Private Car Insurance Policy"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Long Term Two Wheeler Insurance"
-      },
-      {
-        "type": "added",
-        "text": "PayZapp for NRIs"
-      },
-      {
-        "type": "context",
-        "text": "Diners Privilege Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "'Buy One Get One' On BookMyShow"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Cashback Benefit - 1% Cashback on International transactions (up to Rs.1,000/- per statement cycle)."
-      },
-      {
-        "type": "context",
-        "text": "Milestone Benefit – Get Rs. 2,000 worth Make My Trip/Clear Trip/Yatra/Ease My Trip voucher on Rs.1,50,000 in a year International spends after activating GVP."
-      },
-      {
-        "type": "removed",
-        "text": "Registration / Annual Fee: Rs. 199 + GST"
-      },
-      {
-        "type": "added",
-        "text": "Registration / Annual Fee: Rs. 199 &#43; GST"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points & Redemption Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points Accrual:"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Reward Point Redemption:"
-      },
-      {
-        "type": "context",
-        "text": "You can redeem your Reward Points on Smartbuy or NetBanking."
-      },
-      {
-        "type": "removed",
-        "text": "Flights and hotel bookings via Smartbuy at a value of 1 RP = Rs 0.5"
-      },
-      {
-        "type": "added",
-        "text": "Flights and hotel bookings via Smartbuy at a value of 1 RP &#61; Rs 0.5"
-      },
-      {
-        "type": "context",
-        "text": "Redeem Rewards Points on exclusive reward redemption catalogue for HDFC Bank Diners Club Privilege Credit Card 1 RP upto Rs 0.35"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback at a value of 1 RP = Rs 0.20."
-      },
-      {
-        "type": "added",
-        "text": "Cashback at a value of 1 RP &#61; Rs 0.20."
-      },
-      {
-        "type": "context",
-        "text": "To access SmartBuy, please click on Visit https://offers.smartbuy.hdfc.bank.in/v2/diners_privilege/home"
-      },
-      {
-        "type": "context",
-        "text": "Insurance & Comprehensive Protection Benefits"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "context",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "removed",
-        "text": "Send \" Credit Card \"."
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "context",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "context",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Revolving Credit"
-      },
-      {
-        "type": "context",
-        "text": "Application Channels"
-      },
-      {
-        "type": "removed",
-        "text": "Joining/Renewal Membership Fee – ₹1,000/- + Applicable Taxes"
-      },
-      {
-        "type": "added",
-        "text": "Joining/Renewal Membership Fee – ₹1,000/- &#43; Applicable Taxes"
-      },
-      {
-        "type": "context",
-        "text": "Spend ₹3,00,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off."
-      },
-      {
-        "type": "context",
-        "text": "Click here to view details of HDFC Bank Diners Club Privilege Credit Card Fees and Charges."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points Redemption against each category can be redeemed at:"
-      },
-      {
-        "type": "context",
-        "text": "1 Reward Point Equivalent to"
-      },
-      {
-        "type": "removed",
-        "text": "SmartBuy (Flight and hotel bookings)"
-      },
-      {
-        "type": "removed",
-        "text": "₹0.5"
-      },
-      {
-        "type": "removed",
-        "text": "Exclusive Catalogue"
-      },
-      {
-        "type": "removed",
-        "text": "Up to ₹0.35"
-      },
-      {
-        "type": "removed",
-        "text": "Select restaurants"
-      },
-      {
-        "type": "removed",
-        "text": "₹0.50"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback"
-      },
-      {
-        "type": "removed",
-        "text": "up to ₹0.20"
-      },
-      {
-        "type": "added",
-        "text": "SmartBuy (Flight and hotel bookings) ₹0.5"
-      },
-      {
-        "type": "added",
-        "text": "Exclusive Catalogue Up to ₹0.35"
-      },
-      {
-        "type": "added",
-        "text": "Cashback up to ₹0.20"
-      },
-      {
-        "type": "context",
-        "text": "*For detailed TandC on Reward Points Program Click here"
-      },
-      {
-        "type": "context",
-        "text": "Click here, for further details on the process to redeem Reward Points"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "The Diners Club Privilege Credit Card offers several exclusive benefits. Cardholders enjoy a range of privileges, including 'Buy 1 Get 1 Free' on entertainment through BookMyShow, 5X reward points on popular dining platforms, and quarterly vouchers as milestone benefits on spends, along with two complimentary airport lounge accesses every quarter, enhancing the travel experience, and so much more!"
-      },
-      {
-        "type": "context",
-        "text": "Is the Diners Club Privilege Credit Card free?"
-      },
-      {
-        "type": "removed",
-        "text": "While the HDFC Bank Diners Club Privilege Credit Card comes with a lot of benefits, it is not free. Cardholders typically incur an annual fee/renewal membership of ₹1000+ GST, giving access to the exclusive features and rewards associated with this Credit Card. The annual fee is compensated by a range of benefits such as welcome bonus, milestone benefits and reward points."
-      },
-      {
-        "type": "added",
-        "text": "While the HDFC Bank Diners Club Privilege Credit Card comes with a lot of benefits, it is not free. Cardholders typically incur an annual fee/renewal membership of ₹1000&#43; GST, giving access to the exclusive features and rewards associated with this Credit Card. The annual fee is compensated by a range of benefits such as welcome bonus, milestone benefits and reward points."
-      },
-      {
-        "type": "context",
-        "text": "What are the documents required for the HDFC Bank Diners Club Privilege Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "Documents required for the Diners Club Privilege Credit Card include:"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Bank statements"
-      },
-      {
-        "type": "context",
-        "text": "What are the annual Fee and Charges for the HDFC Bank Diners Club Privilege Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Membership Fee: ₹1,000 + applicable taxes"
-      },
-      {
-        "type": "added",
-        "text": "Membership Fee: ₹1,000 &#43; applicable taxes"
-      },
-      {
-        "type": "context",
-        "text": "Renewal Fee Waiver: Spend ₹3,00,000 or more in a year before renewal and enjoy a fee waiver, rewarding your spending."
-      },
-      {
-        "type": "context",
-        "text": "How to Use the HDFC Bank Diners Club Privilege Credit Card?"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Welcome vouchers"
-      },
-      {
-        "type": "context",
-        "text": "Apply Now"
-      },
-      {
-        "type": "removed",
-        "text": "Credit Card Customer Care"
-      },
-      {
-        "type": "added",
-        "text": "FX Services"
-      },
-      {
-        "type": "added",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "added",
-        "text": "Customer Rights Policy"
-      },
-      {
-        "type": "added",
-        "text": "Customer Protection Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "amex-american-express-corporate-gold-card",
     "cardName": "American Express® Corporate Gold Card",
     "issuerName": "American Express (India)",
@@ -20244,182 +19140,6 @@
       {
         "type": "added",
         "text": "Foreign Currency NIL"
-      },
-      {
-        "type": "added",
-        "text": "EMI/BT processing charges 1% of the EMI Principal, Min 300/-"
-      },
-      {
-        "type": "added",
-        "text": "EMI/BT foreclosure charges 3% of the Principal outstanding"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "karur-vysya-bank-kvb-oura-credit-card",
-    "cardName": "KVB Oura Credit Card",
-    "issuerName": "Karur Vysya Bank",
-    "issuerSlug": "karur-vysya-bank",
-    "officialUrl": "https://www.kvb.bank.in",
-    "productPageUrl": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-oura-credit-card/",
-    "status": "Active",
-    "detectedAt": "2026-11-24T13:47:48.468Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "KVB Oura Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Visa Platinum credit card with e-commerce rewards, lifestyle memberships, and milestone annual fee waiver."
-      },
-      {
-        "type": "removed",
-        "text": "₹2,999 + GST"
-      },
-      {
-        "type": "removed",
-        "text": "Joining and annual fee"
-      },
-      {
-        "type": "removed",
-        "text": "8X Reward Points"
-      },
-      {
-        "type": "added",
-        "text": "8X Reward"
-      },
-      {
-        "type": "context",
-        "text": "on e-commerce shopping (1 RP = ₹0.25)"
-      },
-      {
-        "type": "context",
-        "text": "Amazon Prime"
-      },
-      {
-        "type": "removed",
-        "text": "12 months membership"
-      },
-      {
-        "type": "added",
-        "text": "1-year membership with welcome benefits"
-      },
-      {
-        "type": "added",
-        "text": "Foreign Currency"
-      },
-      {
-        "type": "added",
-        "text": "Mark up of 3.5% will be charged on Foreign Currency transactions"
-      },
-      {
-        "type": "context",
-        "text": "Features & benefits Features and benefits for KVB Oura Credit Card Particulars Details"
-      },
-      {
-        "type": "removed",
-        "text": "Joining / Annual Fee ₹2,999 + GST"
-      },
-      {
-        "type": "removed",
-        "text": "Reward Points 1 RP / ₹100 + 8X RP on e-commerce shopping (1 RP = ₹0.25)"
-      },
-      {
-        "type": "removed",
-        "text": "Benefits Amazon Prime (12M)"
-      },
-      {
-        "type": "removed",
-        "text": "Zomato Gold (12M)"
-      },
-      {
-        "type": "removed",
-        "text": "Milestone Spend 200% of credit limit in Year 1 — Annual fee waiver in Year 2 (as gift vouchers)"
-      },
-      {
-        "type": "added",
-        "text": "Base Rewards 1 Reward Points (RP) for every ₹100 spent."
-      },
-      {
-        "type": "added",
-        "text": "Accelerated Rewards Earn 8X RP on e-commerce shopping."
-      },
-      {
-        "type": "added",
-        "text": "Reward Redemption 1 Reward Point (RP) = ₹0.25."
-      },
-      {
-        "type": "added",
-        "text": "Welcome Benefits 1-year Amazon Prime Membership and 1-year Zomato Gold Membership."
-      },
-      {
-        "type": "added",
-        "text": "Foreign Currency Mark up of 3.5% will be charged on Foreign Currency transactions"
-      },
-      {
-        "type": "added",
-        "text": "Credit card Limit Min 0.5 Lacs, Max 5.00 Lacs"
-      },
-      {
-        "type": "added",
-        "text": "EMI Minimum transaction amount of Rs 500 and maximum of total credit limit shall be converted to EMI at the rate of 15% to 22% depending on the EMI tenor"
-      },
-      {
-        "type": "added",
-        "text": "Balance Transfer Not Available"
-      },
-      {
-        "type": "added",
-        "text": "Contactless Contactless transactions are allowed up to the maximum limit stipulated by RBI. At present the maximum limit allowed for PIN less contactless transaction is Rs 5000.00"
-      },
-      {
-        "type": "added",
-        "text": "Auto Debit Either Total Amount Due (TAD) or Minimum Amount Due (MAD) are accepted. The linked accounts will be auto debited only once on the due dates"
-      },
-      {
-        "type": "added",
-        "text": "Finance Charges 3% per month, 36% per annum"
-      },
-      {
-        "type": "added",
-        "text": "Interest free grace period Maximum of upto 45 days. All charges incurred by the use of the Card and all the charges applicable to the Card shall be paid within 15 days from the bill generation date."
-      },
-      {
-        "type": "added",
-        "text": "Validity of the card 7 years from the date of issuance of the card subject to fulfillment of the banks eligibility criteria."
-      },
-      {
-        "type": "added",
-        "text": "Minimum amount due 5% of Total Outstanding + all applicable taxes + EMI (in case of EMI based product) + Over Limit amount (if any). It will reflect as Minimum Amount Due in the statement"
-      },
-      {
-        "type": "added",
-        "text": "Joining fee 2,999/- plus applicable GST"
-      },
-      {
-        "type": "added",
-        "text": "Annual fee 2,999/- plus applicable GST"
-      },
-      {
-        "type": "added",
-        "text": "Card Replacement fee Rs.1399/- plus applicable GST (Waived for Fraudulent transaction, reissue on Expiry)"
-      },
-      {
-        "type": "added",
-        "text": "Late Payment charges Outstanding amount between 201-500 Rs.100/-"
-      },
-      {
-        "type": "added",
-        "text": "Payment (cheque/ECS/NACH) return Rs.500.00+ Applicable GST."
-      },
-      {
-        "type": "added",
-        "text": "Foreign Currency Mark up of 3.5% will be charged on Foreign Currency transactions"
       },
       {
         "type": "added",

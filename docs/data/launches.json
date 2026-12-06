@@ -1,5 +1,25 @@
 [
   {
+    "id": "hdfc-bank-pixel-times-credit-card",
+    "cardName": "pixel times credit card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/pixel-times-credit-card",
+    "discoveredAt": "2026-12-06T11:49:57.126Z",
+    "lastmod": "2026-12-05T18:42:12+05:30",
+    "announcement": {
+      "title": "pixel times credit card",
+      "url": "https://www.hdfc.bank.in/credit-cards/pixel-times-credit-card",
+      "description": "Official product page on HDFC Bank's site."
+    },
+    "community": {
+      "reddit": null,
+      "twitter": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "rbl-bank-list-of-dsas-dmas-for-credit-cards",
     "cardName": "List of DSAs/DMAs for Credit Cards",
     "issuerName": "RBL Bank",

@@ -1,5 +1,505 @@
 [
   {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 490a425d-e42i-4bbb-a958-5cb0ede3adeb"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 567cf676-e42i-4d7a-9709-ef1372865d17"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:37 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:41 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 992fbfbe-e42i-4e1c-8c26-d5372fd4403b"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: e236b732-e42i-436e-87dd-7b88af6994f5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:35 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:39 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 6eb70ea6-e42i-4397-97c4-203bce129f22"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: f24b3411-e42i-48f8-a861-7962d8ad9d87"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:33 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:38 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d4c64568-e42i-4cd0-8f3d-b0085e45d727"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 0c0fc3ae-e42i-4a52-9296-276d588653ff"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:34 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:38 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 4ccf12d5-e42i-4d0b-a814-8b9789271483"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 07183be5-e42i-4222-92f2-858d56167008"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:36 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:40 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 2fbde975-e42i-4147-b686-900a91f1b322"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 48d2c405-e42i-47de-8617-6987d43966d5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:31 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:35 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 396034b8-e42i-438e-a949-199386dd6946"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: c77ca1e2-e42i-4585-8f53-2e4bad65e702"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:32 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:36 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: ca779c8c-e42i-4f69-ade0-3e77ac8deab7"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 1234d583-e42i-498c-b739-4e8a34e4612d"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:32 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:37 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 54c35987-e42i-44ad-91a4-fd426e51eda0"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: da3e10e5-e42i-4236-a2ca-8eb36de3aea5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:30 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:35 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 235bb49b-e42i-4716-90fe-8ecaeb7c3e1b"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 4a6c9792-e42i-46cb-8a16-5e317cf929ca"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:29 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:34 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:39:41.231Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 04fe98f5-e42i-4588-be9a-3a8814471ce0"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 242b07a5-e42i-49c6-ab56-45983394cbda"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 08 2026, 14:26:29 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 09 2026, 16:39:33 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-business-supreme-visa",
+    "cardName": "Axis Bank Business Supreme Visa",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:38:49.349Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Card Benefits"
+      },
+      {
+        "type": "context",
+        "text": "Terms and Conditions"
+      },
+      {
+        "type": "removed",
+        "text": "A Commercial credit card which is"
+      },
+      {
+        "type": "removed",
+        "text": "easy on your pocket Tailored options basis your needs!"
+      },
+      {
+        "type": "added",
+        "text": "A commercial credit card which is"
+      },
+      {
+        "type": "added",
+        "text": "easy on your pocket"
+      },
+      {
+        "type": "context",
+        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
+      },
+      {
+        "type": "context",
+        "text": "Please click here to view the terms and conditions."
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "For any queries, locate the nearest branch."
+      },
+      {
+        "type": "context",
+        "text": "Locate Branches"
+      },
+      {
+        "type": "removed",
+        "text": "1800 4030 / 1800 4080 / 1800 8911"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-pride-platinum-credit-card",
+    "cardName": "Axis Bank Pride Platinum Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/pride-platinum-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-09T16:38:49.334Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Stay protected with Zero Lost Card Liability"
+      },
+      {
+        "type": "context",
+        "text": "With zero lost card liability, you are protected against any fraudulent use of your card from the moment the loss is reported."
+      },
+      {
+        "type": "removed",
+        "text": "Report an Axis Bank Pride Platinum Credit Card as misplaced or stolen immediately by calling the Axis Bank customer service at 1860 500 5555 or 1860 419 5555 ."
+      },
+      {
+        "type": "added",
+        "text": "Report an Axis Bank Pride Platinum Credit Card as misplaced or stolen immediately by calling the Axis Bank customer service at 1800 4030 / 1800 4080 / 1800 8911 (Toll Free)."
+      },
+      {
+        "type": "context",
+        "text": "*Terms and Conditions apply. For details, refer to card member agreement clause no. 18."
+      },
+      {
+        "type": "context",
+        "text": "Earn EDGE REWARDS Points"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "rbl-bank-rbl-bank-shoppers-stop-black-credit-card",
     "cardName": "RBL Bank Shoppers Stop Black Credit Card",
     "issuerName": "RBL Bank",
@@ -1692,402 +2192,6 @@
       {
         "type": "context",
         "text": "5X Reward Points on ticket booking via IRCTC app/ website"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8808b8bb-e42i-4c10-bf60-9ad0e9ce616e"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 490a425d-e42i-4bbb-a958-5cb0ede3adeb"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:11 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:37 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 70f7d7e8-e42i-4dfa-8a5a-0e4b6208ee0a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 992fbfbe-e42i-4e1c-8c26-d5372fd4403b"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:09 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:35 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8ee84d18-e42i-46a1-b0bd-0544770d7910"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 6eb70ea6-e42i-4397-97c4-203bce129f22"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:08 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:33 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 7aea2362-e42i-4bf7-836c-6dbe7e64540b"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d4c64568-e42i-4cd0-8f3d-b0085e45d727"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:08 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:34 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 0d4acf1c-e42i-4f30-990b-6ba67c3d9156"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 4ccf12d5-e42i-4d0b-a814-8b9789271483"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:10 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:36 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 1a86f045-e42i-410f-bcb9-36c634dea984"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 2fbde975-e42i-4147-b686-900a91f1b322"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:05 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:31 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: b1673aee-e42i-4622-937e-7b5f516ae7cc"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 396034b8-e42i-438e-a949-199386dd6946"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:06 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:32 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: fc7ced65-e42i-4cd1-ad28-37243eda8807"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: ca779c8c-e42i-4f69-ade0-3e77ac8deab7"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:07 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:32 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: a343122a-e42i-4c56-8496-9c1eafafd844"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 54c35987-e42i-44ad-91a4-fd426e51eda0"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:04 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:30 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 46f2c6de-e42i-4102-8d8a-142eb7ad6fdd"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 235bb49b-e42i-4716-90fe-8ecaeb7c3e1b"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:03 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:29 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:26:37.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 9b5ae8c7-e42i-4999-baa6-2ad28ade74ac"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 04fe98f5-e42i-4588-be9a-3a8814471ce0"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 07 2026, 13:22:03 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 08 2026, 14:26:29 UTC"
       }
     ],
     "community": {
@@ -9212,54 +9316,6 @@
       {
         "type": "context",
         "text": "5% Cashback on Amazon, Flipkart, Myntra, Swiggy, Zomato and more"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-business-supreme-visa",
-    "cardName": "Axis Bank Business Supreme Visa",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-07T13:19:30.593Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Card Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Terms and Conditions"
-      },
-      {
-        "type": "removed",
-        "text": "A commercial credit card which is"
-      },
-      {
-        "type": "removed",
-        "text": "easy on your pocket"
-      },
-      {
-        "type": "added",
-        "text": "A Commercial credit card which is"
-      },
-      {
-        "type": "added",
-        "text": "easy on your pocket Tailored options basis your needs!"
-      },
-      {
-        "type": "context",
-        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
-      },
-      {
-        "type": "context",
-        "text": "Please click here to view the terms and conditions."
       }
     ],
     "community": {
@@ -23044,82 +23100,6 @@
       {
         "type": "context",
         "text": "Fees and Charges"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "rbl-bank-platinum-delight-credit-card",
-    "cardName": "Platinum Delight Credit Card",
-    "issuerName": "RBL Bank",
-    "issuerSlug": "rbl-bank",
-    "officialUrl": "https://www.rbl.bank.in/",
-    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/platinum-delight-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-27T12:26:45.575Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Spend Based Annual Fee Waiver"
-      },
-      {
-        "type": "context",
-        "text": "Avail annual fee waiver # by making purchases worth INR 2 lakhs or more in a membership year."
-      },
-      {
-        "type": "removed",
-        "text": "^W.e.f. October 15, 2024, Additional monthly bonus reward points benefit on achieving the monthly spend criteria will not be included on purchases/spends for select merchant categories: Utilities, Insurance, Quasi-Cash, Railways, Real Estate/Rental, Education, Wallet/Service Providers, Government Services, Contracted Services, Cash, Miscellaneous & Bills2Pay."
-      },
-      {
-        "type": "removed",
-        "text": "*Purchases made on select merchant categories: Fuel & Auto, Utilities, Insurance, Railways, Real Estate/Rental, Wallet/Service Providers & Miscellaneous do not earn reward points."
-      },
-      {
-        "type": "removed",
-        "text": "W.e.f. October 15, 2024, purchases made on select merchant categories: Quasi-Cash, Education, Government Services, Contracted Services, Cash & Bills2Pay will also not earn reward points."
-      },
-      {
-        "type": "removed",
-        "text": "# W.e.f. October 15, 2024, waiver of annual fees on achieving the annual spends will not include purchases made on select merchant categories: Fuel & Auto, Utilities, Insurance, Quasi-Cash, Railways, Real Estate/Rental, Education, Wallet/Service Providers, Government Services, Contracted Services, Cash, Miscellaneous & Bills2Pay and EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App), fees (if any), charges & GST."
-      },
-      {
-        "type": "removed",
-        "text": "Categories/MCCs will be defined as per Mastercard/RuPay/VISA guidelines: Fuel & Auto (0032,2541,4001,5542,5541,5172), Utilities (4900), Insurance (6300,6310), Quasi-Cash (6050, 6051, 4829), Railways (0066, 4011, 4112), Real Estate/Rental (6513), Education (8220,8244, 8249, 8211, 8241, 8299), Wallet/Service Providers (6540), Government Services (9400,1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399, 9211, 9402, 9401, 9311, 9223), Contracted Services (1711, 1740, 0763, 1520, 0742, 1761, 1799, 1750, 1731, 1771, 0780), Cash (6011, 6010) and Miscellaneous (5960)"
-      },
-      {
-        "type": "removed",
-        "text": "Bills2Pay is a facility provided by RBL Bank where Cardmembers can pay various utility bills via RBL MyBank App/Internet banking channel"
-      },
-      {
-        "type": "added",
-        "text": "Note : W.e.f. December 1, 2026, purchases made under below mentioned merchant categories will be excluded from reward point benefit and milestone benefits: Fuel & Auto, Insurance, Railways, Quasi-Cash, Education, Wallets/Service Providers, Government Services, Contracted Services, Cash, Miscellaneous and EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App), fees (if any), charges & GST."
-      },
-      {
-        "type": "added",
-        "text": "*Accelerated reward points shall not be accrued on Utility (MCC 4900) & Rental (MCC 6513)."
-      },
-      {
-        "type": "added",
-        "text": "Categories/MCCs will be defined as per Network guidelines:"
-      },
-      {
-        "type": "added",
-        "text": "Category Railways MCC: 0066, 4011, 4112; Fuel & Auto: 0032, 2541, 4001, 5542, 5541, 5172; Wallet/Service Providers: 6540; Quasi-Cash 6050, 6051, 4829; Insurance 6300, 6310; Education 8220, 8244, 8249, 8211, 8241, 8299; Government Services: 9400,1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399, 9211, 9402, 9401, 9311, 9223; Contracted Services: 1711, 1740, 0763, 1520, 0742, 1761, 1799,1750, 1731, 1771, 0780; Cash: 6011, 6010; Miscellaneous 5960"
-      },
-      {
-        "type": "added",
-        "text": "Bills2Pay is a facility provided by RBL Bank where Cardmembers can pay various utility bills via RBL MyBank App/Internet banking channel."
-      },
-      {
-        "type": "context",
-        "text": "For detailed Terms and Conditions, click here ."
-      },
-      {
-        "type": "context",
-        "text": "Platinum Delight Credit Card comes with an annual membership fee of INR 1,000 + GST."
       }
     ],
     "community": {

@@ -1,5 +1,3449 @@
 [
   {
+    "id": "rbl-bank-list-of-dsas-dmas-for-credit-cards",
+    "cardName": "List of DSAs/DMAs for Credit Cards",
+    "issuerName": "RBL Bank",
+    "issuerSlug": "rbl-bank",
+    "officialUrl": "https://www.rbl.bank.in/",
+    "productPageUrl": "https://www.rbl.bank.in/list-of-dsas-dmas-for-credit-cards",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:42:46.901Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Indian Railway Catering and Tourism Corporation Limited Corporate July 29, 2024 to July 28, 2029 Credit Card 148, 11th Floor, Statesman House, Barakhamba Road, New Delhi - 110001 PAN India"
+      },
+      {
+        "type": "context",
+        "text": "Indian Oil Corporation Limited Corporate March 28, 2024 to March 27, 2029 Credit Card G-9, Ali Yavar Jung Marg, Bandra (East), Mumbai - 400051 PAN India"
+      },
+      {
+        "type": "added",
+        "text": "Teleperformance Global Business Pvt Ltd Corporate January 01, 2024 to December 31, 2026 Credit Cards & Cross-Sell - Telecalling Plot CST No. 1406 A/28, Teleperformance Tower, Mindspace, Goregaon West, Mumbai, Mumbai Suburban, Maharashtra PAN India"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "standard-chartered-india-multicurrency-forex-card",
+    "cardName": "Multicurrency Forex Card",
+    "issuerName": "Standard Chartered India",
+    "issuerSlug": "standard-chartered-india",
+    "officialUrl": "https://www.sc.com/in/",
+    "productPageUrl": "https://www.sc.com/in/deposits/multicurrency-forex-card/?intcid=web-nov%2722-fx-en&pid=fx_prepaidcard_fxc",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:40:18.907Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Apply for Multi-Currency Forex Card Online &#8211; Standard Chartered India"
+      },
+      {
+        "type": "added",
+        "text": "Simply Cash Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Enjoy up to 1.65% cashback on everyday spends, 16 complimentary airport lounge visits annually and Buy 1 Get 1 Offer on BookMyShow."
+      },
+      {
+        "type": "added",
+        "text": "*T&C apply"
+      },
+      {
+        "type": "context",
+        "text": "Important Notice"
+      },
+      {
+        "type": "context",
+        "text": "By clicking on the hyperlink, you will be redirected from the"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "idfc-first-bank-club-vistara-credit-card",
+    "cardName": "Club Vistara Credit Card",
+    "issuerName": "IDFC First Bank",
+    "issuerSlug": "idfc-first-bank",
+    "officialUrl": "https://www.idfcfirst.bank.in/",
+    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/vistara-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-11T19:36:40.587Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Explore exclusive Golf Courses"
+      },
+      {
+        "type": "context",
+        "text": "Thank you for your association with the Club Vistara IDFC FIRST Credit Card.​"
+      },
+      {
+        "type": "removed",
+        "text": "The Club Vistara IDFC FIRST Credit Card programme will end on 30 th September 2026 and will no longer be available for transactions from 1 st October 2026."
+      },
+      {
+        "type": "added",
+        "text": "The Club Vistara IDFC FIRST Credit Card programme ended on 30 th September 2026, and will no longer be available for transactions from 1 st October 2026."
+      },
+      {
+        "type": "context",
+        "text": "Overview"
+      },
+      {
+        "type": "context",
+        "text": "Joining benefit"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Any taxes and surcharge appearing separately on a statement shall be excluded from Maharaja point calculation."
+      },
+      {
+        "type": "context",
+        "text": "Monthly payments over ₹20,000 towards utilities (Electricity, Gas, Telecom etc.) and Education will attract 1% surcharge on all spends."
+      },
+      {
+        "type": "removed",
+        "text": "Payments over ₹10,000 towards FASTag recharges and over ₹25,000 towards Railway spends in a billing cycle will attract 1% surcharge on all spends. Effective 17th April’26 – 1 Maharaja Point on Government Payments, Education, Jewellary and Gift Vouchers (GVs)​"
+      },
+      {
+        "type": "added",
+        "text": "Payments over ₹10,000 towards FASTag recharges and over ₹25,000 towards Railway spends in a billing cycle will attract 1% surcharge on all spends. Effective 17th April'26 – 1 Maharaja Point on Government Payments, Education, Jewellery and Gift Vouchers (GVs)"
+      },
+      {
+        "type": "context",
+        "text": "Accelerate Your Benefits"
+      },
+      {
+        "type": "context",
+        "text": "Unlock a world of benefits"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "idfc-first-bank-first-select",
+    "cardName": "FIRST Select",
+    "issuerName": "IDFC First Bank",
+    "issuerSlug": "idfc-first-bank",
+    "officialUrl": "https://www.idfcfirst.bank.in/",
+    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/select",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:36:40.585Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Complimentary golf rounds and lessons"
+      },
+      {
+        "type": "context",
+        "text": "Complimentary airport lounge access"
+      },
+      {
+        "type": "removed",
+        "text": "Enhance your travel experience with 1 complimentary visit to domestic airport lounge every quarter"
+      },
+      {
+        "type": "added",
+        "text": "Enhance your travel experience with 1 complimentary visit to a domestic airport lounge every quarter"
+      },
+      {
+        "type": "context",
+        "text": "• Click here for available lounges"
+      },
+      {
+        "type": "context",
+        "text": "Disclaimer: Spend ₹20,000 in the current calendar month to avail the benefit in the next month."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "idfc-first-bank-first-swyp",
+    "cardName": "FIRST SWYP",
+    "issuerName": "IDFC First Bank",
+    "issuerSlug": "idfc-first-bank",
+    "officialUrl": "https://www.idfcfirst.bank.in/",
+    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:36:40.582Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "13,200"
+      },
+      {
+        "type": "context",
+        "text": "SWYP Tribe Benefits:"
+      },
+      {
+        "type": "removed",
+        "text": "Referral benefits ranging from fee waiver to cash backs to movie vouchers & much more. Benefit value on 10 successful referrals"
+      },
+      {
+        "type": "added",
+        "text": "Referral benefits ranging from fee waiver to cashbacks to movie vouchers & much more. Benefit value on 10 successful referrals"
+      },
+      {
+        "type": "context",
+        "text": "11,299"
+      },
+      {
+        "type": "context",
+        "text": "Fuel Surcharge Waiver:"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "idfc-first-bank-gaj-credit-card",
+    "cardName": "Gaj Credit Card",
+    "issuerName": "IDFC First Bank",
+    "issuerSlug": "idfc-first-bank",
+    "officialUrl": "https://www.idfcfirst.bank.in/",
+    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/gaj",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:36:40.578Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "• Add the card on your favourite UPI Apps."
+      },
+      {
+        "type": "context",
+        "text": "Terms and Conditions​"
+      },
+      {
+        "type": "removed",
+        "text": "Lorem ipsum One"
+      },
+      {
+        "type": "removed",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus est erat, pellentesque eget tincidunt id, scelerisque ac massa. Fusce in dolor ac leo suscipit dapibus eu vitae sapien. Nullam id luctus enim. Aliquam malesuada a orci non commodo. Aenean ac commodo diam. Proin maximus, eros congue eleifend aliquam, nunc risus suscipit erat"
+      },
+      {
+        "type": "removed",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus est erat, pellentesque eget tincidunt id, scelerisque ac massa. Fusce in dolor ac leo suscipit dapibus eu vitae sapien. Nullam id luctus enim. Aliquam malesuada a orci non commodo. Aenean ac commodo diam. Proin maximus, eros congue eleifend aliquam, nunc risus suscipit erat"
+      },
+      {
+        "type": "removed",
+        "text": "Lorem Ipsum Two"
+      },
+      {
+        "type": "removed",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus est erat, pellentesque eget tincidunt id, scelerisque ac massa. Fusce in dolor ac leo suscipit dapibus eu vitae sapien. Nullam id luctus enim. Aliquam malesuada a orci non commodo. Aenean ac commodo diam. Proin maximus, eros congue eleifend aliquam, nunc risus suscipit erat"
+      },
+      {
+        "type": "removed",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus est erat, pellentesque eget tincidunt id, scelerisque ac massa. Fusce in dolor ac leo suscipit dapibus eu vitae sapien. Nullam id luctus enim. Aliquam malesuada a orci non commodo. Aenean ac commodo diam. Proin maximus, eros congue eleifend aliquam, nunc risus suscipit erat"
+      },
+      {
+        "type": "context",
+        "text": "Power of Complimentary with your Gaj: Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Maximise your UPI"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-tmc-card",
+    "cardName": "TMC Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/tmc-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.432Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "TMC Card - Features Online in India | HDFC Bank"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Savings Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Salary Account"
+      },
+      {
+        "type": "removed",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Rural Account"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "removed",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "categories View All About Business Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Business Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Debit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "Rupay Platinum debit card"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Debit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Forex Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Forex Cards"
+      },
+      {
+        "type": "removed",
+        "text": "categories View All About Prepaid Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Prepaid Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Commercial Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Commercial Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Loan for Salaried"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Loan for Salaried"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Vehicle Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "removed",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Non-Housing Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Loan for Self-Employed"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Loan for Self-Employed"
+      },
+      {
+        "type": "removed",
+        "text": "View All About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "removed",
+        "text": "View More About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "removed",
+        "text": "View All About OTHER LOANS"
+      },
+      {
+        "type": "removed",
+        "text": "View More About OTHER LOANS"
+      },
+      {
+        "type": "removed",
+        "text": "View All About LIFE Insurance"
+      },
+      {
+        "type": "removed",
+        "text": "View All About HEALTH & ACCIDENT"
+      },
+      {
+        "type": "removed",
+        "text": "View All About VEHICLE"
+      },
+      {
+        "type": "removed",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "removed",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "removed",
+        "text": "Bajaj General Cyber Insurance"
+      },
+      {
+        "type": "removed",
+        "text": "View All About DEMAT"
+      },
+      {
+        "type": "removed",
+        "text": "View More About DEMAT"
+      },
+      {
+        "type": "removed",
+        "text": "View All About BONDS & SECURITIES"
+      },
+      {
+        "type": "removed",
+        "text": "View All About IPO"
+      },
+      {
+        "type": "removed",
+        "text": "View All About MUTUAL FUNDS (ISA)"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About PayZapp"
+      },
+      {
+        "type": "removed",
+        "text": "View All About FASTAG"
+      },
+      {
+        "type": "removed",
+        "text": "View All About MONEY TRANSFER"
+      },
+      {
+        "type": "removed",
+        "text": "View More About MONEY TRANSFER"
+      },
+      {
+        "type": "removed",
+        "text": "View All About BILL PAYMENTS"
+      },
+      {
+        "type": "removed",
+        "text": "View More About BILL PAYMENTS"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Recharge"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Recharge"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Other Payment Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Other Payment Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "context",
+        "text": "All Miles Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "TMC Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-premium-credit-card",
+    "cardName": "Purchase Premium Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-premium-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.432Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Purchase Premium Credit Card | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View More About Savings Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Rural Account"
+      },
+      {
+        "type": "added",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Rupay Platinum debit card"
+      },
+      {
+        "type": "added",
+        "text": "View More About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View All About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "added",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View All About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View More About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View All About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View More About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View All About LIFE Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About HEALTH & ACCIDENT"
+      },
+      {
+        "type": "added",
+        "text": "View All About VEHICLE"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "Bajaj General Cyber Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View More About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View All About BONDS & SECURITIES"
+      },
+      {
+        "type": "added",
+        "text": "View All About IPO"
+      },
+      {
+        "type": "added",
+        "text": "View All About MUTUAL FUNDS (ISA)"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "View All About FASTAG"
+      },
+      {
+        "type": "added",
+        "text": "View All About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View More About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View All About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View More About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View All About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "View More About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "context",
+        "text": "Interest-free Credit Period of up to 50 Days"
+      },
+      {
+        "type": "context",
+        "text": "4 Reward Points on your Spends"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-moneyback-credit-card",
+    "cardName": "Purchase MoneyBack Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-11T19:34:36.431Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View More About Savings Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Rural Account"
+      },
+      {
+        "type": "added",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Rupay Platinum debit card"
+      },
+      {
+        "type": "added",
+        "text": "View More About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View All About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "added",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View All About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View More About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View All About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View More About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View All About LIFE Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About HEALTH & ACCIDENT"
+      },
+      {
+        "type": "added",
+        "text": "View All About VEHICLE"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "Bajaj General Cyber Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View More About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View All About BONDS & SECURITIES"
+      },
+      {
+        "type": "added",
+        "text": "View All About IPO"
+      },
+      {
+        "type": "added",
+        "text": "View All About MUTUAL FUNDS (ISA)"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "View All About FASTAG"
+      },
+      {
+        "type": "added",
+        "text": "View All About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View More About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View All About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View More About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View All About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "View More About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "context",
+        "text": "Purchase MoneyBack Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Purchase MoneyBack Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-corporate-platinum-credit-card",
+    "cardName": "Corporate Platinum Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-platinum-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.428Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Corporate Platinum Credit Card - Apply for Corporate Platinum Credit Card | HDFC Bank"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Savings Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Salary Account"
+      },
+      {
+        "type": "removed",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Rural Account"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "removed",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "categories View All About Business Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Business Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Debit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "Rupay Platinum debit card"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Debit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Forex Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Forex Cards"
+      },
+      {
+        "type": "removed",
+        "text": "categories View All About Prepaid Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Prepaid Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Commercial Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Commercial Credit Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Loan for Salaried"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Loan for Salaried"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Vehicle Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "removed",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Non-Housing Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Loan for Self-Employed"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Loan for Self-Employed"
+      },
+      {
+        "type": "removed",
+        "text": "View All About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "removed",
+        "text": "View More About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "removed",
+        "text": "View All About OTHER LOANS"
+      },
+      {
+        "type": "removed",
+        "text": "View More About OTHER LOANS"
+      },
+      {
+        "type": "removed",
+        "text": "View All About LIFE Insurance"
+      },
+      {
+        "type": "removed",
+        "text": "View All About HEALTH & ACCIDENT"
+      },
+      {
+        "type": "removed",
+        "text": "View All About VEHICLE"
+      },
+      {
+        "type": "removed",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "removed",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "removed",
+        "text": "Bajaj General Cyber Insurance"
+      },
+      {
+        "type": "removed",
+        "text": "View All About DEMAT"
+      },
+      {
+        "type": "removed",
+        "text": "View More About DEMAT"
+      },
+      {
+        "type": "removed",
+        "text": "View All About BONDS & SECURITIES"
+      },
+      {
+        "type": "removed",
+        "text": "View All About IPO"
+      },
+      {
+        "type": "removed",
+        "text": "View All About MUTUAL FUNDS (ISA)"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Loans"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Cards"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About PayZapp"
+      },
+      {
+        "type": "removed",
+        "text": "View All About FASTAG"
+      },
+      {
+        "type": "removed",
+        "text": "View All About MONEY TRANSFER"
+      },
+      {
+        "type": "removed",
+        "text": "View More About MONEY TRANSFER"
+      },
+      {
+        "type": "removed",
+        "text": "View All About BILL PAYMENTS"
+      },
+      {
+        "type": "removed",
+        "text": "View More About BILL PAYMENTS"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Recharge"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Recharge"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Other Payment Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Other Payment Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "removed",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "context",
+        "text": "Attractive Rewards on Business Spends*"
+      },
+      {
+        "type": "context",
+        "text": "Specifically Tailored for Corporates"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-phonepe-hdfc-bank-ultimo-credit-card",
+    "cardName": "PhonePe HDFC Bank Ultimo Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.426Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "context",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "context",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "context",
+        "text": "View All About Non-Housing Loans"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-shoppers-stop-credit-card",
+    "cardName": "Shoppers Stop Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.406Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View More About Savings Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Rural Account"
+      },
+      {
+        "type": "added",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Rupay Platinum debit card"
+      },
+      {
+        "type": "added",
+        "text": "View More About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View All About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "added",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View All About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View More About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View All About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View More About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View All About LIFE Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About HEALTH & ACCIDENT"
+      },
+      {
+        "type": "added",
+        "text": "View All About VEHICLE"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "Bajaj General Cyber Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View More About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View All About BONDS & SECURITIES"
+      },
+      {
+        "type": "added",
+        "text": "View All About IPO"
+      },
+      {
+        "type": "added",
+        "text": "View All About MUTUAL FUNDS (ISA)"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "View All About FASTAG"
+      },
+      {
+        "type": "added",
+        "text": "View All About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View More About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View All About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View More About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View All About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "View More About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "context",
+        "text": "Shoppers Stop Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Rewarding Style, Ready for you"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-shoppers-stop-black-credit-card",
+    "cardName": "Shoppers Stop Black Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.402Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Apply for Shoppers Stop Black Credit Card & Enjoy Offers | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View More About Savings Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Salary Account"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Rural Account"
+      },
+      {
+        "type": "added",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Digital Credit Cards 4"
+      },
+      {
+        "type": "added",
+        "text": "PIXEL TIMES Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Made to Entertain"
+      },
+      {
+        "type": "added",
+        "text": "View More About Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Business Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "Rupay Platinum debit card"
+      },
+      {
+        "type": "added",
+        "text": "View More About Debit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Forex Cards"
+      },
+      {
+        "type": "added",
+        "text": "categories View All About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Prepaid Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View More About Commercial Credit Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Salaried"
+      },
+      {
+        "type": "added",
+        "text": "View All About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "added",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View More About Non-Housing Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View More About Loan for Self-Employed"
+      },
+      {
+        "type": "added",
+        "text": "View All About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View More About LOAN AGAINST ASSETS"
+      },
+      {
+        "type": "added",
+        "text": "View All About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View More About OTHER LOANS"
+      },
+      {
+        "type": "added",
+        "text": "View All About LIFE Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About HEALTH & ACCIDENT"
+      },
+      {
+        "type": "added",
+        "text": "View All About VEHICLE"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "View All About SOCIAL SECURITY SCHEMES"
+      },
+      {
+        "type": "added",
+        "text": "Bajaj General Cyber Insurance"
+      },
+      {
+        "type": "added",
+        "text": "View All About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View More About DEMAT"
+      },
+      {
+        "type": "added",
+        "text": "View All About BONDS & SECURITIES"
+      },
+      {
+        "type": "added",
+        "text": "View All About IPO"
+      },
+      {
+        "type": "added",
+        "text": "View All About MUTUAL FUNDS (ISA)"
+      },
+      {
+        "type": "added",
+        "text": "View All About Loans"
+      },
+      {
+        "type": "added",
+        "text": "View All About Cards"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About Deposits"
+      },
+      {
+        "type": "added",
+        "text": "View All About PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "View All About FASTAG"
+      },
+      {
+        "type": "added",
+        "text": "View All About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View More About MONEY TRANSFER"
+      },
+      {
+        "type": "added",
+        "text": "View All About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View More About BILL PAYMENTS"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recharge"
+      },
+      {
+        "type": "added",
+        "text": "View All About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "View More About Other Payment Solutions"
+      },
+      {
+        "type": "added",
+        "text": "GIGA Current Account"
+      },
+      {
+        "type": "added",
+        "text": "View More about Current Account"
+      },
+      {
+        "type": "context",
+        "text": "Shoppers Stop Black Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Shoppers Stop BLACK Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-millennia-credit-card",
+    "cardName": "Millennia Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:34:36.397Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "View All About Fixed Deposits"
+      },
+      {
+        "type": "context",
+        "text": "View More About Fixed Deposits"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View All About Recurring Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Recurring Deposit"
+      },
+      {
+        "type": "context",
+        "text": "View All About Safe Deposit Locker"
+      },
+      {
+        "type": "context",
+        "text": "categories View All About Credit Cards"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "View More About Vehicle Loans"
+      },
+      {
+        "type": "context",
+        "text": "View All About Home Loans"
+      },
+      {
+        "type": "added",
+        "text": "Home Loan Customer Service Portal"
+      },
+      {
+        "type": "context",
+        "text": "View More About Home Loans"
+      },
+      {
+        "type": "context",
+        "text": "View All About Non-Housing Loans"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 1877eb06-e42i-406b-b223-0489b4fe6939"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 40ff596c-e42i-4ef1-baef-4dbee9121bf4"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:45 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:15 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 35e975d8-e42i-4421-8801-2c08b40be7c0"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 1e302f07-e42i-4db2-838a-070bf9a2bf48"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:44 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:13 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 31bbbdd5-e42i-4f92-a7a2-76b6fada97d5"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 406151bb-e42i-413e-9cca-ef5223ced513"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:42 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:12 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 976e56ca-e42i-44af-8b35-c58717bc9b36"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: aeada044-e42i-4a03-b618-5c27f5e24265"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:43 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:12 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 0340e937-e42i-42d9-bd95-3aa1c7ad8cef"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 1fdef6cc-e42i-4ef1-95f1-deaae404592a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:45 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:14 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 58cdf2c9-e42i-406e-afb2-6aa7084c58c0"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: cf680ed2-e42i-4cf3-a751-c154c96d5702"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:41 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:10 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.286Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 2af29365-e42i-4285-9eb2-e9b5ce118853"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 0d580486-e42i-442c-92a8-78ef7083f2b3"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:42 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:11 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.285Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 80b406f0-e42i-48f3-ad92-680f1380fb7a"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 173d2c93-e42i-4829-a603-8c744d127cc3"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:40 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:09 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.285Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 84422a47-e42i-4827-a981-d550819fd080"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 8daa4e02-e42i-4cbd-865d-d18c8132df4a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:39 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:09 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.285Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 0b237599-e42i-409e-8a69-4bc01e779b0d"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 416a26d3-e42i-4c3b-958e-ec3e030b9a8d"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:39 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:08 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:33:15.285Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: ffa6d539-e42i-4f4a-9c90-0074f1d10ef5"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 782a1095-e42i-4251-94b9-73dc11c78053"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 10 2026, 18:09:38 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 11 2026, 19:33:07 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "canara-bank-rupay-select-credit-card",
+    "cardName": "Rupay Select Credit Card",
+    "issuerName": "Canara Bank",
+    "issuerSlug": "canara-bank",
+    "officialUrl": "https://canarabank.com/",
+    "productPageUrl": "https://canarabank.bank.in/pages/Rupay-Select-Credit-Card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:32:58.886Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "RuPay Select Credit Card | Canara Bank"
+      },
+      {
+        "type": "context",
+        "text": "|"
+      },
+      {
+        "type": "removed",
+        "text": "Interest Rates"
+      },
+      {
+        "type": "removed",
+        "text": "Interest Rates"
+      },
+      {
+        "type": "context",
+        "text": "Insurance Grievance Redressal"
+      },
+      {
+        "type": "context",
+        "text": "MDR on RuPay Credit Card Transactions through UPI"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-travel-credit-card",
+    "cardName": "Travel Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/travel-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:31:33.954Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Get additional 10,000 EDGE REWARD Points on spends of ₹2.5 lakhs"
+      },
+      {
+        "type": "context",
+        "text": "Buy one get one offer on movie tickets booked via District app. Up to ₹250 off, valid once a month"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "added",
+        "text": "Lifetime free offer valid till 31st December"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "A Travel Credit Card focuses on rewarding travel spending while offering convenience, safety, and global usability. These features are especially valuable for frequent flyers and international travellers."
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Flat ₹120 off* on Swiggy; twice a month"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "added",
+        "text": "Lifetime free offer valid till 31st December"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "context",
+        "text": "Your Axis Credit Card awaits you!"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-dining-credit-card",
+    "cardName": "Dining Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/dining-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:31:33.954Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Flat ₹120 off* on Swiggy; twice a month"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "added",
+        "text": "Lifetime free offer valid till 31st December"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Axis Bank REWARDS Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "context",
+        "text": "FLIPKART AXIS BANK Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Flat ₹120 off* on Swiggy; twice a month"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "added",
+        "text": "Lifetime free offer valid till 31st December"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "context",
+        "text": "Your Axis Credit Card awaits you!"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-business-supreme-visa",
+    "cardName": "Axis Bank Business Supreme Visa",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:31:33.951Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Card Benefits"
+      },
+      {
+        "type": "context",
+        "text": "Terms and Conditions"
+      },
+      {
+        "type": "removed",
+        "text": "A commercial credit card which is"
+      },
+      {
+        "type": "removed",
+        "text": "easy on your pocket"
+      },
+      {
+        "type": "added",
+        "text": "A Commercial credit card which is"
+      },
+      {
+        "type": "added",
+        "text": "easy on your pocket Tailored options basis your needs!"
+      },
+      {
+        "type": "context",
+        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
+      },
+      {
+        "type": "context",
+        "text": "Please click here to view the terms and conditions."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-lic-axis-bank-signature-credit-card",
+    "cardName": "LIC Axis Bank Signature Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:31:33.947Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Flat ₹120 off* on Swiggy; twice a month"
+      },
+      {
+        "type": "context",
+        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      },
+      {
+        "type": "added",
+        "text": "Lifetime free offer valid till 31st December"
+      },
+      {
+        "type": "context",
+        "text": "(This card is currently Lifetime Free on the Visa Network)"
+      },
+      {
+        "type": "context",
+        "text": "Fee waiver"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Monthly 2 times - Flat ₹120* off on Zomato"
+      },
+      {
+        "type": "context",
+        "text": "10%* off on Blinkit and BookMyShow"
+      },
+      {
+        "type": "removed",
+        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "axis-bank-axis-bank-pride-signature-credit-card",
+    "cardName": "Axis Bank Pride Signature Credit Card",
+    "issuerName": "Axis Bank",
+    "issuerSlug": "axis-bank",
+    "officialUrl": "https://www.axis.bank.in/",
+    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-11T19:31:33.941Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "EMV certified chip reduces the possibility of counterfeit and skimming fraud"
+      },
+      {
+        "type": "context",
+        "text": "Stay protected with Zero Lost Card Liability"
+      },
+      {
+        "type": "removed",
+        "text": "Report an Axis Bank Pride Signature Card as misplaced or stolen, immediately, by calling the Axis Bank customer service at 1800 4030 or 18008911 (Toll Free)"
+      },
+      {
+        "type": "added",
+        "text": "Report an Axis Bank Pride Signature Card as misplaced or stolen, immediately, by calling the Axis Bank customer service at 1800 4030 | 1800 4080 | 1800 8911 (Toll Free)"
+      },
+      {
+        "type": "context",
+        "text": "With zero lost card liability, you are protected against any fraudulent use of your card from the moment the loss is reported"
+      },
+      {
+        "type": "context",
+        "text": "*Terms and Conditions apply. For details, refer to Card Member Agreement clause no. 18"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "kotak-mahindra-bank-811-dream-different-credit-card",
     "cardName": "811 Dream Different Credit Card",
     "issuerName": "Kotak Mahindra Bank",
@@ -140,686 +3584,6 @@
     }
   },
   {
-    "id": "hdfc-bank-tmc-card",
-    "cardName": "TMC Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/tmc-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:11:02.056Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "TMC Card - Features Online in India | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View More About Savings Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Rural Account"
-      },
-      {
-        "type": "added",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recurring Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recurring Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Rupay Platinum debit card"
-      },
-      {
-        "type": "added",
-        "text": "View More About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View All About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "Home Loan Customer Service Portal"
-      },
-      {
-        "type": "added",
-        "text": "View More About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View All About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View More About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View All About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View More About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View All About LIFE Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About HEALTH & ACCIDENT"
-      },
-      {
-        "type": "added",
-        "text": "View All About VEHICLE"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Cyber Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View More About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View All About BONDS & SECURITIES"
-      },
-      {
-        "type": "added",
-        "text": "View All About IPO"
-      },
-      {
-        "type": "added",
-        "text": "View All About MUTUAL FUNDS (ISA)"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "View All About FASTAG"
-      },
-      {
-        "type": "added",
-        "text": "View All About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View More About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View All About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View More About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View All About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "View More About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "context",
-        "text": "All Miles Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "TMC Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-corporate-platinum-credit-card",
-    "cardName": "Corporate Platinum Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-platinum-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:11:02.050Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Corporate Platinum Credit Card - Apply for Corporate Platinum Credit Card | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View More About Savings Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Rural Account"
-      },
-      {
-        "type": "added",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recurring Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recurring Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Rupay Platinum debit card"
-      },
-      {
-        "type": "added",
-        "text": "View More About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View All About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "Home Loan Customer Service Portal"
-      },
-      {
-        "type": "added",
-        "text": "View More About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View All About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View More About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View All About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View More About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View All About LIFE Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About HEALTH & ACCIDENT"
-      },
-      {
-        "type": "added",
-        "text": "View All About VEHICLE"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Cyber Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View More About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View All About BONDS & SECURITIES"
-      },
-      {
-        "type": "added",
-        "text": "View All About IPO"
-      },
-      {
-        "type": "added",
-        "text": "View All About MUTUAL FUNDS (ISA)"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "View All About FASTAG"
-      },
-      {
-        "type": "added",
-        "text": "View All About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View More About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View All About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View More About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View All About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "View More About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "context",
-        "text": "Attractive Rewards on Business Spends*"
-      },
-      {
-        "type": "context",
-        "text": "Specifically Tailored for Corporates"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-phonepe-hdfc-bank-ultimo-credit-card",
-    "cardName": "PhonePe HDFC Bank Ultimo Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:11:02.047Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "context",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recurring Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recurring Deposit"
-      },
-      {
-        "type": "context",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "context",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Start application by filling in the details."
-      },
-      {
-        "type": "context",
-        "text": "Note: You can apply only through the PhonePe App. There is no offline or web-based application process."
-      },
-      {
-        "type": "removed",
-        "text": "Eligibility Criteria –"
-      },
-      {
-        "type": "removed",
-        "text": "Nationality: Indian"
-      },
-      {
-        "type": "removed",
-        "text": "Age: 21 to 65 years"
-      },
-      {
-        "type": "removed",
-        "text": "Disclaimer - The final application decision, variant (Ultimo or Uno) & credit limit will be subject to Bank's internal policies."
-      },
-      {
-        "type": "added",
-        "text": "Eligibility Criteria – Nationality: Indian; Age: 21 to 65 years"
-      },
-      {
-        "type": "added",
-        "text": "Disclaimer :"
-      },
-      {
-        "type": "added",
-        "text": "1. The final application decision, variant (Ultimo and Uno) & credit limit will be subject to Bank's internal policies."
-      },
-      {
-        "type": "added",
-        "text": "2. Customers holding Pixel Credit Cards (Any variant) will be unable to apply for PhonePe HDFC Bank Credit Card."
-      },
-      {
-        "type": "added",
-        "text": "3. Customers who have closed their PIXEL Play, PIXEL Go or PIXEL Times Credit Cards will be able to apply for PhonePe HDFC Bank Credit Card only after a cooling period of 1 month."
-      },
-      {
-        "type": "context",
-        "text": "Joining Fee: ₹999 &#43; applicable taxes"
-      },
-      {
-        "type": "context",
-        "text": "Annual Fee: ₹999 &#43; applicable taxes"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
     "cardName": "PhonePe HDFC Bank Uno Credit Card",
     "issuerName": "HDFC Bank",
@@ -940,506 +3704,6 @@
       {
         "type": "context",
         "text": "Annual Fee: ₹499 &#43; applicable taxes"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 567cf676-e42i-4d7a-9709-ef1372865d17"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 1877eb06-e42i-406b-b223-0489b4fe6939"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:41 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:45 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: e236b732-e42i-436e-87dd-7b88af6994f5"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 35e975d8-e42i-4421-8801-2c08b40be7c0"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:39 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:44 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: f24b3411-e42i-48f8-a861-7962d8ad9d87"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 31bbbdd5-e42i-4f92-a7a2-76b6fada97d5"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:38 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:42 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 0c0fc3ae-e42i-4a52-9296-276d588653ff"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 976e56ca-e42i-44af-8b35-c58717bc9b36"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:38 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:43 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 07183be5-e42i-4222-92f2-858d56167008"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 0340e937-e42i-42d9-bd95-3aa1c7ad8cef"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:40 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:45 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 48d2c405-e42i-47de-8617-6987d43966d5"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 80b406f0-e42i-48f3-ad92-680f1380fb7a"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:35 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:40 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: c77ca1e2-e42i-4585-8f53-2e4bad65e702"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 58cdf2c9-e42i-406e-afb2-6aa7084c58c0"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:36 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:41 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.019Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 1234d583-e42i-498c-b739-4e8a34e4612d"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 2af29365-e42i-4285-9eb2-e9b5ce118853"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:37 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:42 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.018Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: da3e10e5-e42i-4236-a2ca-8eb36de3aea5"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 84422a47-e42i-4827-a981-d550819fd080"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:35 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:39 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.018Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 4a6c9792-e42i-46cb-8a16-5e317cf929ca"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 0b237599-e42i-409e-8a69-4bc01e779b0d"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:34 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:39 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:46.018Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 242b07a5-e42i-49c6-ab56-45983394cbda"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: ffa6d539-e42i-4f4a-9c90-0074f1d10ef5"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 09 2026, 16:39:33 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 10 2026, 18:09:38 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "canara-bank-rupay-select-credit-card",
-    "cardName": "Rupay Select Credit Card",
-    "issuerName": "Canara Bank",
-    "issuerSlug": "canara-bank",
-    "officialUrl": "https://canarabank.com/",
-    "productPageUrl": "https://canarabank.bank.in/pages/Rupay-Select-Credit-Card",
-    "status": "Active",
-    "detectedAt": "2026-12-10T18:09:30.357Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "RuPay Select Credit Card | Canara Bank"
-      },
-      {
-        "type": "context",
-        "text": "|"
-      },
-      {
-        "type": "added",
-        "text": "Interest Rates"
-      },
-      {
-        "type": "added",
-        "text": "Interest Rates"
-      },
-      {
-        "type": "context",
-        "text": "Insurance Grievance Redressal"
-      },
-      {
-        "type": "context",
-        "text": "MDR on RuPay Credit Card Transactions through UPI"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-business-supreme-visa",
-    "cardName": "Axis Bank Business Supreme Visa",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-09T16:38:49.349Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Card Benefits"
-      },
-      {
-        "type": "context",
-        "text": "Terms and Conditions"
-      },
-      {
-        "type": "removed",
-        "text": "A Commercial credit card which is"
-      },
-      {
-        "type": "removed",
-        "text": "easy on your pocket Tailored options basis your needs!"
-      },
-      {
-        "type": "added",
-        "text": "A commercial credit card which is"
-      },
-      {
-        "type": "added",
-        "text": "easy on your pocket"
-      },
-      {
-        "type": "context",
-        "text": "Before applying for Axis Bank Business Supreme Credit Card &ndash; Visa please read the terms and conditions for Business Supreme Credit Card &ndash; Visa. You can apply for the Credit Card online or visit your nearest Axis Bank branch where our representatives will be happy to help you."
-      },
-      {
-        "type": "context",
-        "text": "Please click here to view the terms and conditions."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "For any queries, locate the nearest branch."
-      },
-      {
-        "type": "context",
-        "text": "Locate Branches"
-      },
-      {
-        "type": "removed",
-        "text": "1800 4030 / 1800 4080 / 1800 8911"
       }
     ],
     "community": {
@@ -1592,86 +3856,6 @@
       {
         "type": "context",
         "text": "In case of any questions regarding your credit card while abroad, please contact us at  +91 22 6248 5152"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "idfc-first-bank-first-swyp",
-    "cardName": "FIRST SWYP",
-    "issuerName": "IDFC First Bank",
-    "issuerSlug": "idfc-first-bank",
-    "officialUrl": "https://www.idfcfirst.bank.in/",
-    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:29:48.464Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "11 Best Speaker and innovative audio products every music lover"
-      },
-      {
-        "type": "context",
-        "text": "Read more"
-      },
-      {
-        "type": "removed",
-        "text": "Here's how to buy your dream moblie on EMI"
-      },
-      {
-        "type": "added",
-        "text": "Here's how to buy your dream mobile on EMI"
-      },
-      {
-        "type": "context",
-        "text": "Read more"
-      },
-      {
-        "type": "context",
-        "text": "5 Tips for making your credit card bill payment easy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "idfc-first-bank-gaj-credit-card",
-    "cardName": "Gaj Credit Card",
-    "issuerName": "IDFC First Bank",
-    "issuerSlug": "idfc-first-bank",
-    "officialUrl": "https://www.idfcfirst.bank.in/",
-    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/gaj",
-    "status": "Active",
-    "detectedAt": "2026-12-08T14:29:48.459Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "•  12,500 Reward Points worth up to ₹12,500​"
-      },
-      {
-        "type": "context",
-        "text": "•  25% Off on 5-Star Hotel Voucher on select 5-Star hotelbookings via Travel and Shop Section on IDFC FIRST BankMobile App​"
-      },
-      {
-        "type": "removed",
-        "text": "•  The benefit is available only once per customer. If you close thecard and reapply, you will not be eligible for the benefit.​"
-      },
-      {
-        "type": "added",
-        "text": "•  The benefit is available only once per customer. If you close the card and reapply, you will not be eligible for the benefit.​"
-      },
-      {
-        "type": "context",
-        "text": "What are the offers available on the Gaj: Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "The Gaj: Credit Card comes loaded with benefits like discounts on 300+ brands, zero forex markup, complimentary airport lounge access, etc. The full list of benefits is mentioned above."
       }
     ],
     "community": {
@@ -9460,290 +11644,6 @@
     }
   },
   {
-    "id": "hdfc-bank-millennia-credit-card",
-    "cardName": "Millennia Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-07T13:24:03.871Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Apply for Millennia Credit Card & Get CashBacks on Spends | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View More About Savings Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Rural Account"
-      },
-      {
-        "type": "added",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Rupay Platinum debit card"
-      },
-      {
-        "type": "added",
-        "text": "View More About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View All About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View All About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View More About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View All About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View More About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View All About LIFE Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About HEALTH & ACCIDENT"
-      },
-      {
-        "type": "added",
-        "text": "View All About VEHICLE"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Cyber Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View More About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View All About BONDS & SECURITIES"
-      },
-      {
-        "type": "added",
-        "text": "View All About IPO"
-      },
-      {
-        "type": "added",
-        "text": "View All About MUTUAL FUNDS (ISA)"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "View All About FASTAG"
-      },
-      {
-        "type": "added",
-        "text": "View All About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View More About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View All About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View More About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View All About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "View More About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "context",
-        "text": "Best CashBack Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "5% Cashback on Amazon, Flipkart, Myntra, Swiggy, Zomato and more"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-giga-business-credit-card-apply-for-giga-business-card-online",
     "cardName": "Giga Business Credit Card: Apply for Giga Business Card Online",
     "issuerName": "HDFC Bank",
@@ -10964,154 +12864,6 @@
       {
         "type": "context",
         "text": "No. There are no reward points for spends in Purchase Credit Card."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-premium-credit-card",
-    "cardName": "Purchase Premium Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-premium-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.430Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Purchase Premium Credit Card | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Interest-free Credit Period of up to 50 Days"
-      },
-      {
-        "type": "context",
-        "text": "4 Reward Points on your Spends"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Email & CCAP"
-      },
-      {
-        "type": "context",
-        "text": "Authorized Signatory can send a request for enabling card controls by:"
-      },
-      {
-        "type": "removed",
-        "text": "Email:   corporateassist@hdfc.bank.in   OR"
-      },
-      {
-        "type": "added",
-        "text": "Email:   corporateassist&#64;hdfc.bank.in   OR"
-      },
-      {
-        "type": "context",
-        "text": "Corporate Card Assist Portal (CCAP)"
-      },
-      {
-        "type": "context",
-        "text": "Added Delights"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "No, there is no surcharge at Bank’s end on electricity payment through Purchase Premium Card. However, if the biller surcharges on their website for payment through credit card then the same will be applicable on Purchase Premium Card as well."
-      },
-      {
-        "type": "context",
-        "text": "What is the Credit Period on Purchase Premium Card?"
-      },
-      {
-        "type": "removed",
-        "text": "30 + 20 Days"
-      },
-      {
-        "type": "added",
-        "text": "30 &#43; 20 Days"
-      },
-      {
-        "type": "context",
-        "text": "What type of spends the Reward Points will be given?"
-      },
-      {
-        "type": "context",
-        "text": "Transactions under Regular MCC will accumulate reward points. However, if a transaction receives cashback for Business essential expenses, it will not qualify for reward points. Special MCCs, fuel, charity, rent payment type of expenses will not be eligible for the reward points."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-moneyback-credit-card",
-    "cardName": "Purchase MoneyBack Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-12-05T11:57:07.429Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "Purchase MoneyBack Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Purchase MoneyBack Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "No, If the Customer is delinquent for any product within the bank, they will not receive cashback for their Purchase card spends in delinquent month."
-      },
-      {
-        "type": "context",
-        "text": "Additionally, any missed cashback due to delinquency will not be processed or paid in subsequent months."
-      },
-      {
-        "type": "removed",
-        "text": "FX Services"
-      },
-      {
-        "type": "removed",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Rights Policy"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Protection Policy"
       }
     ],
     "community": {
@@ -15204,70 +16956,6 @@
     }
   },
   {
-    "id": "hdfc-bank-shoppers-stop-credit-card",
-    "cardName": "Shoppers Stop Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.397Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "removed",
-        "text": "Used Car Loan"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Rewarding Style, Ready for you"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Free Silver edge Membership"
-      },
-      {
-        "type": "context",
-        "text": "Apply Now"
-      },
-      {
-        "type": "removed",
-        "text": "FX Services"
-      },
-      {
-        "type": "removed",
-        "text": "Empanelled AMCs for Alternate Products"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Rights Policy"
-      },
-      {
-        "type": "removed",
-        "text": "Customer Protection Policy"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-intermiles-hdfc-bank-titanium-credit-card",
     "cardName": "InterMiles HDFC Bank Titanium Credit Card",
     "issuerName": "HDFC Bank",
@@ -15752,482 +17440,6 @@
       {
         "type": "context",
         "text": "Only retail purchases qualify for Reward Points. Cash advance, fees and other charges do not accrue any reward points. Transaction amounts less than ₹ 200 will not accrue any Reward Points."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-shoppers-stop-black-credit-card",
-    "cardName": "Shoppers Stop Black Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-05T11:57:07.392Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Apply for Shoppers Stop Black Credit Card & Enjoy Offers | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop Black Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop BLACK Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "context",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "removed",
-        "text": "Send \" Credit Card \"."
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "context",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "context",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Application Channels"
-      },
-      {
-        "type": "context",
-        "text": "Value Chart for Customers"
-      },
-      {
-        "type": "removed",
-        "text": "Joining/Renewal Membership Fee – ₹4,500/- + Applicable Taxes"
-      },
-      {
-        "type": "added",
-        "text": "Joining/Renewal Membership Fee – ₹4,500/- &#43; Applicable Taxes"
-      },
-      {
-        "type": "context",
-        "text": "Click here to view details of the Shoppers Stop Black HDFC Bank Credit Card Fees and Charges."
-      },
-      {
-        "type": "context",
-        "text": "Card Reward and Redemption"
-      },
-      {
-        "type": "removed",
-        "text": "Redeem Reward Points on NetBanking where 1 Reward point = 1 Rupee when redeemed against Shoppers Stop vouchers."
-      },
-      {
-        "type": "added",
-        "text": "Redeem Reward Points on NetBanking where 1 Reward point &#61; 1 Rupee when redeemed against Shoppers Stop vouchers."
-      },
-      {
-        "type": "context",
-        "text": "For other options please refer the table below:"
-      },
-      {
-        "type": "removed",
-        "text": "Avenue of Redemption"
-      },
-      {
-        "type": "removed",
-        "text": "1 Reward Point Value"
-      },
-      {
-        "type": "removed",
-        "text": "Product Catalogue"
-      },
-      {
-        "type": "removed",
-        "text": "0.35"
-      },
-      {
-        "type": "removed",
-        "text": "Cash Back"
-      },
-      {
-        "type": "removed",
-        "text": "0.2"
-      },
-      {
-        "type": "removed",
-        "text": "Airmiles"
-      },
-      {
-        "type": "removed",
-        "text": "Up to 0.5"
-      },
-      {
-        "type": "removed",
-        "text": "Unified SmartBuy (Flights/Hotels)"
-      },
-      {
-        "type": "removed",
-        "text": "0.5"
-      },
-      {
-        "type": "added",
-        "text": "Avenue of Redemption 1 Reward Point Value"
-      },
-      {
-        "type": "added",
-        "text": "Product Catalogue 0.35"
-      },
-      {
-        "type": "added",
-        "text": "Cash Back 0.2"
-      },
-      {
-        "type": "added",
-        "text": "Airmiles Up to 0.5"
-      },
-      {
-        "type": "added",
-        "text": "Unified SmartBuy (Flights/Hotels) 0.5"
-      },
-      {
-        "type": "context",
-        "text": "Redemption Limit (From January 1, 2023)"
-      },
-      {
-        "type": "context",
-        "text": "Accrual of Reward Points on Grocery Spends capped at 1000 points per month per customer."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Value Chart for Customers"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop Credit Card- Value Chart"
-      },
-      {
-        "type": "removed",
-        "text": "Reward Point Categories"
-      },
-      {
-        "type": "removed",
-        "text": "Spends Category"
-      },
-      {
-        "type": "removed",
-        "text": "Average Monthly Spends"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Spends"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Savings"
-      },
-      {
-        "type": "removed",
-        "text": "7% Back as Reward Points for Spends in Shoppers Stop"
-      },
-      {
-        "type": "removed",
-        "text": "SS spends"
-      },
-      {
-        "type": "removed",
-        "text": "10000"
-      },
-      {
-        "type": "removed",
-        "text": "120000"
-      },
-      {
-        "type": "removed",
-        "text": "8400"
-      },
-      {
-        "type": "removed",
-        "text": "SS welcome voucher"
-      },
-      {
-        "type": "removed",
-        "text": "-"
-      },
-      {
-        "type": "removed",
-        "text": "-"
-      },
-      {
-        "type": "removed",
-        "text": "1500"
-      },
-      {
-        "type": "removed",
-        "text": "SS Black membership"
-      },
-      {
-        "type": "removed",
-        "text": "-"
-      },
-      {
-        "type": "removed",
-        "text": "-"
-      },
-      {
-        "type": "removed",
-        "text": "4500"
-      },
-      {
-        "type": "removed",
-        "text": "Weekend offer*"
-      },
-      {
-        "type": "removed",
-        "text": "50000"
-      },
-      {
-        "type": "removed",
-        "text": "250000"
-      },
-      {
-        "type": "removed",
-        "text": "16500"
-      },
-      {
-        "type": "removed",
-        "text": "Total"
-      },
-      {
-        "type": "removed",
-        "text": "60000"
-      },
-      {
-        "type": "removed",
-        "text": "370000"
-      },
-      {
-        "type": "removed",
-        "text": "30900"
-      },
-      {
-        "type": "removed",
-        "text": "Total savings on Shoppers Stop Spends"
-      },
-      {
-        "type": "removed",
-        "text": "8.4%"
-      },
-      {
-        "type": "removed",
-        "text": "2% Back as Reward Points on All other spends"
-      },
-      {
-        "type": "removed",
-        "text": "Includes Groceries, Hotel and flights, Dining etc"
-      },
-      {
-        "type": "removed",
-        "text": "20000"
-      },
-      {
-        "type": "removed",
-        "text": "240000"
-      },
-      {
-        "type": "removed",
-        "text": "2400"
-      },
-      {
-        "type": "removed",
-        "text": "Total savings on all other spends"
-      },
-      {
-        "type": "removed",
-        "text": "1.00%"
-      },
-      {
-        "type": "removed",
-        "text": "1% Fuel Surcharge Waiver (500/ statement cycle)"
-      },
-      {
-        "type": "removed",
-        "text": "Fuel"
-      },
-      {
-        "type": "removed",
-        "text": "5000"
-      },
-      {
-        "type": "removed",
-        "text": "60000"
-      },
-      {
-        "type": "removed",
-        "text": "600"
-      },
-      {
-        "type": "added",
-        "text": "Reward Point Categories Spends Category Average Monthly Spends Annual Spends Annual Savings"
-      },
-      {
-        "type": "added",
-        "text": "7% Back as Reward Points for Spends in Shoppers Stop SS spends 10000 120000 8400"
-      },
-      {
-        "type": "added",
-        "text": "SS welcome voucher - - 1500"
-      },
-      {
-        "type": "added",
-        "text": "SS Black membership - - 4500"
-      },
-      {
-        "type": "added",
-        "text": "Weekend offer* 50000 250000 16500"
-      },
-      {
-        "type": "added",
-        "text": "Total 60000 370000 30900"
-      },
-      {
-        "type": "added",
-        "text": "Total savings on Shoppers Stop Spends     8.4%"
-      },
-      {
-        "type": "added",
-        "text": "2% Back as Reward Points on All other spends Includes Groceries, Hotel and flights, Dining etc 20000 240000 2400"
-      },
-      {
-        "type": "added",
-        "text": "Total savings on all other spends     1.00%"
-      },
-      {
-        "type": "added",
-        "text": "1% Fuel Surcharge Waiver (500/ statement cycle) Fuel 5000 60000 600"
-      },
-      {
-        "type": "context",
-        "text": "Complimentary Airport Lounge Access"
-      },
-      {
-        "type": "removed",
-        "text": "(16 Domestic/ 8 International lounge access per annum)"
-      },
-      {
-        "type": "removed",
-        "text": "Lounge"
-      },
-      {
-        "type": "removed",
-        "text": "26400"
-      },
-      {
-        "type": "removed",
-        "text": "TOTAL"
-      },
-      {
-        "type": "removed",
-        "text": "85000"
-      },
-      {
-        "type": "removed",
-        "text": "670000"
-      },
-      {
-        "type": "removed",
-        "text": "60300"
-      },
-      {
-        "type": "removed",
-        "text": "Overall Savings Potential"
-      },
-      {
-        "type": "removed",
-        "text": "9.00%"
-      },
-      {
-        "type": "added",
-        "text": "(16 Domestic/ 8 International lounge access per annum) Lounge     26400"
-      },
-      {
-        "type": "added",
-        "text": "TOTAL   85000 670000 60300"
-      },
-      {
-        "type": "added",
-        "text": "Overall Savings Potential       9.00%"
-      },
-      {
-        "type": "context",
-        "text": "Now save 9% and more on your annual spends using Shoppers Stop HDFC Bank Credit card"
-      },
-      {
-        "type": "removed",
-        "text": "*Assuming annual SS spends includes 5 weekend visits (Once in a month five times in a year), bill value should be >=50k"
-      },
-      {
-        "type": "added",
-        "text": "*Assuming annual SS spends includes 5 weekend visits (Once in a month five times in a year), bill value should be >&#61;50k"
-      },
-      {
-        "type": "context",
-        "text": "**Assuming standard market rates for Lounge access"
-      },
-      {
-        "type": "context",
-        "text": "**Spends are indicative and may vary for different customers"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "The joining and renewal membership fee for Shoppers Stop Black Credit Card is ₹4,500 plus applicable taxes. Please check the fees and charges section for more details."
-      },
-      {
-        "type": "context",
-        "text": "What are the annual Fee and Charges for the Shoppers Stop Black HDFC Bank Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Membership Fee: ₹4,500 + applicable taxes"
-      },
-      {
-        "type": "added",
-        "text": "Membership Fee: ₹4,500 &#43; applicable taxes"
-      },
-      {
-        "type": "context",
-        "text": "How to Use the Shoppers Stop Black HDFC Bank Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "You can swipe or tap (in certain cases) your Shoppers Stop Black HDFC Bank Credit Card in any place. Here are some instances:"
       }
     ],
     "community": {
@@ -16968,314 +18180,6 @@
       {
         "type": "context",
         "text": "Relationship team for your financial needs"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-travel-credit-card",
-    "cardName": "Travel Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/travel-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-03T02:13:11.158Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Buy one get one offer on movie tickets booked via District app. Up to ₹250 off, valid once a month"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "A Travel Credit Card focuses on rewarding travel spending while offering convenience, safety, and global usability. These features are especially valuable for frequent flyers and international travellers."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Your Axis Credit Card awaits you!"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-dining-credit-card",
-    "cardName": "Dining Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/dining-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-03T02:13:11.158Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Axis Bank REWARDS Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "FLIPKART AXIS BANK Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Your Axis Credit Card awaits you!"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-lic-axis-bank-signature-credit-card",
-    "cardName": "LIC Axis Bank Signature Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-03T02:13:11.152Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Enjoy complimentary airport lounge access* (4 times per year)"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "(This card is currently Lifetime Free on the Visa Network)"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "10%* off on Blinkit and BookMyShow"
-      },
-      {
-        "type": "context",
-        "text": "Lifetime free offer valid from1 st November - 31 st December 2026"
-      },
-      {
-        "type": "removed",
-        "text": "Joining Fee: ₹0"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "axis-bank-axis-bank-pride-signature-credit-card",
-    "cardName": "Axis Bank Pride Signature Credit Card",
-    "issuerName": "Axis Bank",
-    "issuerSlug": "axis-bank",
-    "officialUrl": "https://www.axis.bank.in/",
-    "productPageUrl": "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-03T02:13:11.144Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Annual fee waiver on spends of ₹50,000 in preceding card anniversary year"
-      },
-      {
-        "type": "context",
-        "text": "Joining Fee: ₹350"
-      },
-      {
-        "type": "removed",
-        "text": "Annual Fee: ₹0"
-      },
-      {
-        "type": "context",
-        "text": "Fee waiver"
-      },
-      {
-        "type": "context",
-        "text": "Food & Dining"
       }
     ],
     "community": {
@@ -22844,406 +23748,6 @@
       {
         "type": "context",
         "text": "GRIEVANCE REDRESSAL - In case of any grievance, kindly reach out as per Customer Grievance Redressal matrix here . For any further complaint/issue, you may contact the nodal officer here ."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "rbl-bank-rbl-bank-movies-and-more-credit-card",
-    "cardName": "RBL Bank Movies and More Credit Card",
-    "issuerName": "RBL Bank",
-    "issuerSlug": "rbl-bank",
-    "officialUrl": "https://www.rbl.bank.in/",
-    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-movies-and-more-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-27T12:26:45.576Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Earn 1 reward points"
-      },
-      {
-        "type": "context",
-        "text": "Earn 1 Reward point* INR 100 on all your purchases"
-      },
-      {
-        "type": "removed",
-        "text": "^Purchases made on select merchant categories: Fuel & Auto, Utilities, Insurance, Quasi Cash, Railways, Real Estate / Rental, Education, Wallet/Service Providers, Government Services, Contracted Services, Miscellaneous, Bills2Pay, Cash, EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App)will not be considered in the purchase value for the monthly, annual milestone & rewards benefit. Do refer to the below MCC table for more details."
-      },
-      {
-        "type": "removed",
-        "text": "Categories/MCCs will be defined as per Mastercard, VISA & RuPAY guidelines:"
-      },
-      {
-        "type": "removed",
-        "text": "MCC Category MCC Code/Tran Code"
-      },
-      {
-        "type": "removed",
-        "text": "Fuel & Auto 0032, 2541, 4001, 5542, 5541, 5172"
-      },
-      {
-        "type": "removed",
-        "text": "Utilities 4900"
-      },
-      {
-        "type": "removed",
-        "text": "Insurance 6300, 6310"
-      },
-      {
-        "type": "removed",
-        "text": "Quasi-Cash 6050, 6051, 4829"
-      },
-      {
-        "type": "removed",
-        "text": "Railways 0066, 4011, 4112"
-      },
-      {
-        "type": "removed",
-        "text": "Real Estate/Rental 6513"
-      },
-      {
-        "type": "removed",
-        "text": "Education 8220, 8244, 8249, 8211, 8241, 8299"
-      },
-      {
-        "type": "removed",
-        "text": "Wallets/Service Providers 6540"
-      },
-      {
-        "type": "removed",
-        "text": "Government Services 9400, 1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399,9211, 9402, 9401, 9311,9223"
-      },
-      {
-        "type": "removed",
-        "text": "Contracted Services 1711, 1740, 0763, 1520, 0742, 1761, 1799, 1750, 1731, 1771, 0780"
-      },
-      {
-        "type": "removed",
-        "text": "Cash 6011, 6010"
-      },
-      {
-        "type": "removed",
-        "text": "Miscellaneous 5960"
-      },
-      {
-        "type": "removed",
-        "text": "Bills2Pay** NA"
-      },
-      {
-        "type": "removed",
-        "text": "EMI transactions NA"
-      },
-      {
-        "type": "removed",
-        "text": "** Bills2Pay is a facility provided by RBL Bank where Cardmembers can pay various utility bills via RBL MyBank App/Internet banking channel"
-      },
-      {
-        "type": "added",
-        "text": "^ W.e.f. December 1, 2026, purchases made on select merchant categories will not be considered for Reward Point, monthly and annual benefit: Fuel & Auto, Insurance, Cash, Quasi-Cash, Railways, Education, Wallet/Service Providers, Government Services, Contracted Services, Miscellaneous and EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App), fees (if any), charges & GST."
-      },
-      {
-        "type": "added",
-        "text": "Categories/MCCs will be defined as per Network guidelines:"
-      },
-      {
-        "type": "added",
-        "text": "Category: Fuel & Auto 0032, 2541, 4001, 5542, 5541, 5172; Insurance 6300, 6310; Cash 6011, 6010; Quasi-Cash 6050, 6051, 4829; Railways MCC 0066, 4011, 4112; Education 8220, 8244, 8249, 8211, 8241, 8299; Wallet/Service Providers 6540; Government Services 9400,1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399, 9211, 9402, 9401, 9311, 9223; Contracted Services 1711, 1740, 0763, 1520, 0742, 1761, 1799,1750, 1731, 1771, 0780; Miscellaneous 5960"
-      },
-      {
-        "type": "added",
-        "text": "Bills2Pay is a facility provided by RBL Bank where Cardmembers can pay various utility bills via RBL MyBank App/Internet banking channel."
-      },
-      {
-        "type": "context",
-        "text": "Fuel Freedom"
-      },
-      {
-        "type": "context",
-        "text": "Enjoy waiver of fuel surcharge at any petrol pump in India up to INR 100 each month fuel surcharge waiver is applicable for each transaction in the range of INR 500 to INR 4,000."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Annual Fee reversed 2nd year onwards on crossing spends of INR 1.5^ lakhs in the previous billing year."
-      },
-      {
-        "type": "context",
-        "text": "A reward redemption fee of INR 99 +GST will be applicable on redemption of your available reward points earned on RBL Bank Credit Cards."
-      },
-      {
-        "type": "removed",
-        "text": "^Purchases made on select merchant categories: Fuel & Auto, Utilities, Insurance, Quasi Cash, Railways, Real Estate / Rental, Education, Wallet/Service Providers, Government Services, Contracted Services, Miscellaneous, Bills2Pay, Cash, EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App)will not be considered in the purchase value for the monthly, annual milestone & rewards benefit. Do refer to the below MCC table for more details."
-      },
-      {
-        "type": "added",
-        "text": "^ Purchases made on select merchant categories will not be considered for Annual Fee Waiver: Fuel & Auto, Insurance, Cash, Quasi-Cash, Railways, Education, Wallet/Service Providers, Government Services, Contracted Services, Miscellaneous, Utilities, Real Estate/Rental, Bills2Pay and EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App), fees (if any), charges & GST."
-      },
-      {
-        "type": "added",
-        "text": "Categories/MCCs will be defined as per Network guidelines:"
-      },
-      {
-        "type": "added",
-        "text": "Category: Fuel & Auto 0032, 2541, 4001, 5542, 5541, 5172; Insurance 6300, 6310; Cash 6011, 6010; Quasi-Cash 6050, 6051, 4829; Railways MCC 0066, 4011, 4112; Education 8220, 8244, 8249, 8211, 8241, 8299; Wallet/Service Providers 6540; Government Services 9400,1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399, 9211, 9402, 9401, 9311, 9223; Contracted Services 1711, 1740, 0763, 1520, 0742, 1761, 1799,1750, 1731, 1771, 0780; Miscellaneous 5960; Utilities 4900; Real Estate/Rental: 6513"
-      },
-      {
-        "type": "context",
-        "text": "Click here for other charges."
-      },
-      {
-        "type": "context",
-        "text": "Product Terms & Conditions"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "rbl-bank-rbl-bank-blockbuster-credit-card",
-    "cardName": "RBL Bank Blockbuster Credit Card",
-    "issuerName": "RBL Bank",
-    "issuerSlug": "rbl-bank",
-    "officialUrl": "https://www.rbl.bank.in/",
-    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-blockbuster-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-11-27T12:26:45.576Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Spend INR 3.5 lakhs^ in a year to earn 10,000 Reward Points"
-      },
-      {
-        "type": "context",
-        "text": "Spend INR 5.0 lakhs^ in a year to earn an additional 15,000 Reward Points"
-      },
-      {
-        "type": "removed",
-        "text": "^Purchases made on select merchant categories: Fuel & Auto, Utilities, Insurance, Quasi Cash, Railways, Real Estate / Rental, Education, Wallet/Service Providers, Government Services, Contracted Services, Miscellaneous, Bills2Pay, Cash, EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App)will not be considered in the purchase value for the monthly, annual milestone & rewards benefit. Do refer to the below MCC table for more details."
-      },
-      {
-        "type": "removed",
-        "text": "Categories/MCCs will be defined as per Mastercard, VISA & RuPay guidelines:"
-      },
-      {
-        "type": "removed",
-        "text": "MCC Category MCC Code/Tran Code"
-      },
-      {
-        "type": "removed",
-        "text": "Fuel & Auto 0032, 2541, 4001, 5542, 5541, 5172"
-      },
-      {
-        "type": "removed",
-        "text": "Utilities 4900"
-      },
-      {
-        "type": "removed",
-        "text": "Insurance 6300, 6310"
-      },
-      {
-        "type": "removed",
-        "text": "Quasi-Cash 6050, 6051, 4829"
-      },
-      {
-        "type": "removed",
-        "text": "Railways 0066, 4011, 4112"
-      },
-      {
-        "type": "removed",
-        "text": "Real Estate/Rental 6513"
-      },
-      {
-        "type": "removed",
-        "text": "Education 8220, 8244, 8249, 8211, 8241, 8299"
-      },
-      {
-        "type": "removed",
-        "text": "Wallets/Service Providers 6540"
-      },
-      {
-        "type": "removed",
-        "text": "Government Services 9400, 1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399,9211, 9402, 9401, 9311,9223"
-      },
-      {
-        "type": "removed",
-        "text": "Contracted Services 1711, 1740, 0763, 1520, 0742, 1761, 1799, 1750, 1731, 1771, 0780"
-      },
-      {
-        "type": "removed",
-        "text": "Cash 6011, 6010"
-      },
-      {
-        "type": "removed",
-        "text": "Miscellaneous 5960"
-      },
-      {
-        "type": "removed",
-        "text": "Bills2Pay** NA"
-      },
-      {
-        "type": "removed",
-        "text": "EMI transactions NA"
-      },
-      {
-        "type": "removed",
-        "text": "**Bills2Pay is a facility provided by RBL Bank where Cardmembers can pay various utility bills via RBL MyBank App/Internet banking channel"
-      },
-      {
-        "type": "added",
-        "text": "W.e.f. December 1, 2026, purchases made on select merchant categories will not be considered for Reward Point, monthly and annual benefit: Fuel & Auto, Insurance, Cash, Quasi-Cash, Railways, Education, Wallet/Service Providers, Government Services, Contracted Services, Miscellaneous and EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App), fees (if any), charges & GST."
-      },
-      {
-        "type": "added",
-        "text": "Categories/MCCs will be defined as per Network guidelines:"
-      },
-      {
-        "type": "added",
-        "text": "Category: Fuel & Auto 0032, 2541, 4001, 5542, 5541, 5172; Insurance 6300, 6310; Cash 6011, 6010; Quasi-Cash 6050, 6051, 4829; Railways MCC 0066, 4011, 4112; Education 8220, 8244, 8249, 8211, 8241, 8299; Wallet/Service Providers 6540; Government Services 9400,1490, 2490, 2995, 7800, 9406, 9222, 9405, 9399, 9211, 9402, 9401, 9311, 9223; Contracted Services 1711, 1740, 0763, 1520, 0742, 1761, 1799,1750, 1731, 1771, 0780; Miscellaneous 5960"
-      },
-      {
-        "type": "added",
-        "text": "Bills2Pay is a facility provided by RBL Bank where Cardmembers can pay various utility bills via RBL MyBank App/Internet banking channel"
-      },
-      {
-        "type": "context",
-        "text": "Explore and experience our RBL Bank Rewards Programme, where you have an opportunity to redeem your Reward Points for air travel, hotel stays, mobile talk time top up, shopping vouchers and gifts ranging from electronics, mobiles, apparels and much more."
-      },
-      {
-        "type": "context",
-        "text": "Entertaining times. Entertaining discounts."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "rbl-bank-world-safari-credit-card",
-    "cardName": "World Safari Credit Card",
-    "issuerName": "RBL Bank",
-    "issuerSlug": "rbl-bank",
-    "officialUrl": "https://www.rbl.bank.in/",
-    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-safari-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-27T12:26:45.575Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Enjoy 1% fuel surcharge waiver across all fuel stations."
-      },
-      {
-        "type": "context",
-        "text": "Valid for fuel transactions between INR 500 and INR 4,000. Get a maximum waiver of INR 250 per month."
-      },
-      {
-        "type": "removed",
-        "text": "*Purchases made under below mentioned merchant categories will be excluded from reward point benefits. Excluded Categories/MCCs are defined as per VISA & Mastercard guidelines:"
-      },
-      {
-        "type": "removed",
-        "text": "Category and MCC SN. Category MCC"
-      },
-      {
-        "type": "removed",
-        "text": "1 Fuel & Auto 0032, 2541, 4001, 5542, 5541, 5172"
-      },
-      {
-        "type": "removed",
-        "text": "2 Utilities 4900"
-      },
-      {
-        "type": "removed",
-        "text": "3 Insurance 6300, 6310"
-      },
-      {
-        "type": "removed",
-        "text": "4 Railways 0066, 4011, 4112"
-      },
-      {
-        "type": "removed",
-        "text": "5 Real Estate/ Rental 6513"
-      },
-      {
-        "type": "removed",
-        "text": "6 Wallet/ Service Providers 6540"
-      },
-      {
-        "type": "removed",
-        "text": "7 Miscellaneous 5960"
-      },
-      {
-        "type": "added",
-        "text": "Note : W.e.f. December 1, 2026, Purchases made under below mentioned merchant categories will be excluded from reward point benefits. Excluded Categories/MCCs are defined as per VISA & Mastercard guidelines:"
-      },
-      {
-        "type": "added",
-        "text": "Category Fuel & Auto: 0032, 2541, 4001, 5542, 5541, 5172; Insurance: 6300, 6310; Railways: 0066, 4011, 4112; Wallet/ Service Providers: 6540; Miscellaneous: 5960"
-      },
-      {
-        "type": "context",
-        "text": "Refer Product T&C for more details."
-      },
-      {
-        "type": "context",
-        "text": "Fees and Charges"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "rbl-bank-world-plus-credit-card",
-    "cardName": "World Plus Credit Card",
-    "issuerName": "RBL Bank",
-    "issuerSlug": "rbl-bank",
-    "officialUrl": "https://www.rbl.bank.in/",
-    "productPageUrl": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-plus-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-11-27T12:26:45.575Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Note: Value of 1 Reward Point will vary from INR 0.11 to INR 0.25 across different categories on rblrewards.rbl.bank.in ."
-      },
-      {
-        "type": "context",
-        "text": "For calculation purpose, we have assumed value of 1 Reward Point = INR 0.25."
-      },
-      {
-        "type": "removed",
-        "text": "# Transactions made on Education, Insurance, Utilities, Rent Payments and Wallet Load categories will not earn reward points."
-      },
-      {
-        "type": "removed",
-        "text": "# Effective from October 15, 2024 there are few modifications to the product Terms on your Credit Card. Transactions made on Fuel & Auto, Quasi-Cash, Railways, Real Estate, Service Providers, Government Services, Contracted Services, Bills2pay, EMI, Miscellaneous & Cash are not eligible on your World Plus Credit Card."
-      },
-      {
-        "type": "added",
-        "text": "# Effective December 1, 2026, Utility & Rental transactions will be eligible for earning Reward Points/Cashback and will be considered for the milestone benefits, spend-based lounge access eligibility, and Membership Fee Waiver criteria (wherever applicable). Additionally, the existing 1% transaction fee applicable on Utility and Rental transactions will be discontinued."
-      },
-      {
-        "type": "added",
-        "text": "Note: Purchases made under below mentioned merchant categories will be excluded from Reward Points/ Cashback benefit, milestone benefits, membership fee waiver & spend based lounge access (unless stated otherwise): Fuel & Auto, Insurance, Quasi-Cash, Education, Wallets/Service Providers, Government Services, Contracted Services, Cash, Miscellaneous and EMI conversion of retail transactions (Split-N-Pay & EMI conversion requests placed at the time of making transactions at POS/Web/Mobile App), fees (if any), charges & GST."
-      },
-      {
-        "type": "context",
-        "text": "Categories/MCCs will be defined as per VISA & Mastercard guidelines:"
-      },
-      {
-        "type": "context",
-        "text": "Fuel:0032,2541,4001,5542,5541,5172; Utility:4900; Insurance:6300,6310; QuasiCash:6050,6051,4829; Railways:0066,4011,4112; Rental:6513; Education:8220,8244,8249,8211,8241,8299; Wallet:6540; Government Services:9400,1490,2490,2995,7800,9406,9222,9405,9399,9211,9402,9401,9311,9223; ContractedServices:1711,1740,0763,1520,0742,1761,1799,1750,1731,1771,0780; Cash:6011,6010; Misc:5960; Bills2Pay:Tran Code - 71,Tran Code - 72; EMI"
       }
     ],
     "community": {

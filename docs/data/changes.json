@@ -1,5 +1,1117 @@
 [
   {
+    "id": "kotak-mahindra-bank-indigo-kotak-credit-card",
+    "cardName": "IndiGo Kotak Credit Card",
+    "issuerName": "Kotak Mahindra Bank",
+    "issuerSlug": "kotak-mahindra-bank",
+    "officialUrl": "https://www.kotak.bank.in/",
+    "productPageUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indigo-credit-card.html",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:38:14.845Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Apply for Kotak Bank Indigo Credit Card Online | Kotak Bank"
+      },
+      {
+        "type": "removed",
+        "text": "Point of Sale Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "Customs Duty"
+      },
+      {
+        "type": "removed",
+        "text": "State Tax"
+      },
+      {
+        "type": "removed",
+        "text": "Point of Sale Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "Customs Duty"
+      },
+      {
+        "type": "removed",
+        "text": "State Tax"
+      },
+      {
+        "type": "context",
+        "text": "IndiGo Kotak Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Fly Smarter with a Lifetime Free IndiGo Kotak Credit Card. Limited-Time Offer."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "kotak-mahindra-bank-league-platinum-credit-card",
+    "cardName": "League Platinum Credit Card",
+    "issuerName": "Kotak Mahindra Bank",
+    "issuerSlug": "kotak-mahindra-bank",
+    "officialUrl": "https://www.kotak.bank.in/",
+    "productPageUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:38:14.843Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Apply Kotak League Platinum Credit Card |Unlock Rewards"
+      },
+      {
+        "type": "removed",
+        "text": "Point of Sale Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "Customs Duty"
+      },
+      {
+        "type": "removed",
+        "text": "State Tax"
+      },
+      {
+        "type": "removed",
+        "text": "Point of Sale Solutions"
+      },
+      {
+        "type": "removed",
+        "text": "Customs Duty"
+      },
+      {
+        "type": "removed",
+        "text": "State Tax"
+      },
+      {
+        "type": "context",
+        "text": "Apply for Kotak League Credit Card Online"
+      },
+      {
+        "type": "context",
+        "text": "Earn up to 8 reward points on every Rs. 150 spent"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Rates vary by card and are listed in its fee schedule or MITC. Finance charges may apply if you carry a balance, pay only part of the bill, or use a chargeable transaction."
+      },
+      {
+        "type": "context",
+        "text": "View All"
+      },
+      {
+        "type": "removed",
+        "text": "Marvel Cinematic Universe Superhero Film Avengers: Doomsday Release Date, Cast, Booking and Card Offers"
+      },
+      {
+        "type": "context",
+        "text": "Earn unlimited 2.5 Mojo points for every Rs. 100 on online spends and 1 Mojo point for every Rs. 100 on other spends."
+      },
+      {
+        "type": "context",
+        "text": "Get 2500 Mojo points every quarter on spends of 75000"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "indusind-bank-error404",
+    "cardName": "ERROR404",
+    "issuerName": "IndusInd Bank",
+    "issuerSlug": "indusind-bank",
+    "officialUrl": "https://www.indusind.bank.in/",
+    "productPageUrl": "https://www.indusind.bank.in/in/en/microsites/platinum-aura-edge-goverment-credit-card.html",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:37:41.168Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
+      },
+      {
+        "type": "context",
+        "text": "Register for Udyam or update your Udyog Aadhaar and avail priority sector lending benefits by as offered by the Government of India."
+      },
+      {
+        "type": "removed",
+        "text": "Pre-owned vehicle sales platform. Now bid for your favorite pre-owned cars and two-wheelers, anytime anywhere."
+      },
+      {
+        "type": "removed",
+        "text": "Register on Indus EasyWheels completely FREE of cost with just your email ID and phone number"
+      },
+      {
+        "type": "removed",
+        "text": "Login to your Indus EasyWheels account"
+      },
+      {
+        "type": "removed",
+        "text": "Detailed analysis, industry news and interesting hacks to help expedite your journey to own your pre-owned vehicle"
+      },
+      {
+        "type": "removed",
+        "text": "View all LIVE auctions"
+      },
+      {
+        "type": "removed",
+        "text": "Search. Bid. Win. Select from our extensive range of pre-owned vehicles"
+      },
+      {
+        "type": "removed",
+        "text": "View all vehicles"
+      },
+      {
+        "type": "removed",
+        "text": "We offer 360 degree vehicle information, inspection report and much more for you to make the right choice."
+      },
+      {
+        "type": "removed",
+        "text": "View and select from our range of pre-owned two-wheeler vehicle options up for bidding"
+      },
+      {
+        "type": "removed",
+        "text": "View all Cars"
+      },
+      {
+        "type": "removed",
+        "text": "Choose from our range of pre-owned cars vehicle options up for bidding"
+      },
+      {
+        "type": "removed",
+        "text": "Have doubts? Here’s a set of frequently asked questions to help you get started."
+      },
+      {
+        "type": "removed",
+        "text": "Enjoy our partner services at discounted rates. Explore now!"
+      },
+      {
+        "type": "context",
+        "text": "Help Centre"
+      },
+      {
+        "type": "context",
+        "text": "Link your Aadhaar Card to your Bank Account with ease"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "We can’t seem to find the page you’re looking for."
+      },
+      {
+        "type": "context",
+        "text": "Tata AIA Guaranteed Return Plan with Assured Maturity Benefits Income Security and Life Cover"
+      },
+      {
+        "type": "added",
+        "text": "Digital Collections Platform"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "idfc-first-bank-first-swyp",
+    "cardName": "FIRST SWYP",
+    "issuerName": "IDFC First Bank",
+    "issuerSlug": "idfc-first-bank",
+    "officialUrl": "https://www.idfcfirst.bank.in/",
+    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:37:05.418Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Discounts on your favourite brands, all year around"
+      },
+      {
+        "type": "context",
+        "text": "10% off"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹75 on orders above ₹599 , twice a month"
+      },
+      {
+        "type": "added",
+        "text": "Up to ₹50 on orders above ₹499 , twice a month"
+      },
+      {
+        "type": "context",
+        "text": "10% off"
+      },
+      {
+        "type": "context",
+        "text": "Up to ₹500 on orders above ₹3,000 available separately on Nykaa Fashion Beauty and Men"
+      },
+      {
+        "type": "context",
+        "text": "10% off"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹100, thrice a month"
+      },
+      {
+        "type": "added",
+        "text": "Up to ₹100, twice a month"
+      },
+      {
+        "type": "context",
+        "text": "10% off"
+      },
+      {
+        "type": "context",
+        "text": "Up to ₹350 on orders above ₹850, once a month"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "10% off"
+      },
+      {
+        "type": "context",
+        "text": "On Domestic Flights up to ₹500, on orders above ₹5,000"
+      },
+      {
+        "type": "removed",
+        "text": "10% off​"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹100 on orders of ₹750 and above, twice a month. ​"
+      },
+      {
+        "type": "removed",
+        "text": "10% off​"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹1,000 on spends of ₹2,499 and above, once a month"
+      },
+      {
+        "type": "removed",
+        "text": "20% off​"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹1,000 on spends of ₹3,000, once a month"
+      },
+      {
+        "type": "removed",
+        "text": "10% instant discount​"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹200 on a minimum purchase of ₹1,500, once a month"
+      },
+      {
+        "type": "context",
+        "text": "Flat 10% off"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹75 on order of ₹599 and above, twice a month​"
+      },
+      {
+        "type": "removed",
+        "text": "Valid: Twice a calendar month​"
+      },
+      {
+        "type": "added",
+        "text": "Up to ₹50 on order of ₹999 and above, oncea month​"
+      },
+      {
+        "type": "added",
+        "text": "Valid: Once in a calendar month​"
+      },
+      {
+        "type": "context",
+        "text": "Redeem Now"
+      },
+      {
+        "type": "context",
+        "text": "How to avail the offer"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "• Choose FIRST SWYP for payments & the discount will be automatically  applied on the payment page"
+      },
+      {
+        "type": "context",
+        "text": "Get 10% discount"
+      },
+      {
+        "type": "removed",
+        "text": "Discount of up to ₹100 on orders of ₹399 and above​"
+      },
+      {
+        "type": "removed",
+        "text": "Valid: Thrice in a calendar month"
+      },
+      {
+        "type": "added",
+        "text": "Discount of up to ₹100 on orders of ₹299 and above​"
+      },
+      {
+        "type": "added",
+        "text": "Valid: Twice in a calendar month"
+      },
+      {
+        "type": "context",
+        "text": "Redeem Now"
+      },
+      {
+        "type": "context",
+        "text": "How to avail the offer​"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "• Check for available offer from FIRST SWYP Credit Card&"
+      },
+      {
+        "type": "context",
+        "text": "• Enter the coupon code as ‘GOSWYP’ and make payment using FIRST SWYP Credit Card only"
+      },
+      {
+        "type": "removed",
+        "text": "Get 10% off​"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹100 on orders of ₹750 and above​"
+      },
+      {
+        "type": "removed",
+        "text": "Valid: Twice a calendar month"
+      },
+      {
+        "type": "removed",
+        "text": "Redeem Now"
+      },
+      {
+        "type": "removed",
+        "text": "How to avail the offer:​"
+      },
+      {
+        "type": "removed",
+        "text": "1. Select the product you need on Blinkit platform​​"
+      },
+      {
+        "type": "removed",
+        "text": "2. Ensure that the minimum order value requirement and other terms & conditions of the offer are met.​"
+      },
+      {
+        "type": "removed",
+        "text": "3. Visit the cart checkout page and click on ‘Use Coupons’​"
+      },
+      {
+        "type": "removed",
+        "text": "4. Select & apply the ‘IDFCSWYP’ coupon code and make payment using FIRST SWYP Credit Card only​"
+      },
+      {
+        "type": "removed",
+        "text": "Get 10% off"
+      },
+      {
+        "type": "removed",
+        "text": "Up to ₹1,000 on min. spends of ₹2,499 ​"
+      },
+      {
+        "type": "removed",
+        "text": "Valid: Once a calendar month​"
+      },
+      {
+        "type": "removed",
+        "text": "Redeem Now"
+      },
+      {
+        "type": "removed",
+        "text": "How to avail the offer​"
+      },
+      {
+        "type": "removed",
+        "text": "1. Add your products to the cart, with a total cart value of ₹2,499 or more.​"
+      },
+      {
+        "type": "removed",
+        "text": "2. Proceed to checkout and on the payment page, select Credit Card and enter your FIRST SWYP Credit Card details.​"
+      },
+      {
+        "type": "removed",
+        "text": "3. The 10% instant discount (up to ₹1,000) will be applied automatically.​"
+      },
+      {
+        "type": "removed",
+        "text": "4.  Complete the payment to place your order.​"
+      },
+      {
+        "type": "removed",
+        "text": "Enjoy 10% instant discount​"
+      },
+      {
+        "type": "removed",
+        "text": "Get up to ₹200 on a minimum purchase of ₹1,500 ​"
+      },
+      {
+        "type": "removed",
+        "text": "Valid: Once a calendar month​"
+      },
+      {
+        "type": "removed",
+        "text": "Redeem Now"
+      },
+      {
+        "type": "removed",
+        "text": "How to avail the offer​"
+      },
+      {
+        "type": "removed",
+        "text": "1. Open the Apollo Pharmacy app or website and add the items of your choice to your cart.​"
+      },
+      {
+        "type": "removed",
+        "text": "2. Ensure that the minimum order value and all offer terms and conditions are met.​"
+      },
+      {
+        "type": "removed",
+        "text": "3. Proceed to the payment options page and enter FIRST SWYP Credit Card details​"
+      },
+      {
+        "type": "removed",
+        "text": "4. The offer will be applied automatically. Click “Submit and Pay” to complete the payment at the discounted amount.​"
+      },
+      {
+        "type": "context",
+        "text": "You choose how you repay"
+      },
+      {
+        "type": "context",
+        "text": "Before statement"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-expression-credit-card",
+    "cardName": "Expression Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:36:32.820Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Please refer to the  Most Important Terms & Conditions (MITC)  for other charges"
+      },
+      {
+        "type": "context",
+        "text": "Click Here for Image Upload Guidelines"
+      },
+      {
+        "type": "removed",
+        "text": "VIEW TERMS AND CONDITIONS"
+      },
+      {
+        "type": "context",
+        "text": "Proof of identity"
+      },
+      {
+        "type": "context",
+        "text": "Proof of address"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-reward-credit-card",
+    "cardName": "Purchase Reward Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:35:30.042Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Purchase Reward Credit Card in India | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Purchase Reward Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Purchase Reward Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-credit-card",
+    "cardName": "Purchase Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:35:30.041Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Purchase Credit Card - Reduce Purchasing Cost for Corporates | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Centralised Expense Tracking"
+      },
+      {
+        "type": "context",
+        "text": "Smart Expense Control with Vendor Restrictions"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-moneyback-credit-card",
+    "cardName": "Purchase MoneyBack Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-21T10:35:30.041Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Purchase MoneyBack Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Purchase MoneyBack Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-hdfc-bank-upi-rupay-credit-card",
+    "cardName": "HDFC Bank UPI RuPay Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:35:30.030Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Apply for RuPay UPI Credit Card - Get Cashpoints on Spends |HDFC Bank"
+      },
+      {
+        "type": "removed",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "removed",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Seamless UPI payments with a virtual card"
+      },
+      {
+        "type": "context",
+        "text": "Earn CashPoints on your UPI spends"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-credit-card",
+    "cardName": "Diners Club Black Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:35:30.008Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card - Benefits & Rewards | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: da0aa3ad-e42i-4ddc-845f-db75434ae5ca"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 7a717bc3-e42i-406e-8729-d344e2c10c45"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:11 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:08 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 34d866c3-e42i-4984-8fe3-00d3f560e828"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 3bd38973-e42i-49c8-8637-7db03ca0d117"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:09 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:07 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 5f679c95-e42i-43f3-be0d-36c3e55b1df6"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: ecf1be4f-e42i-431f-a45a-3fdb4fe6e5b5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:08 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:05 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d1b1b6b0-e42i-4755-a56a-1f59e410db63"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 716a2199-e42i-4637-8f9c-5f00ae73473c"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:08 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:06 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: f13fdc4a-e42i-4b72-be65-c90f721902de"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 438afa17-e42i-4c4a-8e1b-38f3de5724d0"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:10 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:07 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 0d8a8256-e42i-4423-8387-fd83d105dc85"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: a5253ac3-e42i-4834-a878-5a78bee566b7"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:06 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:03 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 45c4360b-e42i-40d9-a056-15981250ce62"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: f5112dd8-e42i-42b3-9c1e-b0e1dfc35556"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:07 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:04 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: e86ccda6-e42i-4111-b481-f9af515e413b"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: e03c1f83-e42i-4fad-a0a8-9e7f726381c9"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:05 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:03 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 3d259253-e42i-4574-b5d2-cadf141dde24"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 42b66b32-e42i-4652-94e0-e26b4ceadbda"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:05 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:02 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.627Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d8da01ea-e42i-4641-a05f-c6a14fb2e503"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 5444ae6c-e42i-4044-87b9-137961aac5bc"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:04 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:01 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-21T10:34:08.626Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 130c502a-e42i-47ed-8acf-aa80acca1e47"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 73b526b4-e42i-4c63-b493-72ba2f186edd"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 20 2026, 09:23:03 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 21 2026, 10:34:00 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
     "cardName": "Apply for Biz Black Metal Edition Credit Card",
     "issuerName": "HDFC Bank",
@@ -240,438 +1352,6 @@
       {
         "type": "context",
         "text": "Click here for the Declaration of Lien Marking for Fixed Deposit linked with the PIXEL FD-backed Credit Card."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-club-black-credit-card",
-    "cardName": "Diners Club Black Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:24:23.618Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card - Benefits & Rewards | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: b2a8f67f-e42i-4467-b0f2-da6ebffc30ed"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: da0aa3ad-e42i-4ddc-845f-db75434ae5ca"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:23 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:11 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 7786e6d8-e42i-4f2c-ab84-cce5256122df"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 34d866c3-e42i-4984-8fe3-00d3f560e828"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:22 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:09 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: ac514a5d-e42i-432b-86d3-5d9614a0265b"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 5f679c95-e42i-43f3-be0d-36c3e55b1df6"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:20 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:08 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: f745ff9e-e42i-4220-a751-979fa3c3d963"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d1b1b6b0-e42i-4755-a56a-1f59e410db63"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:21 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:08 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 94f81fb2-e42i-4d24-ac42-ff5c4b8ac117"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: f13fdc4a-e42i-4b72-be65-c90f721902de"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:23 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:10 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 569dd329-e42i-4ec7-a0b0-dd4a1486249a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 0d8a8256-e42i-4423-8387-fd83d105dc85"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:19 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:06 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 2bca1e09-e42i-448e-b099-be1a92e9060a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 45c4360b-e42i-40d9-a056-15981250ce62"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:20 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:07 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.272Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: d1a0128c-e42i-459e-af60-ef65f833bedd"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: e86ccda6-e42i-4111-b481-f9af515e413b"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:18 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:05 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.271Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 02bc2a9f-e42i-4153-a663-3b3faa7eb455"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 3d259253-e42i-4574-b5d2-cadf141dde24"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:18 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:05 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.271Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 11beaa65-e42i-4faa-a3f7-855eb91f5189"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d8da01ea-e42i-4641-a05f-c6a14fb2e503"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:17 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:04 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-20T09:23:11.271Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: da603dd1-e42i-4aec-9ee9-1bae31f599d7"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 130c502a-e42i-47ed-8acf-aa80acca1e47"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 19 2026, 09:13:16 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 20 2026, 09:23:03 UTC"
       }
     ],
     "community": {
@@ -1020,34 +1700,6 @@
       {
         "type": "context",
         "text": "By invitation only! Please get in touch with your Relationship Manager."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-credit-card",
-    "cardName": "Purchase Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-19T09:14:30.966Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Purchase Credit Card - Reduce Purchasing Cost for Corporates | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Centralised Expense Tracking"
-      },
-      {
-        "type": "context",
-        "text": "Smart Expense Control with Vendor Restrictions"
       }
     ],
     "community": {
@@ -2116,274 +2768,6 @@
     }
   },
   {
-    "id": "kotak-mahindra-bank-indigo-kotak-credit-card",
-    "cardName": "IndiGo Kotak Credit Card",
-    "issuerName": "Kotak Mahindra Bank",
-    "issuerSlug": "kotak-mahindra-bank",
-    "officialUrl": "https://www.kotak.bank.in/",
-    "productPageUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indigo-credit-card.html",
-    "status": "Active",
-    "detectedAt": "2026-12-18T09:40:51.044Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Apply for Kotak Bank Indigo Credit Card Online | Kotak Bank"
-      },
-      {
-        "type": "added",
-        "text": "Point of Sale Solutions"
-      },
-      {
-        "type": "added",
-        "text": "Customs Duty"
-      },
-      {
-        "type": "added",
-        "text": "State Tax"
-      },
-      {
-        "type": "added",
-        "text": "Point of Sale Solutions"
-      },
-      {
-        "type": "added",
-        "text": "Customs Duty"
-      },
-      {
-        "type": "added",
-        "text": "State Tax"
-      },
-      {
-        "type": "context",
-        "text": "IndiGo Kotak Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Fly Smarter with a Lifetime Free IndiGo Kotak Credit Card. Limited-Time Offer."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "*For detailed terms and conditions of the credit card features please click here"
-      },
-      {
-        "type": "context",
-        "text": "Note for RuPay cardholders : All UPI on Credit Card spends will accrue 1 IndiGo BluChip per ₹100 spent except for spends done in exclusion MCC codes where no rewards will be awarded"
-      },
-      {
-        "type": "removed",
-        "text": "Note: IndiGo BluChips have lifetime validity. IndiGo BluChips vouchers credited as welcome, milestone, renewal benefit, have a validity of 6 months from date of issuance."
-      },
-      {
-        "type": "removed",
-        "text": "*For detailed terms and conditions of the credit card features please click here"
-      },
-      {
-        "type": "removed",
-        "text": "Note for RuPay cardholders : All UPI on Credit Card spends will accrue 1 IndiGo BluChip per ₹100 spent except for spends done in exclusion MCC codes where no rewards will be awarded"
-      },
-      {
-        "type": "context",
-        "text": "Ready to take the next step?"
-      },
-      {
-        "type": "context",
-        "text": "IndiGo Kotak Credit Card FAQs"
-      },
-      {
-        "type": "added",
-        "text": "What is the minimum salary required for a lifetime free credit card?"
-      },
-      {
-        "type": "added",
-        "text": "There is no single salary threshold for every lifetime free card. Kotak's income criteria vary by variant and applicant profile. Some secured options may be available against a fixed deposit, subject to terms."
-      },
-      {
-        "type": "context",
-        "text": "What is IndiGo BluChip?"
-      },
-      {
-        "type": "context",
-        "text": "IndiGo BluChip is IndiGo’s new loyalty program. Each customer will have an IndiGo BluChip account registered with their mobile number and email ID, and all benefits of the IndiGo Kotak Credit Card (BluChips and vouchers) will be credited to this account. You will earn IndiGo BluChips for every transaction on IndiGo flight bookings, as well as on dining and entertainment."
-      },
-      {
-        "type": "added",
-        "text": "Can I get a Kotak Credit Card without a credit score?"
-      },
-      {
-        "type": "added",
-        "text": "It may be possible with a secured card against a fixed deposit. The bank still checks eligibility, so approval is not automatic."
-      },
-      {
-        "type": "context",
-        "text": "What happens to my 6E Rewards balance?"
-      },
-      {
-        "type": "context",
-        "text": "If you were a 6E Rewards cardholder, all your 6E Rewards balance was converted to IndiGo BluChips with an 18% bonus by 3rd October ’25. It was credited to your IndiGo BluChip account. This bonus is exclusive to Kotak 6E Rewards cardholders so they can have a kick-start for the new card."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "If you had a 6E Rewards XL card (annual fee – Rs.1500), you would have received the IndiGo Kotak CC at a joining/annual fee of Rs.1500. All benefits of the new card are available to you."
-      },
-      {
-        "type": "context",
-        "text": "If you had a 6E Rewards card (annual fee – Rs.700), you would have received the IndiGo Kotak CC at a joining/annual fee of Rs.700. All benefits, except joining and renewal benefits, are available to you."
-      },
-      {
-        "type": "added",
-        "text": "What is the reward point value on Kotak Credit Card?"
-      },
-      {
-        "type": "added",
-        "text": "Reward point value varies by card and redemption method. The earning rate and value for cash, vouchers, shopping, or travel may differ. Check the selected card's reward terms before calculating a rupee value."
-      },
-      {
-        "type": "added",
-        "text": "How long does it take to get the Kotak Credit Card?"
-      },
-      {
-        "type": "added",
-        "text": "Kotak Credit Card processing takes at least 2 working days after a complete application is received. Verification and physical delivery can take longer. Use your application reference number to track status."
-      },
-      {
-        "type": "context",
-        "text": "What are the features and fees of the new IndiGo Kotak Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "The new IndiGo Kotak Cards are feature-rich. To take a glimpse, jump to our Value Chart and take a look at what the card has to offer. Welcome benefit, IndiGo BluChips on every transaction, milestone and renewal benefits are available to all cardholders."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Is there any capping on the IndiGo BluChips I can earn in a year?"
-      },
-      {
-        "type": "context",
-        "text": "No. You can earn IndiGo BluChips for every transaction that you do without any capping."
-      },
-      {
-        "type": "removed",
-        "text": "I have recently paid the fee on my 6E Rewards card and I got a fee levied on my new IndiGo card as well. Please clarify."
-      },
-      {
-        "type": "removed",
-        "text": "Post migrating to the new IndiGo Kotak Credit Card, customers will be subject to a new anniversary cycle, effectively reinitiating their card anniversary date. This means a joining fee will be levied for the month of October ’25, and upon payment, they will receive the welcome benefits (if applicable on the card they are holding)."
-      },
-      {
-        "type": "removed",
-        "text": "If a customer was levied an annual fee on their 6E Rewards card from April ’25 onwards and they have paid the fee within the due date, then they are eligible to receive:"
-      },
-      {
-        "type": "removed",
-        "text": "700 IndiGo BluChips if they had a 6E Rewards card, post activating the new IndiGo card (within 30 days)."
-      },
-      {
-        "type": "removed",
-        "text": "1500 IndiGo BluChips if they had a 6E Rewards XL card, post activating the new IndiGo card (within 30 days)."
-      },
-      {
-        "type": "removed",
-        "text": "This is a compensatory upgrade bonus and will be credited to the customer’s BluChip account."
-      },
-      {
-        "type": "removed",
-        "text": "Where is my new IndiGo Kotak CC? I have not received the card yet."
-      },
-      {
-        "type": "removed",
-        "text": "You can find your virtual card in your Mobile Banking app, from where you can activate the card and access other details."
-      },
-      {
-        "type": "removed",
-        "text": "If your IndiGo Kotak physical card was dispatched to you, you would have received the dispatch SMS and tracking ID. If you have changed your address or moved to a new location, and want your card delivered to the new location, please follow these steps:"
-      },
-      {
-        "type": "removed",
-        "text": "U pdate the new address details with the bank. Click here for updating it through Net banking or the old Mobile Banking app. If you are using the new Kotak Mahindra Mobile Banking app click here ."
-      },
-      {
-        "type": "removed",
-        "text": "Then give a call to 1800 4100 for re-dispatch (charges apply)."
-      },
-      {
-        "type": "removed",
-        "text": "What do I get additional on upgrading to the premium variant?"
-      },
-      {
-        "type": "removed",
-        "text": "The IndiGo Kotak Premium Credit Card comes with premium perks – More IndiGo BluChips for your transactions, complimentary airport lounge access, and more!"
-      },
-      {
-        "type": "removed",
-        "text": "To know more about the premium variant, please click here ."
-      },
-      {
-        "type": "removed",
-        "text": "Who is eligible for the Kotak IndiGo Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "If you are 21-65 years old and an Indian national, you can apply for the card. The approval is subject to the bank’s eligibility checks and internal policy."
-      },
-      {
-        "type": "removed",
-        "text": "How do I earn IndiGo BluChips with the Kotak IndiGo Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "You can earn IndiGo BluChips on IndiGo flight bookings, shopping, dining, entertainment, and other eligible categories."
-      },
-      {
-        "type": "added",
-        "text": "What is the interest rate on Kotak Lifetime Free Credit Card?"
-      },
-      {
-        "type": "added",
-        "text": "Rates vary by card and are listed in its fee schedule or MITC. Finance charges may apply if you carry a balance, pay only part of the bill, or use a chargeable transaction."
-      },
-      {
-        "type": "context",
-        "text": "Showing"
-      },
-      {
-        "type": "context",
-        "text": "10 out of"
-      },
-      {
-        "type": "removed",
-        "text": "21"
-      },
-      {
-        "type": "added",
-        "text": "30"
-      },
-      {
-        "type": "context",
-        "text": "items"
-      },
-      {
-        "type": "context",
-        "text": "1"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "kotak-mahindra-bank-kotak-air-credit-card",
     "cardName": "Kotak Air+ Credit Card",
     "issuerName": "Kotak Mahindra Bank",
@@ -2464,878 +2848,6 @@
       {
         "type": "context",
         "text": "Spend %"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "kotak-mahindra-bank-league-platinum-credit-card",
-    "cardName": "League Platinum Credit Card",
-    "issuerName": "Kotak Mahindra Bank",
-    "issuerSlug": "kotak-mahindra-bank",
-    "officialUrl": "https://www.kotak.bank.in/",
-    "productPageUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
-    "status": "Active",
-    "detectedAt": "2026-12-18T09:40:51.043Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Apply Kotak League Platinum Credit Card |Unlock Rewards"
-      },
-      {
-        "type": "added",
-        "text": "Point of Sale Solutions"
-      },
-      {
-        "type": "added",
-        "text": "Customs Duty"
-      },
-      {
-        "type": "added",
-        "text": "State Tax"
-      },
-      {
-        "type": "added",
-        "text": "Point of Sale Solutions"
-      },
-      {
-        "type": "added",
-        "text": "Customs Duty"
-      },
-      {
-        "type": "added",
-        "text": "State Tax"
-      },
-      {
-        "type": "context",
-        "text": "Apply for Kotak League Credit Card Online"
-      },
-      {
-        "type": "context",
-        "text": "Earn up to 8 reward points on every Rs. 150 spent"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Compare this product with other Kotak Credit Cards"
-      },
-      {
-        "type": "context",
-        "text": "Compare Now"
-      },
-      {
-        "type": "removed",
-        "text": "How can I activate my Kotak League Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "To activate your card. Follow below steps"
-      },
-      {
-        "type": "removed",
-        "text": "Log in to new Kotak Mobile Banking App"
-      },
-      {
-        "type": "removed",
-        "text": "Click on “Wallet” Icon or click on “Credit Cards”"
-      },
-      {
-        "type": "removed",
-        "text": "Click on “Card Controls”"
-      },
-      {
-        "type": "removed",
-        "text": "Click on “Generate Card PIN”"
-      },
-      {
-        "type": "removed",
-        "text": "Generate your new Card PIN by entering details"
-      },
-      {
-        "type": "removed",
-        "text": "You can also activate your card by updating card controls or making a transaction or by giving missed call on 76690 10000"
-      },
-      {
-        "type": "removed",
-        "text": "Was this information helpful to you?"
-      },
-      {
-        "type": "removed",
-        "text": "Yes"
-      },
-      {
-        "type": "removed",
-        "text": "No"
-      },
-      {
-        "type": "removed",
-        "text": "What is the Joining or Annual Fee on my Kotak League Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Joining and Annual Fees for Kotak League Credit Card is ₹499 + GST/Nil. T&C apply, refer MITC for more information"
-      },
-      {
-        "type": "removed",
-        "text": "Was this information helpful to you?"
-      },
-      {
-        "type": "removed",
-        "text": "Yes"
-      },
-      {
-        "type": "removed",
-        "text": "No"
-      },
-      {
-        "type": "removed",
-        "text": "How can I earn reward points on my Kotak League Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "You will earn Reward points as mentioned below:"
-      },
-      {
-        "type": "removed",
-        "text": "4 Reward points per ₹150 spent on all eligible spends"
-      },
-      {
-        "type": "removed",
-        "text": "8 Reward points per ₹150 spent on special merchant categories: Travel Agencies & Tour Operators | Package Tour Operators | Airlines and Air Carriers | Electric Sales | Durable Goods | Departmental Stores"
-      },
-      {
-        "type": "removed",
-        "text": "8 Reward points per ₹150 spent on all eligible spends of 2 lakhs & above in a card anniversary year"
-      },
-      {
-        "type": "removed",
-        "text": "T&C* applicable"
-      },
-      {
-        "type": "removed",
-        "text": "Was this information helpful to you?"
-      },
-      {
-        "type": "removed",
-        "text": "Yes"
-      },
-      {
-        "type": "removed",
-        "text": "No"
-      },
-      {
-        "type": "removed",
-        "text": "Are there any categories where I will not earn any Reward points?"
-      },
-      {
-        "type": "removed",
-        "text": "Reward points will not be earned on below mentioned transaction categories:"
-      },
-      {
-        "type": "removed",
-        "text": "Utility/Telecom (4812, 4814, 4899, 4900) (on utility/telecom spends> ₹35,000 per statement cycle)"
-      },
-      {
-        "type": "removed",
-        "text": "Insurance (5960, 6300 , 6381, 6399)"
-      },
-      {
-        "type": "removed",
-        "text": "Education and Government (8211, 8220, 8241, 8244, 8249, 8299, 9222, 9223, 9311, 9399, 9402, 9405)"
-      },
-      {
-        "type": "removed",
-        "text": "Rent (6513)"
-      },
-      {
-        "type": "removed",
-        "text": "Fuel (5172, 5541, 5542, 5983)"
-      },
-      {
-        "type": "removed",
-        "text": "Wallet Loading (6540)"
-      },
-      {
-        "type": "removed",
-        "text": "Gaming & Gaming Digital (5816)"
-      },
-      {
-        "type": "removed",
-        "text": "Railways(4011, 4112)"
-      },
-      {
-        "type": "removed",
-        "text": "Was this information helpful to you?"
-      },
-      {
-        "type": "removed",
-        "text": "Yes"
-      },
-      {
-        "type": "removed",
-        "text": "No"
-      },
-      {
-        "type": "removed",
-        "text": "Post transaction by when Reward points will get credited in my card account?"
-      },
-      {
-        "type": "removed",
-        "text": "Reward points will get credited in your card account within 5 days of transaction settlement"
-      },
-      {
-        "type": "removed",
-        "text": "Was this information helpful to you?"
-      },
-      {
-        "type": "removed",
-        "text": "Yes"
-      },
-      {
-        "type": "removed",
-        "text": "No"
-      },
-      {
-        "type": "added",
-        "text": "What is the minimum salary required for a lifetime free credit card?"
-      },
-      {
-        "type": "added",
-        "text": "There is no single salary threshold for every lifetime free card. Kotak's income criteria vary by variant and applicant profile. Some secured options may be available against a fixed deposit, subject to terms."
-      },
-      {
-        "type": "added",
-        "text": "Can I get a Kotak Credit Card without a credit score?"
-      },
-      {
-        "type": "added",
-        "text": "It may be possible with a secured card against a fixed deposit. The bank still checks eligibility, so approval is not automatic."
-      },
-      {
-        "type": "added",
-        "text": "What is the reward point value on Kotak Credit Card?"
-      },
-      {
-        "type": "added",
-        "text": "Reward point value varies by card and redemption method. The earning rate and value for cash, vouchers, shopping, or travel may differ. Check the selected card's reward terms before calculating a rupee value."
-      },
-      {
-        "type": "added",
-        "text": "How long does it take to get the Kotak Credit Card?"
-      },
-      {
-        "type": "added",
-        "text": "Kotak Credit Card processing takes at least 2 working days after a complete application is received. Verification and physical delivery can take longer. Use your application reference number to track status."
-      },
-      {
-        "type": "added",
-        "text": "What is the interest rate on Kotak Lifetime Free Credit Card?"
-      },
-      {
-        "type": "added",
-        "text": "Rates vary by card and are listed in its fee schedule or MITC. Finance charges may apply if you carry a balance, pay only part of the bill, or use a chargeable transaction."
-      },
-      {
-        "type": "context",
-        "text": "View All"
-      },
-      {
-        "type": "added",
-        "text": "Marvel Cinematic Universe Superhero Film Avengers: Doomsday Release Date, Cast, Booking and Card Offers"
-      },
-      {
-        "type": "context",
-        "text": "Earn unlimited 2.5 Mojo points for every Rs. 100 on online spends and 1 Mojo point for every Rs. 100 on other spends."
-      },
-      {
-        "type": "context",
-        "text": "Get 2500 Mojo points every quarter on spends of 75000"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "idfc-first-bank-first-swyp",
-    "cardName": "FIRST SWYP",
-    "issuerName": "IDFC First Bank",
-    "issuerSlug": "idfc-first-bank",
-    "officialUrl": "https://www.idfcfirst.bank.in/",
-    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-18T09:39:42.006Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Discounts on your favourite brands, all year around"
-      },
-      {
-        "type": "context",
-        "text": "10% off"
-      },
-      {
-        "type": "removed",
-        "text": "Up to ₹50 on orders above ₹499 , once a month"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹75 on orders above ₹599 , twice a month"
-      },
-      {
-        "type": "context",
-        "text": "10% off"
-      },
-      {
-        "type": "context",
-        "text": "Up to ₹500 on orders above ₹3,000 available separately on Nykaa Fashion Beauty and Men"
-      },
-      {
-        "type": "context",
-        "text": "10% off"
-      },
-      {
-        "type": "removed",
-        "text": "Up to ₹100, twice a month"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹100, thrice a month"
-      },
-      {
-        "type": "context",
-        "text": "10% off"
-      },
-      {
-        "type": "context",
-        "text": "Up to ₹350 on orders above ₹850, once a month"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "10% off"
-      },
-      {
-        "type": "context",
-        "text": "On Domestic Flights up to ₹500, on orders above ₹5,000"
-      },
-      {
-        "type": "added",
-        "text": "10% off​"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹100 on orders of ₹750 and above, twice a month. ​"
-      },
-      {
-        "type": "added",
-        "text": "10% off​"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹1,000 on spends of ₹2,499 and above, once a month"
-      },
-      {
-        "type": "added",
-        "text": "20% off​"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹1,000 on spends of ₹3,000, once a month"
-      },
-      {
-        "type": "added",
-        "text": "10% instant discount​"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹200 on a minimum purchase of ₹1,500, once a month"
-      },
-      {
-        "type": "context",
-        "text": "Flat 10% off"
-      },
-      {
-        "type": "removed",
-        "text": "Get up to ₹50 on min spend of ₹499"
-      },
-      {
-        "type": "removed",
-        "text": "Valid: Once in a calendar month"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹75 on order of ₹599 and above, twice a month​"
-      },
-      {
-        "type": "added",
-        "text": "Valid: Twice a calendar month​"
-      },
-      {
-        "type": "context",
-        "text": "Redeem Now"
-      },
-      {
-        "type": "context",
-        "text": "How to avail the offer"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "• Choose FIRST SWYP for payments & the discount will be automatically  applied on the payment page"
-      },
-      {
-        "type": "context",
-        "text": "Get 10% discount"
-      },
-      {
-        "type": "removed",
-        "text": "Discount of up to ₹100 on orders above ₹299"
-      },
-      {
-        "type": "removed",
-        "text": "Valid: Once in a calendar month"
-      },
-      {
-        "type": "added",
-        "text": "Discount of up to ₹100 on orders of ₹399 and above​"
-      },
-      {
-        "type": "added",
-        "text": "Valid: Thrice in a calendar month"
-      },
-      {
-        "type": "context",
-        "text": "Redeem Now"
-      },
-      {
-        "type": "context",
-        "text": "How to avail the offer​"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "• Check for available offer from FIRST SWYP Credit Card&"
-      },
-      {
-        "type": "context",
-        "text": "• Enter the coupon code as ‘GOSWYP’ and make payment using FIRST SWYP Credit Card only"
-      },
-      {
-        "type": "added",
-        "text": "Get 10% off​"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹100 on orders of ₹750 and above​"
-      },
-      {
-        "type": "added",
-        "text": "Valid: Twice a calendar month"
-      },
-      {
-        "type": "added",
-        "text": "Redeem Now"
-      },
-      {
-        "type": "added",
-        "text": "How to avail the offer:​"
-      },
-      {
-        "type": "added",
-        "text": "1. Select the product you need on Blinkit platform​​"
-      },
-      {
-        "type": "added",
-        "text": "2. Ensure that the minimum order value requirement and other terms & conditions of the offer are met.​"
-      },
-      {
-        "type": "added",
-        "text": "3. Visit the cart checkout page and click on ‘Use Coupons’​"
-      },
-      {
-        "type": "added",
-        "text": "4. Select & apply the ‘IDFCSWYP’ coupon code and make payment using FIRST SWYP Credit Card only​"
-      },
-      {
-        "type": "added",
-        "text": "Get 10% off"
-      },
-      {
-        "type": "added",
-        "text": "Up to ₹1,000 on min. spends of ₹2,499 ​"
-      },
-      {
-        "type": "added",
-        "text": "Valid: Once a calendar month​"
-      },
-      {
-        "type": "added",
-        "text": "Redeem Now"
-      },
-      {
-        "type": "added",
-        "text": "How to avail the offer​"
-      },
-      {
-        "type": "added",
-        "text": "1. Add your products to the cart, with a total cart value of ₹2,499 or more.​"
-      },
-      {
-        "type": "added",
-        "text": "2. Proceed to checkout and on the payment page, select Credit Card and enter your FIRST SWYP Credit Card details.​"
-      },
-      {
-        "type": "added",
-        "text": "3. The 10% instant discount (up to ₹1,000) will be applied automatically.​"
-      },
-      {
-        "type": "added",
-        "text": "4.  Complete the payment to place your order.​"
-      },
-      {
-        "type": "added",
-        "text": "Enjoy 10% instant discount​"
-      },
-      {
-        "type": "added",
-        "text": "Get up to ₹200 on a minimum purchase of ₹1,500 ​"
-      },
-      {
-        "type": "added",
-        "text": "Valid: Once a calendar month​"
-      },
-      {
-        "type": "added",
-        "text": "Redeem Now"
-      },
-      {
-        "type": "added",
-        "text": "How to avail the offer​"
-      },
-      {
-        "type": "added",
-        "text": "1. Open the Apollo Pharmacy app or website and add the items of your choice to your cart.​"
-      },
-      {
-        "type": "added",
-        "text": "2. Ensure that the minimum order value and all offer terms and conditions are met.​"
-      },
-      {
-        "type": "added",
-        "text": "3. Proceed to the payment options page and enter FIRST SWYP Credit Card details​"
-      },
-      {
-        "type": "added",
-        "text": "4. The offer will be applied automatically. Click “Submit and Pay” to complete the payment at the discounted amount.​"
-      },
-      {
-        "type": "context",
-        "text": "You choose how you repay"
-      },
-      {
-        "type": "context",
-        "text": "Before statement"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "13,200"
-      },
-      {
-        "type": "context",
-        "text": "SWYP Tribe Benefits:"
-      },
-      {
-        "type": "removed",
-        "text": "Referral benefits ranging from fee waiver to cashbacks to movie vouchers & much more. Benefit value on 10 successful referrals"
-      },
-      {
-        "type": "added",
-        "text": "Referral benefits ranging from fee waiver to cashbacks to movie vouchers & much more. Benefit value on 10 successful referrals"
-      },
-      {
-        "type": "context",
-        "text": "11,299"
-      },
-      {
-        "type": "context",
-        "text": "Fuel Surcharge Waiver:"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Consult the referral program for referrals and corresponding benefit details."
-      },
-      {
-        "type": "context",
-        "text": "Disclaimer: Effective 20th February 2025, spend ₹20,000 within the current calendar month to access railway lounge benefits in the following month"
-      },
-      {
-        "type": "removed",
-        "text": "Refer and get benefits worth ₹11,000&#43;"
-      },
-      {
-        "type": "removed",
-        "text": "Refer Now"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 1"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback of ₹499, worth your joining fee"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 3"
-      },
-      {
-        "type": "removed",
-        "text": "Get 4000 Reward Points worth ₹1000"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 5"
-      },
-      {
-        "type": "removed",
-        "text": "EMI fee waiver up to ₹1,500"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 7"
-      },
-      {
-        "type": "removed",
-        "text": "Movie Ticket voucher worth ₹2,000"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 9"
-      },
-      {
-        "type": "removed",
-        "text": "Cash back of ₹2,500"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 10"
-      },
-      {
-        "type": "removed",
-        "text": "4 complimentary Domestic Airport Lounge access"
-      },
-      {
-        "type": "removed",
-        "text": "Refer Now"
-      },
-      {
-        "type": "removed",
-        "text": "All refers at a glance"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 1"
-      },
-      {
-        "type": "removed",
-        "text": "Cashback of ₹499, worth your joining fee"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 3"
-      },
-      {
-        "type": "removed",
-        "text": "Get 4000 Reward Points worth ₹1000"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 5"
-      },
-      {
-        "type": "removed",
-        "text": "EMI fee waiver up to ₹1,500"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 7"
-      },
-      {
-        "type": "removed",
-        "text": "Movie Ticket voucher worth ₹2,000"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 9"
-      },
-      {
-        "type": "removed",
-        "text": "Cash back of ₹2,500"
-      },
-      {
-        "type": "removed",
-        "text": "REFER 10"
-      },
-      {
-        "type": "removed",
-        "text": "4 complimentary Domestic Airport Lounge access"
-      },
-      {
-        "type": "removed",
-        "text": "Referral Privilege Document"
-      },
-      {
-        "type": "context",
-        "text": "All this and more"
-      },
-      {
-        "type": "context",
-        "text": "Comprehensive Insurance"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Frequently Asked Questions"
-      },
-      {
-        "type": "context",
-        "text": "Fees, Charges & Card Dispatch"
-      },
-      {
-        "type": "removed",
-        "text": "Referral Program"
-      },
-      {
-        "type": "context",
-        "text": "Card Usage"
-      },
-      {
-        "type": "context",
-        "text": "What is the forex mark-up on the FIRST SWYP Credit Card?​"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "What is the Rewards validity? When will the Rewards Points expire?"
-      },
-      {
-        "type": "context",
-        "text": "There is NO expiry date to the reward points accrued on your FIRST SWYP Credit Card."
-      },
-      {
-        "type": "removed",
-        "text": "What is the FIRST SWYP Referral Program?"
-      },
-      {
-        "type": "removed",
-        "text": "Under the FIRST SWYP Credit Card referral program, the existing FIRST SWYP Credit Card holders (known as ‘referrer’) can refer their family & friends for the FIRST SWYP Credit Card only and grab amazing referral rewards like the below:"
-      },
-      {
-        "type": "removed",
-        "text": "No. of Successful Referrals* Benefits Value(₹)"
-      },
-      {
-        "type": "removed",
-        "text": "1 Annual Subscription Fee Waived off 499"
-      },
-      {
-        "type": "removed",
-        "text": "3 Get a bonus credit of 4000 Reward Points 1,000"
-      },
-      {
-        "type": "removed",
-        "text": "5 EMI Fee Waiver of up to ₹1,500 1,500"
-      },
-      {
-        "type": "removed",
-        "text": "7 Movie ticket Voucher worth ₹2,000 2,000"
-      },
-      {
-        "type": "removed",
-        "text": "9 Get a flat cash back of ₹2,500 2,500"
-      },
-      {
-        "type": "removed",
-        "text": "10 Get 4 complimentary domestic airport lounge access 3,800"
-      },
-      {
-        "type": "removed",
-        "text": "Overall Referral Benefits customer can achieve in a year 11,299"
-      },
-      {
-        "type": "removed",
-        "text": "*Successful Referral: A successfully issued and active FIRST SWYP Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Referrer needs to input the mobile number registered with the bank on the online form to receive their unique referral link."
-      },
-      {
-        "type": "removed",
-        "text": "Referrer can share the link with their family or friends through social channels or can directly copy the link & share."
-      },
-      {
-        "type": "removed",
-        "text": "Link -  https://www.idfcfirst.bank.in/credit-card/referral-journey?cardType&#61;RoCvhFnkifsQ6rGm8xNzlA&#61;&#61;"
-      },
-      {
-        "type": "removed",
-        "text": "When can I claim Referral Benefits from the FIRST SWYP Referral Program?"
-      },
-      {
-        "type": "removed",
-        "text": "The benefits will be credited to the referrer credit card account through bank communication and/or system credit within 30-45 days of successful achievement of the respective referral milestones given in the above table."
-      },
-      {
-        "type": "removed",
-        "text": "Note: The cards referred by the referrer need to be active and in good standing for the customer to be eligible for these benefits."
-      },
-      {
-        "type": "removed",
-        "text": "How many referrals can one do?"
-      },
-      {
-        "type": "removed",
-        "text": "There is no limit on the number of referrals that one can do. However, customer will only get benefit for the first 10 successful referrals where card is issued and active, as per the above table, for a period of one year post the customer’s card issuance date."
-      },
-      {
-        "type": "context",
-        "text": "Can I withdraw cash from the FIRST SWYP Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "Yes, you can! FIRST SWYP Cardholders can withdraw Cash from ATMs , up to their cash limits. Do keep in mind, however, that a Cash Advance Fee of ₹199/- &#43; GST is applicable per transaction, irrespective of where you are or the amount you withdraw. The maximum cash withdrawal limit per transaction is ₹10,000."
       }
     ],
     "community": {
@@ -4072,294 +3584,6 @@
       {
         "type": "context",
         "text": "Fleet Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-moneyback-credit-card",
-    "cardName": "Purchase MoneyBack Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-12-18T09:38:16.266Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Savings Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Salary Account"
-      },
-      {
-        "type": "removed",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Rural Account"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Recurring Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Recurring Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "removed",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "categories View All About Business Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Business Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Debit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Rupay Platinum debit card"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Debit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Forex Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Forex Cards"
-      },
-      {
-        "type": "removed",
-        "text": "categories View All About Prepaid Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Prepaid Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Commercial Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Commercial Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Loan for Salaried"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Loan for Salaried"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Vehicle Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Vehicle Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Home Loans"
-      },
-      {
-        "type": "removed",
-        "text": "Home Loan Customer Service Portal"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Home Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Non-Housing Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Non-Housing Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Loan for Self-Employed"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Loan for Self-Employed"
-      },
-      {
-        "type": "removed",
-        "text": "View All About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "removed",
-        "text": "View More About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "removed",
-        "text": "View All About OTHER LOANS"
-      },
-      {
-        "type": "removed",
-        "text": "View More About OTHER LOANS"
-      },
-      {
-        "type": "removed",
-        "text": "View All About LIFE Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "View All About HEALTH & ACCIDENT"
-      },
-      {
-        "type": "removed",
-        "text": "View All About VEHICLE"
-      },
-      {
-        "type": "removed",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "removed",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "removed",
-        "text": "Bajaj General Cyber Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "View All About DEMAT"
-      },
-      {
-        "type": "removed",
-        "text": "View More About DEMAT"
-      },
-      {
-        "type": "removed",
-        "text": "View All About BONDS & SECURITIES"
-      },
-      {
-        "type": "removed",
-        "text": "View All About IPO"
-      },
-      {
-        "type": "removed",
-        "text": "View All About MUTUAL FUNDS (ISA)"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About PayZapp"
-      },
-      {
-        "type": "removed",
-        "text": "View All About FASTAG"
-      },
-      {
-        "type": "removed",
-        "text": "View All About MONEY TRANSFER"
-      },
-      {
-        "type": "removed",
-        "text": "View More About MONEY TRANSFER"
-      },
-      {
-        "type": "removed",
-        "text": "View All About BILL PAYMENTS"
-      },
-      {
-        "type": "removed",
-        "text": "View More About BILL PAYMENTS"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Recharge"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Recharge"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Other Payment Solutions"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Other Payment Solutions"
-      },
-      {
-        "type": "removed",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "context",
-        "text": "Purchase MoneyBack Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Purchase MoneyBack Credit Card"
       }
     ],
     "community": {
@@ -12772,130 +11996,6 @@
     }
   },
   {
-    "id": "icici-bank-expression-credit-card",
-    "cardName": "Expression Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
-    "status": "Active",
-    "detectedAt": "2026-12-17T09:53:30.089Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Credit Card with Custom Image"
-      },
-      {
-        "type": "context",
-        "text": "Airport Lounge Access"
-      },
-      {
-        "type": "removed",
-        "text": "BookMyShow and INOX offers"
-      },
-      {
-        "type": "added",
-        "text": "BookMyShow"
-      },
-      {
-        "type": "context",
-        "text": "Rewards and offers"
-      },
-      {
-        "type": "context",
-        "text": "Expressions Credit Card: Maximum Benefits"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Choose a card image from themes like Zodiac, Sports, Travel and more. Click here"
-      },
-      {
-        "type": "context",
-        "text": "Monthly"
-      },
-      {
-        "type": "removed",
-        "text": "Get 25% off up to ₹100 on movie tickets at INOX, twice a month"
-      },
-      {
-        "type": "removed",
-        "text": "Monthly"
-      },
-      {
-        "type": "context",
-        "text": "Get 25% off up to ₹100 on movie tickets on BookMyShow twice a month, on eligible spends of ₹25,000 or more in the preceding spends quarter"
-      },
-      {
-        "type": "context",
-        "text": "Quarterly"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Expressions Credit Card FAQs"
-      },
-      {
-        "type": "context",
-        "text": "Does the Expressions Credit Card provide discounts on movie tickets?"
-      },
-      {
-        "type": "removed",
-        "text": "Yes, the Expressions Credit Card provides a ₹100 discount on the purchase of two movie tickets at BookMShow and INOX. You can avail this offer twice a month."
-      },
-      {
-        "type": "added",
-        "text": "Yes, the Expressions Credit Card provides a ₹100 discount on the purchase of two movie tickets at BookMShow. You can avail this offer twice a month."
-      },
-      {
-        "type": "context",
-        "text": "Is an Expressions Credit Card free?"
-      },
-      {
-        "type": "context",
-        "text": "No, the card has a joining fee of ₹499 and an annual fee of ₹499."
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Choose ICICI Bank Credit Card 25% Discount Offer on selected ICICI Bank Credit Cards"
-      },
-      {
-        "type": "context",
-        "text": "What are the movie ticket benefits available?"
-      },
-      {
-        "type": "removed",
-        "text": "Cardholders are eligible for a 25% off on movie ticket offer worth up to ₹ 100 on the purchase of a minimum of two tickets. Any additional bookings beyond the complimentary benefit will be charged as per the rates decided by the service provider. To book your movie ticket and for detailed terms & conditions, please  click here ."
-      },
-      {
-        "type": "added",
-        "text": "Cardholders are eligible for a 25% off on movie ticket offer worth up to ₹100 on the purchase of a minimum of two tickets, applicable on BookMyShow, twice a month. Any additional bookings beyond the complimentary benefit will be charged as per the rates decided by the service provider. To book your movie ticket and for detailed terms and conditions, please  click here ."
-      },
-      {
-        "type": "context",
-        "text": "What fraud protection benefits are available to Cardholders?"
-      },
-      {
-        "type": "context",
-        "text": "Cardholders are protected against fraudulent transactions with Counterfeit Card Liability, ensuring coverage against unauthorised usage. Additionally, the Card provides an Account Takeover Cover, which safeguards you in case your personal information is accessed or misused by a third party without your consent."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "icici-bank-adani-one-signature-credit-card",
     "cardName": "Adani One Signature Credit Card",
     "issuerName": "ICICI Bank",
@@ -13020,50 +12120,6 @@
       {
         "type": "context",
         "text": "View All About Non-Housing Loans"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-hdfc-bank-upi-rupay-credit-card",
-    "cardName": "HDFC Bank UPI RuPay Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-17T09:52:33.730Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "context",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Digital Credit Cards 4"
-      },
-      {
-        "type": "added",
-        "text": "PIXEL TIMES Credit Card"
-      },
-      {
-        "type": "added",
-        "text": "Made to Entertain"
-      },
-      {
-        "type": "context",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "context",
-        "text": "categories View All About Business Credit Cards"
       }
     ],
     "community": {
@@ -13664,294 +12720,6 @@
       {
         "type": "context",
         "text": "categories View All About Business Credit Cards"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-reward-credit-card",
-    "cardName": "Purchase Reward Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-15T23:07:53.381Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Purchase Reward Credit Card in India | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Savings Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Salary Account"
-      },
-      {
-        "type": "removed",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Rural Account"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Recurring Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Recurring Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "removed",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "categories View All About Business Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Business Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Debit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Rupay Platinum debit card"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Debit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Forex Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Forex Cards"
-      },
-      {
-        "type": "removed",
-        "text": "categories View All About Prepaid Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Prepaid Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Commercial Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Commercial Credit Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Loan for Salaried"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Loan for Salaried"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Vehicle Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Vehicle Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Home Loans"
-      },
-      {
-        "type": "removed",
-        "text": "Home Loan Customer Service Portal"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Home Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Non-Housing Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Non-Housing Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Loan for Self-Employed"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Loan for Self-Employed"
-      },
-      {
-        "type": "removed",
-        "text": "View All About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "removed",
-        "text": "View More About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "removed",
-        "text": "View All About OTHER LOANS"
-      },
-      {
-        "type": "removed",
-        "text": "View More About OTHER LOANS"
-      },
-      {
-        "type": "removed",
-        "text": "View All About LIFE Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "View All About HEALTH & ACCIDENT"
-      },
-      {
-        "type": "removed",
-        "text": "View All About VEHICLE"
-      },
-      {
-        "type": "removed",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "removed",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "removed",
-        "text": "Bajaj General Cyber Insurance"
-      },
-      {
-        "type": "removed",
-        "text": "View All About DEMAT"
-      },
-      {
-        "type": "removed",
-        "text": "View More About DEMAT"
-      },
-      {
-        "type": "removed",
-        "text": "View All About BONDS & SECURITIES"
-      },
-      {
-        "type": "removed",
-        "text": "View All About IPO"
-      },
-      {
-        "type": "removed",
-        "text": "View All About MUTUAL FUNDS (ISA)"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Loans"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Cards"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "removed",
-        "text": "View All About PayZapp"
-      },
-      {
-        "type": "removed",
-        "text": "View All About FASTAG"
-      },
-      {
-        "type": "removed",
-        "text": "View All About MONEY TRANSFER"
-      },
-      {
-        "type": "removed",
-        "text": "View More About MONEY TRANSFER"
-      },
-      {
-        "type": "removed",
-        "text": "View All About BILL PAYMENTS"
-      },
-      {
-        "type": "removed",
-        "text": "View More About BILL PAYMENTS"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Recharge"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Recharge"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Other Payment Solutions"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Other Payment Solutions"
-      },
-      {
-        "type": "removed",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "removed",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "context",
-        "text": "Purchase Reward Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Purchase Reward Credit Card"
       }
     ],
     "community": {
@@ -22376,826 +21144,6 @@
       {
         "type": "context",
         "text": "Annual Fee: ₹0"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "indusind-bank-error404",
-    "cardName": "ERROR404",
-    "issuerName": "IndusInd Bank",
-    "issuerSlug": "indusind-bank",
-    "officialUrl": "https://www.indusind.bank.in/",
-    "productPageUrl": "https://www.indusind.bank.in/in/en/microsites/platinum-aura-edge-goverment-credit-card.html",
-    "status": "Active",
-    "detectedAt": "2026-11-30T13:39:56.357Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "ERROR500"
-      },
-      {
-        "type": "added",
-        "text": "ERROR404"
-      },
-      {
-        "type": "added",
-        "text": "Investors"
-      },
-      {
-        "type": "added",
-        "text": "Credit card"
-      },
-      {
-        "type": "added",
-        "text": "OTHERS"
-      },
-      {
-        "type": "added",
-        "text": "Products"
-      },
-      {
-        "type": "added",
-        "text": "Individual Saving Account"
-      },
-      {
-        "type": "added",
-        "text": "Get more out of your savings. Discover endless benefits and privileges with IndusInd."
-      },
-      {
-        "type": "added",
-        "text": "Kickstart your savings journey with zero balances - easy access, no initial deposit required!"
-      },
-      {
-        "type": "added",
-        "text": "Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "Discover the benefits and special banking services available to the Uniformed Personnel"
-      },
-      {
-        "type": "added",
-        "text": "Convenient banking with enhanced benefits to suit the needs of our corporate salary customers"
-      },
-      {
-        "type": "added",
-        "text": "Indus Current Account"
-      },
-      {
-        "type": "added",
-        "text": "Flexible & Feature rich Current accounts designed to boost small & medium Business"
-      },
-      {
-        "type": "added",
-        "text": "Deposit"
-      },
-      {
-        "type": "added",
-        "text": "Secure your money and watch it grow. Flexible tenures and attractive interest rates"
-      },
-      {
-        "type": "added",
-        "text": "Build up your savings through regular, small deposits"
-      },
-      {
-        "type": "added",
-        "text": "Make optimal use of our Locker services to safeguard your valuables"
-      },
-      {
-        "type": "added",
-        "text": "Sweep in / Sweep Out"
-      },
-      {
-        "type": "added",
-        "text": "Make smarter choices when it comes to growing your investments"
-      },
-      {
-        "type": "added",
-        "text": "Senior Citizen Fixed Deposit"
-      },
-      {
-        "type": "added",
-        "text": "Age is no excuse. Exciting benefits and higher interest rates to make your money work harder"
-      },
-      {
-        "type": "added",
-        "text": "Easy and flexible finance options for vehicles, ranging from two wheelers, cars, commercial vehicles, earth movers to farm equipment"
-      },
-      {
-        "type": "added",
-        "text": "Your dream home is now in your budget. Super quick disbursals and attractive interest rates."
-      },
-      {
-        "type": "added",
-        "text": "Expand your business, pay for further education or meet medical needs with a Loan against Property"
-      },
-      {
-        "type": "added",
-        "text": "Put the power of gold to work. Instant financing with minimum documentation"
-      },
-      {
-        "type": "added",
-        "text": "Avail overdraft facility (OD) against your securities while staying invested."
-      },
-      {
-        "type": "added",
-        "text": "Customisable home loan designed for our customers"
-      },
-      {
-        "type": "added",
-        "text": "Enabling farmers to meet their credit needs, instantly Sow the seeds of a brighter future with a loan designed to help farmers"
-      },
-      {
-        "type": "added",
-        "text": "Now nothing can hold back your aspirations. Instant Personal Loans with attractive EMIs"
-      },
-      {
-        "type": "added",
-        "text": "Professional Loans to Doctors"
-      },
-      {
-        "type": "added",
-        "text": "Specially designed to fulfil financial needs of Doctor’s to meet professional and personal goals"
-      },
-      {
-        "type": "added",
-        "text": "Develop your healthcare facility and equip it with the latest technology in the industry"
-      },
-      {
-        "type": "added",
-        "text": "Discover endless benefits and privileges with our range of Credit Cards to suit your needs"
-      },
-      {
-        "type": "added",
-        "text": "Loan on Credit Card"
-      },
-      {
-        "type": "added",
-        "text": "Indus Easy Loan is a very convenient and quick option to get ready cash when you need it the most. Indus Easy EMI facility gives you the option to convert your high value credit card purchases into easy and flexible EMIs."
-      },
-      {
-        "type": "added",
-        "text": "A single card that’s double the awesome! Get a credit and debit card in one"
-      },
-      {
-        "type": "added",
-        "text": "Make fast and secure payments on the go, wherever you are, with ease!"
-      },
-      {
-        "type": "added",
-        "text": "Commercial Cards"
-      },
-      {
-        "type": "added",
-        "text": "IndusInd Bank’s Corporate Card is designed to keep the organization’s cost objectives in mind. With this primary objective, our Corporate Cards can monitor & control employee expenses in addition to making re-conciliation hassle free."
-      },
-      {
-        "type": "added",
-        "text": "Convenient access to credit for your business expenses."
-      },
-      {
-        "type": "added",
-        "text": "Carry convenience and security to wherever in the world choose to you go"
-      },
-      {
-        "type": "added",
-        "text": "E-Mandate on Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Easily automate recurring payments."
-      },
-      {
-        "type": "added",
-        "text": "Insurance"
-      },
-      {
-        "type": "added",
-        "text": "My Family & Me"
-      },
-      {
-        "type": "added",
-        "text": "Protect what really matters. Avail of insurance for your whole family"
-      },
-      {
-        "type": "added",
-        "text": "My Business"
-      },
-      {
-        "type": "added",
-        "text": "Whatever your business, whatever its size – we have a solution that fits"
-      },
-      {
-        "type": "added",
-        "text": "Investments"
-      },
-      {
-        "type": "added",
-        "text": "Your Investment Planner"
-      },
-      {
-        "type": "added",
-        "text": "Get smart and plan ahead. Calculate monthly instalments, investments and more"
-      },
-      {
-        "type": "added",
-        "text": "Systematic Investments Calculator"
-      },
-      {
-        "type": "added",
-        "text": "Calculate returns on your monthly SIP investments so you can plan ahead"
-      },
-      {
-        "type": "added",
-        "text": "Comfortably plan for your golden years, today"
-      },
-      {
-        "type": "added",
-        "text": "Investing gets easier when you have a systematic investment plan and a clear direction"
-      },
-      {
-        "type": "added",
-        "text": "Leverage on your savings for golden returns with attractive interest rates"
-      },
-      {
-        "type": "added",
-        "text": "Diversify and customize your investments with the help of your fund manager"
-      },
-      {
-        "type": "added",
-        "text": "Invest in Government Securities"
-      },
-      {
-        "type": "added",
-        "text": "Retail investors can invest in Government bonds and securities directly under RBI Retail Direct Scheme"
-      },
-      {
-        "type": "added",
-        "text": "Maximize your retirement corpus and enjoy your golden years with IndusInd"
-      },
-      {
-        "type": "added",
-        "text": "Guiding you every step of the way as you unlock the potentials of your investments"
-      },
-      {
-        "type": "added",
-        "text": "Payments Products"
-      },
-      {
-        "type": "added",
-        "text": "Avail of the finest selections of debit cards to make payments on the go and online"
-      },
-      {
-        "type": "added",
-        "text": "Why count currency when you can count experiences with a Multi-currency Forex Card"
-      },
-      {
-        "type": "added",
-        "text": "Cruise through toll plazas with FASTag, a cashless, convenient way of paying toll tax"
-      },
-      {
-        "type": "added",
-        "text": "Scan. Pay. Go. Bharat QR is the newest, fastest way to pay!"
-      },
-      {
-        "type": "added",
-        "text": "Secure, fast and reliable payments that are as simple as 1-2-3!"
-      },
-      {
-        "type": "added",
-        "text": "It is a form of digital currency used as a medium of exchange for transactions"
-      },
-      {
-        "type": "added",
-        "text": "Enjoy a faster, seamless transaction experience with UPI"
-      },
-      {
-        "type": "added",
-        "text": "Why count currency when you can count experiences with a Multi-currency Forex Card"
-      },
-      {
-        "type": "added",
-        "text": "Initiate wire transfer from your local bank through their online / offline facility mentioning our correspondent bank details."
-      },
-      {
-        "type": "added",
-        "text": "Send money around the globe, 24/7 at the click of a button"
-      },
-      {
-        "type": "added",
-        "text": "IndusForex-Online Forex Portal"
-      },
-      {
-        "type": "added",
-        "text": "One stop shop for all your Forex needs. Buy Forex Card, Send Money Abroad, Track your Card etc."
-      },
-      {
-        "type": "added",
-        "text": "Fx Retail – Online"
-      },
-      {
-        "type": "added",
-        "text": "An online platform for anonymous, order-based dealing in USDINR (Cash/Tom/Spot)."
-      },
-      {
-        "type": "added",
-        "text": "Let nothing hold you back from forging your path to prosperity"
-      },
-      {
-        "type": "added",
-        "text": "Designed with the best interest of you and your community at heart"
-      },
-      {
-        "type": "added",
-        "text": "Investing in your financial education so you can invest in your future"
-      },
-      {
-        "type": "added",
-        "text": "A friend you can bank on to bring financial services to you, wherever you are"
-      },
-      {
-        "type": "added",
-        "text": "Set up, automate, go! Never remember another bill due date again!"
-      },
-      {
-        "type": "added",
-        "text": "Now pay your vehicle loan and affordable home loan EMIs with ease in just a few clicks."
-      },
-      {
-        "type": "added",
-        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
-      },
-      {
-        "type": "added",
-        "text": "Pay off your EMIs on time with a few simple steps"
-      },
-      {
-        "type": "added",
-        "text": "SecurePay"
-      },
-      {
-        "type": "added",
-        "text": "Pay your insurance premium in a safe and secure manner instantly."
-      },
-      {
-        "type": "added",
-        "text": "It is a form of digital currency used as a medium of exchange for transactions"
-      },
-      {
-        "type": "added",
-        "text": "Set up, automate, go! Never remember another bill due date again!"
-      },
-      {
-        "type": "added",
-        "text": "Don’t worry about remembering due dates anymore. Set up an eMandate and let your EMIs be paid automatically"
-      },
-      {
-        "type": "added",
-        "text": "Payment NEFT / RTGS Facility"
-      },
-      {
-        "type": "added",
-        "text": "Make your Personal Loan/Business Loan account payment from any bank which offers NEFT / RTGS facility on their internet banking."
-      },
-      {
-        "type": "added",
-        "text": "Now pay your Direct Tax, GST, Customs Duty, Central Excise & Service Tax seamlessly through your IndusInd Bank account"
-      },
-      {
-        "type": "added",
-        "text": "Enjoy the freedom of managing your finances anywhere, anytime"
-      },
-      {
-        "type": "added",
-        "text": "We shrank the bank to fit your phone. Access a suite of banking services on the go"
-      },
-      {
-        "type": "added",
-        "text": "IndusAssist – Virtual Assistant"
-      },
-      {
-        "type": "added",
-        "text": "Chat with our Virtual Assistant to get your banking queries answered right away."
-      },
-      {
-        "type": "added",
-        "text": "Banking on WhatsApp"
-      },
-      {
-        "type": "added",
-        "text": "Say “hello” to IndusInd – now on Whatsapp"
-      },
-      {
-        "type": "added",
-        "text": "Video Branch"
-      },
-      {
-        "type": "added",
-        "text": "Bringing your bank to you, when you want it"
-      },
-      {
-        "type": "added",
-        "text": "Verify the integrity of a file or a data transfer"
-      },
-      {
-        "type": "added",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "added",
-        "text": "Easily automate recurring payments"
-      },
-      {
-        "type": "added",
-        "text": "Google Pay"
-      },
-      {
-        "type": "added",
-        "text": "Make smart, simple and secure digital payments via IndusInd Bank Cards on Google Pay"
-      },
-      {
-        "type": "added",
-        "text": "IndusForex Online Portal"
-      },
-      {
-        "type": "added",
-        "text": "It is your most reliable one stop shop for all your forex needs by IndusInd Bank."
-      },
-      {
-        "type": "added",
-        "text": "Samsung Wallet"
-      },
-      {
-        "type": "added",
-        "text": "A mobile device based payment service"
-      },
-      {
-        "type": "added",
-        "text": "Quick and hassle-free account opening."
-      },
-      {
-        "type": "added",
-        "text": "Social security for citizens"
-      },
-      {
-        "type": "added",
-        "text": "Apply for a Personal Loan to meet your immediate cash needs"
-      },
-      {
-        "type": "added",
-        "text": "Get vehicle loans for bikes, cars, commercial vehicles, tractors and farm equipment with flexible financing options"
-      },
-      {
-        "type": "added",
-        "text": "Open a fixed deposit online and maintain it online, too."
-      },
-      {
-        "type": "added",
-        "text": "Save yourself the paperwork. Invest in mutual funds online"
-      },
-      {
-        "type": "added",
-        "text": "IndiQwik offers you easy insurance at preferential premium in just a few clicks!"
-      },
-      {
-        "type": "added",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "added",
-        "text": "Easily automate recurring payments"
-      },
-      {
-        "type": "added",
-        "text": "A smart, efficient Forex Card so you enjoy your travels"
-      },
-      {
-        "type": "added",
-        "text": "Your dream home is now in your budget. Super quick disbursals and attractive interest rates."
-      },
-      {
-        "type": "added",
-        "text": "Credit Proposal Tracking System"
-      },
-      {
-        "type": "added",
-        "text": "Discover endless benefits and privileges"
-      },
-      {
-        "type": "added",
-        "text": "Cruise through toll plazas with FASTag, a cashless, convenient way of paying toll tax"
-      },
-      {
-        "type": "added",
-        "text": "Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home."
-      },
-      {
-        "type": "added",
-        "text": "Register for Udyam or update your Udyog Aadhaar and avail priority sector lending benefits by as offered by the Government of India."
-      },
-      {
-        "type": "added",
-        "text": "Pre-owned vehicle sales platform. Now bid for your favorite pre-owned cars and two-wheelers, anytime anywhere."
-      },
-      {
-        "type": "added",
-        "text": "Register on Indus EasyWheels completely FREE of cost with just your email ID and phone number"
-      },
-      {
-        "type": "added",
-        "text": "Login to your Indus EasyWheels account"
-      },
-      {
-        "type": "added",
-        "text": "Detailed analysis, industry news and interesting hacks to help expedite your journey to own your pre-owned vehicle"
-      },
-      {
-        "type": "added",
-        "text": "View all LIVE auctions"
-      },
-      {
-        "type": "added",
-        "text": "Search. Bid. Win. Select from our extensive range of pre-owned vehicles"
-      },
-      {
-        "type": "added",
-        "text": "View all vehicles"
-      },
-      {
-        "type": "added",
-        "text": "We offer 360 degree vehicle information, inspection report and much more for you to make the right choice."
-      },
-      {
-        "type": "added",
-        "text": "View and select from our range of pre-owned two-wheeler vehicle options up for bidding"
-      },
-      {
-        "type": "added",
-        "text": "View all Cars"
-      },
-      {
-        "type": "added",
-        "text": "Choose from our range of pre-owned cars vehicle options up for bidding"
-      },
-      {
-        "type": "added",
-        "text": "Have doubts? Here’s a set of frequently asked questions to help you get started."
-      },
-      {
-        "type": "added",
-        "text": "Enjoy our partner services at discounted rates. Explore now!"
-      },
-      {
-        "type": "added",
-        "text": "Help Centre"
-      },
-      {
-        "type": "added",
-        "text": "Link your Aadhaar Card to your Bank Account with ease"
-      },
-      {
-        "type": "added",
-        "text": "Complete your formalities. Here’s everything you need in one place."
-      },
-      {
-        "type": "added",
-        "text": "The most efficient personal banking services by IndusInd Bank"
-      },
-      {
-        "type": "added",
-        "text": "Need help? Simply connect to an IndusInd representative"
-      },
-      {
-        "type": "added",
-        "text": "Find out where your nearest IndusInd Bank is"
-      },
-      {
-        "type": "added",
-        "text": "Issue with your transaction? Let us help you out"
-      },
-      {
-        "type": "added",
-        "text": "Got questions? We have answers! Browse through our FAQs"
-      },
-      {
-        "type": "added",
-        "text": "You make us better. Your opinion matters."
-      },
-      {
-        "type": "added",
-        "text": "Check out our Grievance Redressal Policy."
-      },
-      {
-        "type": "added",
-        "text": "Report the Unauthorized Digital Transactions to National Cyber Frauds Reporting and Management System"
-      },
-      {
-        "type": "added",
-        "text": "Issue with our Services? Let us help you out"
-      },
-      {
-        "type": "added",
-        "text": "Savings Account (up to) 4%*"
-      },
-      {
-        "type": "added",
-        "text": "Fixed Deposit 7.25%*"
-      },
-      {
-        "type": "added",
-        "text": "Products"
-      },
-      {
-        "type": "added",
-        "text": "Products"
-      },
-      {
-        "type": "added",
-        "text": "Individual Saving Account"
-      },
-      {
-        "type": "added",
-        "text": "Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "Indus Current Account"
-      },
-      {
-        "type": "added",
-        "text": "Deposit"
-      },
-      {
-        "type": "added",
-        "text": "Deposit"
-      },
-      {
-        "type": "added",
-        "text": "Sweep in / Sweep Out"
-      },
-      {
-        "type": "added",
-        "text": "Senior Citizen Fixed Deposit"
-      },
-      {
-        "type": "added",
-        "text": "Professional Loans to Doctors"
-      },
-      {
-        "type": "added",
-        "text": "Loan on Credit Card"
-      },
-      {
-        "type": "added",
-        "text": "Commercial Cards"
-      },
-      {
-        "type": "added",
-        "text": "E-Mandate on Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Insurance"
-      },
-      {
-        "type": "added",
-        "text": "Insurance"
-      },
-      {
-        "type": "added",
-        "text": "My Family & Me"
-      },
-      {
-        "type": "added",
-        "text": "My Business"
-      },
-      {
-        "type": "added",
-        "text": "Investments"
-      },
-      {
-        "type": "added",
-        "text": "Investments"
-      },
-      {
-        "type": "added",
-        "text": "Your Investment Planner"
-      },
-      {
-        "type": "added",
-        "text": "Systematic Investments Calculator"
-      },
-      {
-        "type": "added",
-        "text": "Invest in Government Securities"
-      },
-      {
-        "type": "added",
-        "text": "Payments Products"
-      },
-      {
-        "type": "added",
-        "text": "Payments Products"
-      },
-      {
-        "type": "added",
-        "text": "IndusForex-Online Forex Portal"
-      },
-      {
-        "type": "added",
-        "text": "Fx Retail – Online"
-      },
-      {
-        "type": "added",
-        "text": "SecurePay"
-      },
-      {
-        "type": "added",
-        "text": "Payment NEFT / RTGS Facility"
-      },
-      {
-        "type": "added",
-        "text": "IndusAssist – Virtual Assistant"
-      },
-      {
-        "type": "added",
-        "text": "Banking on WhatsApp"
-      },
-      {
-        "type": "added",
-        "text": "Video Branch"
-      },
-      {
-        "type": "added",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "added",
-        "text": "Google Pay"
-      },
-      {
-        "type": "added",
-        "text": "IndusForex Online Portal"
-      },
-      {
-        "type": "added",
-        "text": "Samsung Wallet"
-      },
-      {
-        "type": "added",
-        "text": "Set Up E-Mandate"
-      },
-      {
-        "type": "added",
-        "text": "View all LIVE auctions"
-      },
-      {
-        "type": "added",
-        "text": "View all vehicles"
-      },
-      {
-        "type": "added",
-        "text": "View all Cars"
-      },
-      {
-        "type": "added",
-        "text": "Help Centre"
-      },
-      {
-        "type": "added",
-        "text": "Savings Account (up to) 4%*"
-      },
-      {
-        "type": "added",
-        "text": "Fixed Deposit 7%*"
-      },
-      {
-        "type": "added",
-        "text": "Products"
-      },
-      {
-        "type": "added",
-        "text": "Products"
-      },
-      {
-        "type": "added",
-        "text": "Individual Saving Account"
-      },
-      {
-        "type": "added",
-        "text": "Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "Indus Current Account"
-      },
-      {
-        "type": "ellipsis",
-        "text": "… diff truncated (257 more lines) …"
       }
     ],
     "community": {

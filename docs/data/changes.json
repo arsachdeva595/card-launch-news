@@ -1,5 +1,769 @@
 [
   {
+    "id": "icici-bank-expression-credit-card",
+    "cardName": "Expression Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:34:43.889Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Please refer to the  Most Important Terms & Conditions (MITC)  for other charges"
+      },
+      {
+        "type": "context",
+        "text": "Click Here for Image Upload Guidelines"
+      },
+      {
+        "type": "removed",
+        "text": "VIEW TERMS AND CONDITIONS"
+      },
+      {
+        "type": "context",
+        "text": "Proof of identity"
+      },
+      {
+        "type": "context",
+        "text": "Proof of address"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
+    "cardName": "Apply for Biz Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.093Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Be a self-employed Indian citizen aged 21 to 65 years."
+      },
+      {
+        "type": "context",
+        "text": "Income: Income Tax Return (ITR) greater than Rs. 45 lakh per annum (Business Income) with mandatory liability relationship"
+      },
+      {
+        "type": "removed",
+        "text": "Biz Black Metal Card is not offered against  Fixed Deposit(FD) lien"
+      },
+      {
+        "type": "context",
+        "text": "What documents are required to apply for the HDFC Bank Biz Black Metal Edition Credit Card?"
+      },
+      {
+        "type": "context",
+        "text": "You must submit ITR document to apply for the credit card"
+      },
+      {
+        "type": "context",
+        "text": "What are the key features of Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "removed",
+        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:​"
+      },
+      {
+        "type": "removed",
+        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses.​"
+      },
+      {
+        "type": "removed",
+        "text": "Core Rewards: Earn 4 reward points on every ₹200 spent on Income Tax & GST transactions. Earn 5 reward points on every ₹150 spent on all other Core RP eligible category spends (excluding petrol, wallet, rent, education, and EMI transactions).​"
+      },
+      {
+        "type": "removed",
+        "text": "Accelerated Rewards: Get 5X reward points on minimum ₹50,000 retail spends per statement cycle (excludes IT & GST spends), capped at 7,500 RP per cycle, on business spends such as:​ ​ Bill Payments via SmartPay & PayZapp"
+      },
+      {
+        "type": "removed",
+        "text": "Income Tax/Advance Tax payments via  eportal.incometax.gov.in"
+      },
+      {
+        "type": "added",
+        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:"
+      },
+      {
+        "type": "added",
+        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses."
+      },
+      {
+        "type": "added",
+        "text": "Core Rewards: Earn 5 reward points on every ₹150 spent (excluding petrol, wallet, rent, education, and EMI transactions)."
+      },
+      {
+        "type": "added",
+        "text": "Accelerated Rewards:"
+      },
+      {
+        "type": "added",
+        "text": "Get 5X reward points on spends exceeding ₹50,000 per statement cycle, capped at 7,500 RP per cycle, on business spends such as:"
+      },
+      {
+        "type": "added",
+        "text": "Telecom & Utility payments via SmartPay & PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "Income Tax/Advance Tax payments via eportal.incometax.gov.in"
+      },
+      {
+        "type": "context",
+        "text": "GST payments via payment.gst.gov.in"
+      },
+      {
+        "type": "context",
+        "text": "Hotel & flight bookings on MMT MyBiz (powered by SmartBuy BizDeals)"
+      },
+      {
+        "type": "context",
+        "text": "Business productivity tools like Tally, Office 365, AWS, Google, Credflow, Azure, and more via SmartBuy BizDeals – Nuclei"
+      },
+      {
+        "type": "context",
+        "text": "What are the benefits of the Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "removed",
+        "text": "The following are some of the notable benefits of the Credit Card:​"
+      },
+      {
+        "type": "removed",
+        "text": "Get All Accor&#43; Explorer Membership on spends of ₹1.5 lakh within first 90 days.​"
+      },
+      {
+        "type": "removed",
+        "text": "Earn SmartBuy Flight or Taj Stay voucher worth ₹5,000 on every ₹4 lakh spent per calendar quarter.​"
+      },
+      {
+        "type": "removed",
+        "text": "Get vouchers worth up to ₹20,000 per year (₹5,000 per quarter) in a year.​"
+      },
+      {
+        "type": "removed",
+        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards).​"
+      },
+      {
+        "type": "added",
+        "text": "The following are some of the notable benefits of the Credit Card:"
+      },
+      {
+        "type": "added",
+        "text": "Get a Club Marriott membership and a ₹5,000 Taj Stay voucher on spending ₹1.5 lakh within 90 days of card issuance."
+      },
+      {
+        "type": "added",
+        "text": "Earn a ₹5,000 Flight or Taj Stay voucher on every ₹5 lakh spent."
+      },
+      {
+        "type": "added",
+        "text": "Get vouchers worth up to ₹20,000 on spending ₹20 lakh in a calendar year."
+      },
+      {
+        "type": "added",
+        "text": "Avail a Business Insurance package at an annual premium of ₹3,785 (including GST)."
+      },
+      {
+        "type": "added",
+        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards)."
+      },
+      {
+        "type": "context",
+        "text": "How to get started with the Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "context",
+        "text": "To get started, follow these steps:"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-reward-credit-card",
+    "cardName": "Purchase Reward Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.090Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Purchase Reward Credit Card in India | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Purchase Reward Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Purchase Reward Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-moneyback-credit-card",
+    "cardName": "Purchase MoneyBack Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
+    "status": "Discontinued",
+    "detectedAt": "2026-12-25T10:33:42.089Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Purchase MoneyBack Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Purchase MoneyBack Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-credit-card",
+    "cardName": "Purchase Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.089Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Purchase Credit Card - Reduce Purchasing Cost for Corporates | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Centralised Expense Tracking"
+      },
+      {
+        "type": "context",
+        "text": "Smart Expense Control with Vendor Restrictions"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-paytm-business-credit-card",
+    "cardName": "Paytm Business Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.085Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Apply for Paytm Business Credit Card Online & Enjoy Offers | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Paytm Business Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Earn CashPoints on Every Spend"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
+    "cardName": "Diners Club Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.082Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black METAL Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "2X Rewards on Weekend Dining"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-shoppers-stop-credit-card",
+    "cardName": "Shoppers Stop Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.070Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Shoppers Stop Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Rewarding Style, Ready for you"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 397c06c9-e42i-4a27-bf57-af40f8341394"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 86dbbbae-e42i-446c-82fb-4da04d09d41e"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:51 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:31 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: bad0c817-e42i-4dc8-8431-1243a1113a91"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 659c84bb-e42i-47db-a289-7546fe3178af"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:50 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:30 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: b01a8d10-e42i-4245-ac14-e239f9c40e9d"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: b43bbb07-e42i-4e1f-9fa0-9a5aaca71d57"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:49 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:29 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: f6d29484-e42i-4614-9a02-eb437ac46cc1"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: da5ab754-e42i-4c81-8e7c-021352be83ad"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:51 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:30 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: d5f986b6-e42i-4bb7-8653-41c7cad705d0"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: af3c4213-e42i-4775-bd43-391638aff400"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:48 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:28 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: ed4fb598-e42i-411b-a53d-1e768b67d546"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 5d6262b4-e42i-4c52-98f1-b92e23f98858"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:47 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:27 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 9551db3c-e42i-4107-bb5f-296341fbad13"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 1104d4e5-e42i-44c1-b6da-0c375a153ab5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:48 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:27 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 28f8967c-e42i-4aca-a28d-1019978bef73"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 946a9e4c-e42i-4ae6-b5bc-382a59728a42"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:46 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:26 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 470664af-e42i-47af-971f-2ebf2ae7672a"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: c9216e97-e42i-45c4-9427-41f920b2291c"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:45 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:25 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 5471a9f3-e42i-43df-b2bf-2c923e7efc96"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 63047e7a-e42i-481e-b6b9-e3df317c42e6"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:45 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:24 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:32:31.716Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: e5fb15e8-e42i-4b98-b66e-fb0f02ba48aa"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 341cb893-e42i-411f-80a9-4642c6661d8d"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 24 2026, 10:21:44 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 25 2026, 10:32:23 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "icici-bank-icici-bank-emeralde-credit-card",
     "cardName": "ICICI Bank Emeralde Credit Card",
     "issuerName": "ICICI Bank",
@@ -44,42 +808,6 @@
       {
         "type": "context",
         "text": "Get a reduced mark-up fee on international transactions"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-expression-credit-card",
-    "cardName": "Expression Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:24:22.907Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Please refer to the  Most Important Terms & Conditions (MITC)  for other charges"
-      },
-      {
-        "type": "context",
-        "text": "Click Here for Image Upload Guidelines"
-      },
-      {
-        "type": "added",
-        "text": "VIEW TERMS AND CONDITIONS"
-      },
-      {
-        "type": "context",
-        "text": "Proof of identity"
-      },
-      {
-        "type": "context",
-        "text": "Proof of address"
       }
     ],
     "community": {
@@ -260,62 +988,6 @@
     }
   },
   {
-    "id": "hdfc-bank-purchase-moneyback-credit-card",
-    "cardName": "Purchase MoneyBack Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
-    "status": "Discontinued",
-    "detectedAt": "2026-12-24T10:23:05.417Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Purchase MoneyBack Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Purchase MoneyBack Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-credit-card",
-    "cardName": "Purchase Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.417Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Purchase Credit Card - Reduce Purchasing Cost for Corporates | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Centralised Expense Tracking"
-      },
-      {
-        "type": "context",
-        "text": "Smart Expense Control with Vendor Restrictions"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
     "cardName": "PhonePe HDFC Bank Uno Credit Card",
     "issuerName": "HDFC Bank",
@@ -344,70 +1016,6 @@
       {
         "type": "context",
         "text": "Get 2% Reward Points on select PhonePe Categories Spends."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-paytm-business-credit-card",
-    "cardName": "Paytm Business Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.411Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Apply for Paytm Business Credit Card Online & Enjoy Offers | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Paytm Business Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Earn CashPoints on Every Spend"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
-    "cardName": "Diners Club Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.408Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black METAL Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "2X Rewards on Weekend Dining"
       }
     ],
     "community": {
@@ -1008,34 +1616,6 @@
     }
   },
   {
-    "id": "hdfc-bank-shoppers-stop-credit-card",
-    "cardName": "Shoppers Stop Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.391Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Rewarding Style, Ready for you"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-diners-privilege-credit-card",
     "cardName": "Diners Privilege Credit Card",
     "issuerName": "HDFC Bank",
@@ -1312,402 +1892,6 @@
       {
         "type": "context",
         "text": "Know More"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 0f5c177d-e42i-4349-af67-1d372a81e546"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 397c06c9-e42i-4a27-bf57-af40f8341394"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:17 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:51 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: b6205050-e42i-48ce-bf16-4aabc2930cff"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: bad0c817-e42i-4dc8-8431-1243a1113a91"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:15 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:50 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 86aec56c-e42i-40b1-9944-465688f0ae8e"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: b01a8d10-e42i-4245-ac14-e239f9c40e9d"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:15 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:49 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 07e8cb1c-e42i-45e7-94a1-27c486066de7"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: f6d29484-e42i-4614-9a02-eb437ac46cc1"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:16 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:51 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: ccdbe646-e42i-415f-8114-0d50860f799c"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: d5f986b6-e42i-4bb7-8653-41c7cad705d0"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:14 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:48 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 5ca372c1-e42i-454f-8cbe-c5ab212f710c"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: ed4fb598-e42i-411b-a53d-1e768b67d546"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:12 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:47 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 46c6fd0e-e42i-49d6-bb9c-ed513200a1e3"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 9551db3c-e42i-4107-bb5f-296341fbad13"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:13 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:48 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 4b3edb25-e42i-4828-933f-e7b0b5dce3f3"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 28f8967c-e42i-4aca-a28d-1019978bef73"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:12 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:46 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 92eeeaf7-e42i-4c2e-96a4-315d9a78f31f"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 470664af-e42i-47af-971f-2ebf2ae7672a"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:11 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:45 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 0fc0d936-e42i-4abf-93a4-8911cc54808b"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 5471a9f3-e42i-43df-b2bf-2c923e7efc96"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:10 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:45 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:21:51.991Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: a4484c18-e42i-4519-be2d-c02a19d92844"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: e5fb15e8-e42i-4b98-b66e-fb0f02ba48aa"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 23 2026, 10:01:09 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 24 2026, 10:21:44 UTC"
       }
     ],
     "community": {
@@ -3700,162 +3884,6 @@
     }
   },
   {
-    "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
-    "cardName": "Apply for Biz Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
-    "status": "Active",
-    "detectedAt": "2026-12-23T10:02:25.836Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Be a self-employed Indian citizen aged 21 to 65 years."
-      },
-      {
-        "type": "context",
-        "text": "Income: Income Tax Return (ITR) greater than Rs. 45 lakh per annum (Business Income) with mandatory liability relationship"
-      },
-      {
-        "type": "added",
-        "text": "Biz Black Metal Card is not offered against  Fixed Deposit(FD) lien"
-      },
-      {
-        "type": "context",
-        "text": "What documents are required to apply for the HDFC Bank Biz Black Metal Edition Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "You must submit ITR document to apply for the credit card"
-      },
-      {
-        "type": "context",
-        "text": "What are the key features of Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:"
-      },
-      {
-        "type": "removed",
-        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses."
-      },
-      {
-        "type": "removed",
-        "text": "Core Rewards: Earn 5 reward points on every ₹150 spent (excluding petrol, wallet, rent, education, and EMI transactions)."
-      },
-      {
-        "type": "removed",
-        "text": "Accelerated Rewards:"
-      },
-      {
-        "type": "removed",
-        "text": "Get 5X reward points on spends exceeding ₹50,000 per statement cycle, capped at 7,500 RP per cycle, on business spends such as:"
-      },
-      {
-        "type": "removed",
-        "text": "Telecom & Utility payments via SmartPay & PayZapp"
-      },
-      {
-        "type": "removed",
-        "text": "Income Tax/Advance Tax payments via eportal.incometax.gov.in"
-      },
-      {
-        "type": "added",
-        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:​"
-      },
-      {
-        "type": "added",
-        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses.​"
-      },
-      {
-        "type": "added",
-        "text": "Core Rewards: Earn 4 reward points on every ₹200 spent on Income Tax & GST transactions. Earn 5 reward points on every ₹150 spent on all other Core RP eligible category spends (excluding petrol, wallet, rent, education, and EMI transactions).​"
-      },
-      {
-        "type": "added",
-        "text": "Accelerated Rewards: Get 5X reward points on minimum ₹50,000 retail spends per statement cycle (excludes IT & GST spends), capped at 7,500 RP per cycle, on business spends such as:​ ​ Bill Payments via SmartPay & PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "Income Tax/Advance Tax payments via  eportal.incometax.gov.in"
-      },
-      {
-        "type": "context",
-        "text": "GST payments via payment.gst.gov.in"
-      },
-      {
-        "type": "context",
-        "text": "Hotel & flight bookings on MMT MyBiz (powered by SmartBuy BizDeals)"
-      },
-      {
-        "type": "context",
-        "text": "Business productivity tools like Tally, Office 365, AWS, Google, Credflow, Azure, and more via SmartBuy BizDeals – Nuclei"
-      },
-      {
-        "type": "context",
-        "text": "What are the benefits of the Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "removed",
-        "text": "The following are some of the notable benefits of the Credit Card:"
-      },
-      {
-        "type": "removed",
-        "text": "Get a Club Marriott membership and a ₹5,000 Taj Stay voucher on spending ₹1.5 lakh within 90 days of card issuance."
-      },
-      {
-        "type": "removed",
-        "text": "Earn a ₹5,000 Flight or Taj Stay voucher on every ₹5 lakh spent."
-      },
-      {
-        "type": "removed",
-        "text": "Get vouchers worth up to ₹20,000 on spending ₹20 lakh in a calendar year."
-      },
-      {
-        "type": "removed",
-        "text": "Avail a Business Insurance package at an annual premium of ₹3,785 (including GST)."
-      },
-      {
-        "type": "removed",
-        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards)."
-      },
-      {
-        "type": "added",
-        "text": "The following are some of the notable benefits of the Credit Card:​"
-      },
-      {
-        "type": "added",
-        "text": "Get All Accor&#43; Explorer Membership on spends of ₹1.5 lakh within first 90 days.​"
-      },
-      {
-        "type": "added",
-        "text": "Earn SmartBuy Flight or Taj Stay voucher worth ₹5,000 on every ₹4 lakh spent per calendar quarter.​"
-      },
-      {
-        "type": "added",
-        "text": "Get vouchers worth up to ₹20,000 per year (₹5,000 per quarter) in a year.​"
-      },
-      {
-        "type": "added",
-        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards).​"
-      },
-      {
-        "type": "context",
-        "text": "How to get started with the Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "context",
-        "text": "To get started, follow these steps:"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-corporate-premium-credit-card",
     "cardName": "Corporate Premium Credit Card",
     "issuerName": "HDFC Bank",
@@ -4656,34 +4684,6 @@
       {
         "type": "added",
         "text": "Apply for SmartEMI"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-reward-credit-card",
-    "cardName": "Purchase Reward Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-22T10:13:42.424Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Purchase Reward Credit Card in India | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Purchase Reward Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Purchase Reward Credit Card"
       }
     ],
     "community": {

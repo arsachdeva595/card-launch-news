@@ -7,7 +7,7 @@
     "officialUrl": "https://www.icici.bank.in/",
     "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
     "status": "Active",
-    "detectedAt": "2026-12-25T10:34:43.889Z",
+    "detectedAt": "2026-12-26T09:59:23.486Z",
     "diffHunks": [
       {
         "type": "context",
@@ -18,7 +18,7 @@
         "text": "Click Here for Image Upload Guidelines"
       },
       {
-        "type": "removed",
+        "type": "added",
         "text": "VIEW TERMS AND CONDITIONS"
       },
       {
@@ -36,190 +36,6 @@
     }
   },
   {
-    "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
-    "cardName": "Apply for Biz Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:33:42.093Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Be a self-employed Indian citizen aged 21 to 65 years."
-      },
-      {
-        "type": "context",
-        "text": "Income: Income Tax Return (ITR) greater than Rs. 45 lakh per annum (Business Income) with mandatory liability relationship"
-      },
-      {
-        "type": "removed",
-        "text": "Biz Black Metal Card is not offered against  Fixed Deposit(FD) lien"
-      },
-      {
-        "type": "context",
-        "text": "What documents are required to apply for the HDFC Bank Biz Black Metal Edition Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "You must submit ITR document to apply for the credit card"
-      },
-      {
-        "type": "context",
-        "text": "What are the key features of Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:​"
-      },
-      {
-        "type": "removed",
-        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses.​"
-      },
-      {
-        "type": "removed",
-        "text": "Core Rewards: Earn 4 reward points on every ₹200 spent on Income Tax & GST transactions. Earn 5 reward points on every ₹150 spent on all other Core RP eligible category spends (excluding petrol, wallet, rent, education, and EMI transactions).​"
-      },
-      {
-        "type": "removed",
-        "text": "Accelerated Rewards: Get 5X reward points on minimum ₹50,000 retail spends per statement cycle (excludes IT & GST spends), capped at 7,500 RP per cycle, on business spends such as:​ ​ Bill Payments via SmartPay & PayZapp"
-      },
-      {
-        "type": "removed",
-        "text": "Income Tax/Advance Tax payments via  eportal.incometax.gov.in"
-      },
-      {
-        "type": "added",
-        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:"
-      },
-      {
-        "type": "added",
-        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses."
-      },
-      {
-        "type": "added",
-        "text": "Core Rewards: Earn 5 reward points on every ₹150 spent (excluding petrol, wallet, rent, education, and EMI transactions)."
-      },
-      {
-        "type": "added",
-        "text": "Accelerated Rewards:"
-      },
-      {
-        "type": "added",
-        "text": "Get 5X reward points on spends exceeding ₹50,000 per statement cycle, capped at 7,500 RP per cycle, on business spends such as:"
-      },
-      {
-        "type": "added",
-        "text": "Telecom & Utility payments via SmartPay & PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "Income Tax/Advance Tax payments via eportal.incometax.gov.in"
-      },
-      {
-        "type": "context",
-        "text": "GST payments via payment.gst.gov.in"
-      },
-      {
-        "type": "context",
-        "text": "Hotel & flight bookings on MMT MyBiz (powered by SmartBuy BizDeals)"
-      },
-      {
-        "type": "context",
-        "text": "Business productivity tools like Tally, Office 365, AWS, Google, Credflow, Azure, and more via SmartBuy BizDeals – Nuclei"
-      },
-      {
-        "type": "context",
-        "text": "What are the benefits of the Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "removed",
-        "text": "The following are some of the notable benefits of the Credit Card:​"
-      },
-      {
-        "type": "removed",
-        "text": "Get All Accor&#43; Explorer Membership on spends of ₹1.5 lakh within first 90 days.​"
-      },
-      {
-        "type": "removed",
-        "text": "Earn SmartBuy Flight or Taj Stay voucher worth ₹5,000 on every ₹4 lakh spent per calendar quarter.​"
-      },
-      {
-        "type": "removed",
-        "text": "Get vouchers worth up to ₹20,000 per year (₹5,000 per quarter) in a year.​"
-      },
-      {
-        "type": "removed",
-        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards).​"
-      },
-      {
-        "type": "added",
-        "text": "The following are some of the notable benefits of the Credit Card:"
-      },
-      {
-        "type": "added",
-        "text": "Get a Club Marriott membership and a ₹5,000 Taj Stay voucher on spending ₹1.5 lakh within 90 days of card issuance."
-      },
-      {
-        "type": "added",
-        "text": "Earn a ₹5,000 Flight or Taj Stay voucher on every ₹5 lakh spent."
-      },
-      {
-        "type": "added",
-        "text": "Get vouchers worth up to ₹20,000 on spending ₹20 lakh in a calendar year."
-      },
-      {
-        "type": "added",
-        "text": "Avail a Business Insurance package at an annual premium of ₹3,785 (including GST)."
-      },
-      {
-        "type": "added",
-        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards)."
-      },
-      {
-        "type": "context",
-        "text": "How to get started with the Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "context",
-        "text": "To get started, follow these steps:"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-purchase-reward-credit-card",
-    "cardName": "Purchase Reward Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:33:42.090Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Purchase Reward Credit Card in India | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Purchase Reward Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Purchase Reward Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-purchase-moneyback-credit-card",
     "cardName": "Purchase MoneyBack Credit Card",
     "issuerName": "HDFC Bank",
@@ -227,10 +43,10 @@
     "officialUrl": "https://www.hdfcbank.com/",
     "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
     "status": "Discontinued",
-    "detectedAt": "2026-12-25T10:33:42.089Z",
+    "detectedAt": "2026-12-26T09:57:58.164Z",
     "diffHunks": [
       {
-        "type": "added",
+        "type": "removed",
         "text": "Apply for Purchase MoneyBack Credit Card | HDFC Bank"
       },
       {
@@ -248,746 +64,6 @@
     }
   },
   {
-    "id": "hdfc-bank-purchase-credit-card",
-    "cardName": "Purchase Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:33:42.089Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Purchase Credit Card - Reduce Purchasing Cost for Corporates | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Centralised Expense Tracking"
-      },
-      {
-        "type": "context",
-        "text": "Smart Expense Control with Vendor Restrictions"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-paytm-business-credit-card",
-    "cardName": "Paytm Business Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:33:42.085Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Apply for Paytm Business Credit Card Online & Enjoy Offers | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Paytm Business Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Earn CashPoints on Every Spend"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
-    "cardName": "Diners Club Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:33:42.082Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black METAL Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "2X Rewards on Weekend Dining"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-shoppers-stop-credit-card",
-    "cardName": "Shoppers Stop Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:33:42.070Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Rewarding Style, Ready for you"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 397c06c9-e42i-4a27-bf57-af40f8341394"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 86dbbbae-e42i-446c-82fb-4da04d09d41e"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:51 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:31 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: bad0c817-e42i-4dc8-8431-1243a1113a91"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 659c84bb-e42i-47db-a289-7546fe3178af"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:50 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:30 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: b01a8d10-e42i-4245-ac14-e239f9c40e9d"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: b43bbb07-e42i-4e1f-9fa0-9a5aaca71d57"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:49 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:29 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: f6d29484-e42i-4614-9a02-eb437ac46cc1"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: da5ab754-e42i-4c81-8e7c-021352be83ad"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:51 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:30 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: d5f986b6-e42i-4bb7-8653-41c7cad705d0"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: af3c4213-e42i-4775-bd43-391638aff400"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:48 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:28 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: ed4fb598-e42i-411b-a53d-1e768b67d546"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 5d6262b4-e42i-4c52-98f1-b92e23f98858"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:47 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:27 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 9551db3c-e42i-4107-bb5f-296341fbad13"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 1104d4e5-e42i-44c1-b6da-0c375a153ab5"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:48 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:27 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 28f8967c-e42i-4aca-a28d-1019978bef73"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 946a9e4c-e42i-4ae6-b5bc-382a59728a42"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:46 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:26 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 470664af-e42i-47af-971f-2ebf2ae7672a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: c9216e97-e42i-45c4-9427-41f920b2291c"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:45 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:25 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 5471a9f3-e42i-43df-b2bf-2c923e7efc96"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 63047e7a-e42i-481e-b6b9-e3df317c42e6"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:45 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:24 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-25T10:32:31.716Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: e5fb15e8-e42i-4b98-b66e-fb0f02ba48aa"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 341cb893-e42i-411f-80a9-4642c6661d8d"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 24 2026, 10:21:44 UTC"
-      },
-      {
-        "type": "added",
-        "text": "December 25 2026, 10:32:23 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-icici-bank-emeralde-credit-card",
-    "cardName": "ICICI Bank Emeralde Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/about-us/article/news-icici-bank-launches-new-superpremium-credit-card-emeralde-with-host-of-exclusive-features-annual-benefits-estimated-to-be-around-rs-3-lakh-20192802121546057",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:24:22.913Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Buy One Get One on BookMyShow up to ₹750 off four times a month, on eligible spendings of ₹25,000 or more in the preceding spends quarter"
-      },
-      {
-        "type": "context",
-        "text": "Birthday Benefit"
-      },
-      {
-        "type": "removed",
-        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders"
-      },
-      {
-        "type": "added",
-        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders. For more details, Click here"
-      },
-      {
-        "type": "context",
-        "text": "Birthday Benefit"
-      },
-      {
-        "type": "removed",
-        "text": "Voucher from PostCard Hotels worth ₹5,000 for Mastercard Cardholders"
-      },
-      {
-        "type": "added",
-        "text": "Hotel Voucher from The Postcard Hotel worth ₹5,000 for Mastercard Cardholders. For more details, Click here"
-      },
-      {
-        "type": "context",
-        "text": "2% off"
-      },
-      {
-        "type": "context",
-        "text": "Get a reduced mark-up fee on international transactions"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-rubyx-credit-card",
-    "cardName": "Rubyx Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:24:22.905Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "What is included in the joining benefit vouchers?"
-      },
-      {
-        "type": "context",
-        "text": "Upon payment of the joining fee, Credit Cardholders will receive welcome vouchers worth over ₹5,000 on their registered e-mail ID within 45 days. There are vouchers worth ₹2,000 from Tata CLiQ, ₹2,000 from EaseMyTrip (2 vouchers of ₹1,000 each for domestic flight bookings), ₹1,000 from Croma (2 vouchers of ₹500 each), ₹3,000 from EaseMyTrip for holiday packages and ₹10,000 from Elivaas. You also get a 3-month EazyDiner Prime Membership worth ₹1,095 and up to 35% discount at Avis for car rentals."
-      },
-      {
-        "type": "removed",
-        "text": "For other Terms and Conditions,  click here"
-      },
-      {
-        "type": "added",
-        "text": "For other Terms and Conditions,  click here . To know more about redemption of vouchers, Click here"
-      },
-      {
-        "type": "context",
-        "text": "How can Cardholders claim their joining vouchers?"
-      },
-      {
-        "type": "context",
-        "text": "Step 1: Log in to ICICI Bank Rewards"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-sapphiro-credit-card",
-    "cardName": "Sapphiro Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:24:22.905Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "What is included in the joining benefit vouchers?"
-      },
-      {
-        "type": "context",
-        "text": "Upon payment of the joining fee, Cardholders will receive welcome vouchers worth over ₹13,000 within 45 days. There are vouchers worth ₹3,000 from Tata CliQ, ₹4,000 from EaseMyTrip (4 vouchers of ₹1,000 each), ₹5,000 from Da Milano, ₹1,500 from Croma (3 vouchers of ₹500 each) and an EazyDiner Prime Membership (3 months’ subscription) worth ₹1,095."
-      },
-      {
-        "type": "removed",
-        "text": "For other terms and conditions,  click here ."
-      },
-      {
-        "type": "added",
-        "text": "For other terms and conditions,  click here .To know more about redemption of vouchers, Click here"
-      },
-      {
-        "type": "context",
-        "text": "How can I claim my joining benefit vouchers?"
-      },
-      {
-        "type": "context",
-        "text": "Step 1: Log in to ICICI Bank Rewards"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-emeralde-credit-card",
-    "cardName": "Emeralde Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/emeralde-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:24:22.904Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Buy One Get One on BookMyShow up to ₹750 off four times a month, on eligible spendings of ₹25,000 or more in the preceding spends quarter"
-      },
-      {
-        "type": "context",
-        "text": "Birthday Benefit"
-      },
-      {
-        "type": "removed",
-        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders"
-      },
-      {
-        "type": "added",
-        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders. For more details, Click here"
-      },
-      {
-        "type": "context",
-        "text": "Birthday Benefit"
-      },
-      {
-        "type": "removed",
-        "text": "Voucher from PostCard Hotels worth ₹5,000 for Mastercard Cardholders"
-      },
-      {
-        "type": "added",
-        "text": "Hotel Voucher from The Postcard Hotel worth ₹5,000 for Mastercard Cardholders. For more details, Click here"
-      },
-      {
-        "type": "context",
-        "text": "2% off"
-      },
-      {
-        "type": "context",
-        "text": "Get a reduced mark-up fee on international transactions"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "icici-bank-emeralde-private-metal-credit-card",
-    "cardName": "Emeralde Private Metal Credit Card",
-    "issuerName": "ICICI Bank",
-    "issuerSlug": "icici-bank",
-    "officialUrl": "https://www.icici.bank.in/",
-    "productPageUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-private-metal-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:24:22.903Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Your Voucher Code and / or PIN and steps to redeem are displayed next to each voucher"
-      },
-      {
-        "type": "context",
-        "text": "Follow the on-screen instructions for membership activation and voucher redemption."
-      },
-      {
-        "type": "removed",
-        "text": "For details and T&Cs, click here"
-      },
-      {
-        "type": "added",
-        "text": "For details and T&Cs, click here For Tap Epicure redemption journey, click here"
-      },
-      {
-        "type": "context",
-        "text": "When will I get the Joining Benefits for my Emeralde Private Metal Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "You will receive an e-mail regarding the same within 45 business days after the payment of the Joining Fee."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
     "cardName": "PhonePe HDFC Bank Uno Credit Card",
     "issuerName": "HDFC Bank",
@@ -995,18 +71,18 @@
     "officialUrl": "https://www.hdfcbank.com/",
     "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
     "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.413Z",
+    "detectedAt": "2026-12-26T09:57:58.158Z",
     "diffHunks": [
       {
         "type": "context",
         "text": "PhonePe HDFC Bank Uno Credit Card | HDFC Bank"
       },
       {
-        "type": "removed",
+        "type": "added",
         "text": "View All About Regular Deposit"
       },
       {
-        "type": "removed",
+        "type": "added",
         "text": "View More About Regular Deposit"
       },
       {
@@ -1024,290 +100,6 @@
     }
   },
   {
-    "id": "hdfc-bank-diners-privilege-credit-card-old-url",
-    "cardName": "Diners Privilege Credit Card (old URL)",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-privilege-old-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.400Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Choose from our range of servicing options"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through NetBanking:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
-      },
-      {
-        "type": "removed",
-        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
-      },
-      {
-        "type": "removed",
-        "text": "View your current domestic and international usage limits."
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International usage."
-      },
-      {
-        "type": "removed",
-        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
-      },
-      {
-        "type": "removed",
-        "text": "Your card controls will be updated instantly."
-      },
-      {
-        "type": "added",
-        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
-      },
-      {
-        "type": "added",
-        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
-      },
-      {
-        "type": "added",
-        "text": "View your current domestic and international usage limits"
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International usage"
-      },
-      {
-        "type": "added",
-        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
-      },
-      {
-        "type": "added",
-        "text": "Your card controls will be updated instantly"
-      },
-      {
-        "type": "context",
-        "text": "Login Now"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through the HDFC Bank App:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in and go to Cards ."
-      },
-      {
-        "type": "removed",
-        "text": "Select your Credit Card and tap Manage Limits ."
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
-      },
-      {
-        "type": "removed",
-        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
-      },
-      {
-        "type": "removed",
-        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
-      },
-      {
-        "type": "added",
-        "text": "Log in and go to Cards"
-      },
-      {
-        "type": "added",
-        "text": "Select your Credit Card and tap Manage Limits"
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
-      },
-      {
-        "type": "added",
-        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
-      },
-      {
-        "type": "added",
-        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
-      },
-      {
-        "type": "context",
-        "text": "Download App"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through MyCards:"
-      },
-      {
-        "type": "removed",
-        "text": "Visit https://mycards.hdfc.bank.in/ ."
-      },
-      {
-        "type": "removed",
-        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
-      },
-      {
-        "type": "removed",
-        "text": "Open the Card Control tab."
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
-      },
-      {
-        "type": "removed",
-        "text": "Confirm your changes. They will be applied instantly."
-      },
-      {
-        "type": "added",
-        "text": "Visit https://mycards.hdfc.bank.in/"
-      },
-      {
-        "type": "added",
-        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
-      },
-      {
-        "type": "added",
-        "text": "Open the Card Control tab"
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
-      },
-      {
-        "type": "added",
-        "text": "Confirm your changes. They will be applied instantly"
-      },
-      {
-        "type": "context",
-        "text": "MyCard"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through PayZapp:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in and go to MyCards > Go to MyCards ."
-      },
-      {
-        "type": "removed",
-        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
-      },
-      {
-        "type": "removed",
-        "text": "Open the Card Control tab."
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
-      },
-      {
-        "type": "removed",
-        "text": "Confirm your changes. They will be applied instantly."
-      },
-      {
-        "type": "added",
-        "text": "Log in and go to MyCards > Go to MyCards"
-      },
-      {
-        "type": "added",
-        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
-      },
-      {
-        "type": "added",
-        "text": "Open the Card Control tab"
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
-      },
-      {
-        "type": "added",
-        "text": "Confirm your changes. They will be applied instantly"
-      },
-      {
-        "type": "context",
-        "text": "Download App"
-      },
-      {
-        "type": "context",
-        "text": "Know More"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "removed",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "removed",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "removed",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "removed",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "removed",
-        "text": "Enter the last four digits of your Credit Card."
-      },
-      {
-        "type": "removed",
-        "text": "Your updated transaction status will be displayed."
-      },
-      {
-        "type": "added",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;"
-      },
-      {
-        "type": "added",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
-      },
-      {
-        "type": "added",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
-      },
-      {
-        "type": "added",
-        "text": "Enter the last four digits of your Credit Card"
-      },
-      {
-        "type": "added",
-        "text": "Your updated transaction status will be displayed"
-      },
-      {
-        "type": "context",
-        "text": "Chat Banking"
-      },
-      {
-        "type": "context",
-        "text": "Know More"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-regalia-gold-credit-card",
     "cardName": "Regalia Gold Credit Card",
     "issuerName": "HDFC Bank",
@@ -1315,7 +107,7 @@
     "officialUrl": "https://www.hdfcbank.com/",
     "productPageUrl": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
     "status": "Active",
-    "detectedAt": "2026-12-24T10:23:05.396Z",
+    "detectedAt": "2026-12-26T09:57:58.143Z",
     "diffHunks": [
       {
         "type": "context",
@@ -1600,6 +392,1558 @@
       {
         "type": "added",
         "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-shoppers-stop-credit-card",
+    "cardName": "Shoppers Stop Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:57:58.138Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Shoppers Stop Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Rewarding Style, Ready for you"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-indianoil-hdfc-bank-credit-card",
+    "cardName": "IndianOil HDFC Bank Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:57:58.133Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Fuel Credit Card - Apply for Indianoil Credit Card Online | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Indianoil Hdfc Bank Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Earn up to 50 Litres of Free fuel annually"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-credit-card",
+    "cardName": "Diners Club Black Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:57:58.131Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card - Benefits & Rewards | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 86dbbbae-e42i-446c-82fb-4da04d09d41e"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: b04ec27a-e42i-45c3-9dc5-a69dd8df779f"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:31 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:56 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 659c84bb-e42i-47db-a289-7546fe3178af"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 48edbbf6-e42i-4860-9099-148be6778566"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:30 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:54 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: b43bbb07-e42i-4e1f-9fa0-9a5aaca71d57"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 7e8cdd7d-e42i-447c-a024-bee1df987375"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:29 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:53 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: da5ab754-e42i-4c81-8e7c-021352be83ad"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 763dc668-e42i-45c1-9f7c-248bc52768cd"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:30 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:55 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: af3c4213-e42i-4775-bd43-391638aff400"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 3e061649-e42i-40a0-9729-ae1fa1d08775"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:28 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:53 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 5d6262b4-e42i-4c52-98f1-b92e23f98858"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 5ac8e291-e42i-4b53-89b5-a22e6f33a5f2"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:27 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:51 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 1104d4e5-e42i-44c1-b6da-0c375a153ab5"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 9f5e49c5-e42i-4295-8e27-0e5b1bb18b14"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:27 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:52 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 946a9e4c-e42i-4ae6-b5bc-382a59728a42"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 1c434d08-e42i-4714-b4a7-737559688353"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:26 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:50 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: c9216e97-e42i-45c4-9427-41f920b2291c"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 222c6dc9-e42i-45fb-ad99-8c58e4fbb84e"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:25 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:50 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.169Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 63047e7a-e42i-481e-b6b9-e3df317c42e6"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: ac579916-e42i-4830-b4ba-52118af8cf61"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:24 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:49 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-26T09:56:56.168Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 341cb893-e42i-411f-80a9-4642c6661d8d"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: e46136eb-e42i-4f2c-b87f-5fa5287e3dde"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "December 25 2026, 10:32:23 UTC"
+      },
+      {
+        "type": "added",
+        "text": "December 26 2026, 09:56:48 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
+    "cardName": "Apply for Biz Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.093Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Be a self-employed Indian citizen aged 21 to 65 years."
+      },
+      {
+        "type": "context",
+        "text": "Income: Income Tax Return (ITR) greater than Rs. 45 lakh per annum (Business Income) with mandatory liability relationship"
+      },
+      {
+        "type": "removed",
+        "text": "Biz Black Metal Card is not offered against  Fixed Deposit(FD) lien"
+      },
+      {
+        "type": "context",
+        "text": "What documents are required to apply for the HDFC Bank Biz Black Metal Edition Credit Card?"
+      },
+      {
+        "type": "context",
+        "text": "You must submit ITR document to apply for the credit card"
+      },
+      {
+        "type": "context",
+        "text": "What are the key features of Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "removed",
+        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:​"
+      },
+      {
+        "type": "removed",
+        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses.​"
+      },
+      {
+        "type": "removed",
+        "text": "Core Rewards: Earn 4 reward points on every ₹200 spent on Income Tax & GST transactions. Earn 5 reward points on every ₹150 spent on all other Core RP eligible category spends (excluding petrol, wallet, rent, education, and EMI transactions).​"
+      },
+      {
+        "type": "removed",
+        "text": "Accelerated Rewards: Get 5X reward points on minimum ₹50,000 retail spends per statement cycle (excludes IT & GST spends), capped at 7,500 RP per cycle, on business spends such as:​ ​ Bill Payments via SmartPay & PayZapp"
+      },
+      {
+        "type": "removed",
+        "text": "Income Tax/Advance Tax payments via  eportal.incometax.gov.in"
+      },
+      {
+        "type": "added",
+        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:"
+      },
+      {
+        "type": "added",
+        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses."
+      },
+      {
+        "type": "added",
+        "text": "Core Rewards: Earn 5 reward points on every ₹150 spent (excluding petrol, wallet, rent, education, and EMI transactions)."
+      },
+      {
+        "type": "added",
+        "text": "Accelerated Rewards:"
+      },
+      {
+        "type": "added",
+        "text": "Get 5X reward points on spends exceeding ₹50,000 per statement cycle, capped at 7,500 RP per cycle, on business spends such as:"
+      },
+      {
+        "type": "added",
+        "text": "Telecom & Utility payments via SmartPay & PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "Income Tax/Advance Tax payments via eportal.incometax.gov.in"
+      },
+      {
+        "type": "context",
+        "text": "GST payments via payment.gst.gov.in"
+      },
+      {
+        "type": "context",
+        "text": "Hotel & flight bookings on MMT MyBiz (powered by SmartBuy BizDeals)"
+      },
+      {
+        "type": "context",
+        "text": "Business productivity tools like Tally, Office 365, AWS, Google, Credflow, Azure, and more via SmartBuy BizDeals – Nuclei"
+      },
+      {
+        "type": "context",
+        "text": "What are the benefits of the Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "removed",
+        "text": "The following are some of the notable benefits of the Credit Card:​"
+      },
+      {
+        "type": "removed",
+        "text": "Get All Accor&#43; Explorer Membership on spends of ₹1.5 lakh within first 90 days.​"
+      },
+      {
+        "type": "removed",
+        "text": "Earn SmartBuy Flight or Taj Stay voucher worth ₹5,000 on every ₹4 lakh spent per calendar quarter.​"
+      },
+      {
+        "type": "removed",
+        "text": "Get vouchers worth up to ₹20,000 per year (₹5,000 per quarter) in a year.​"
+      },
+      {
+        "type": "removed",
+        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards).​"
+      },
+      {
+        "type": "added",
+        "text": "The following are some of the notable benefits of the Credit Card:"
+      },
+      {
+        "type": "added",
+        "text": "Get a Club Marriott membership and a ₹5,000 Taj Stay voucher on spending ₹1.5 lakh within 90 days of card issuance."
+      },
+      {
+        "type": "added",
+        "text": "Earn a ₹5,000 Flight or Taj Stay voucher on every ₹5 lakh spent."
+      },
+      {
+        "type": "added",
+        "text": "Get vouchers worth up to ₹20,000 on spending ₹20 lakh in a calendar year."
+      },
+      {
+        "type": "added",
+        "text": "Avail a Business Insurance package at an annual premium of ₹3,785 (including GST)."
+      },
+      {
+        "type": "added",
+        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards)."
+      },
+      {
+        "type": "context",
+        "text": "How to get started with the Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "context",
+        "text": "To get started, follow these steps:"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-reward-credit-card",
+    "cardName": "Purchase Reward Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.090Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Purchase Reward Credit Card in India | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Purchase Reward Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Purchase Reward Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-purchase-credit-card",
+    "cardName": "Purchase Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.089Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Purchase Credit Card - Reduce Purchasing Cost for Corporates | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Centralised Expense Tracking"
+      },
+      {
+        "type": "context",
+        "text": "Smart Expense Control with Vendor Restrictions"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-paytm-business-credit-card",
+    "cardName": "Paytm Business Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.085Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Apply for Paytm Business Credit Card Online & Enjoy Offers | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Paytm Business Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Earn CashPoints on Every Spend"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
+    "cardName": "Diners Club Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-25T10:33:42.082Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black METAL Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "2X Rewards on Weekend Dining"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-icici-bank-emeralde-credit-card",
+    "cardName": "ICICI Bank Emeralde Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/about-us/article/news-icici-bank-launches-new-superpremium-credit-card-emeralde-with-host-of-exclusive-features-annual-benefits-estimated-to-be-around-rs-3-lakh-20192802121546057",
+    "status": "Active",
+    "detectedAt": "2026-12-24T10:24:22.913Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Buy One Get One on BookMyShow up to ₹750 off four times a month, on eligible spendings of ₹25,000 or more in the preceding spends quarter"
+      },
+      {
+        "type": "context",
+        "text": "Birthday Benefit"
+      },
+      {
+        "type": "removed",
+        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders"
+      },
+      {
+        "type": "added",
+        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders. For more details, Click here"
+      },
+      {
+        "type": "context",
+        "text": "Birthday Benefit"
+      },
+      {
+        "type": "removed",
+        "text": "Voucher from PostCard Hotels worth ₹5,000 for Mastercard Cardholders"
+      },
+      {
+        "type": "added",
+        "text": "Hotel Voucher from The Postcard Hotel worth ₹5,000 for Mastercard Cardholders. For more details, Click here"
+      },
+      {
+        "type": "context",
+        "text": "2% off"
+      },
+      {
+        "type": "context",
+        "text": "Get a reduced mark-up fee on international transactions"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-rubyx-credit-card",
+    "cardName": "Rubyx Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-24T10:24:22.905Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "What is included in the joining benefit vouchers?"
+      },
+      {
+        "type": "context",
+        "text": "Upon payment of the joining fee, Credit Cardholders will receive welcome vouchers worth over ₹5,000 on their registered e-mail ID within 45 days. There are vouchers worth ₹2,000 from Tata CLiQ, ₹2,000 from EaseMyTrip (2 vouchers of ₹1,000 each for domestic flight bookings), ₹1,000 from Croma (2 vouchers of ₹500 each), ₹3,000 from EaseMyTrip for holiday packages and ₹10,000 from Elivaas. You also get a 3-month EazyDiner Prime Membership worth ₹1,095 and up to 35% discount at Avis for car rentals."
+      },
+      {
+        "type": "removed",
+        "text": "For other Terms and Conditions,  click here"
+      },
+      {
+        "type": "added",
+        "text": "For other Terms and Conditions,  click here . To know more about redemption of vouchers, Click here"
+      },
+      {
+        "type": "context",
+        "text": "How can Cardholders claim their joining vouchers?"
+      },
+      {
+        "type": "context",
+        "text": "Step 1: Log in to ICICI Bank Rewards"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-sapphiro-credit-card",
+    "cardName": "Sapphiro Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+    "status": "Active",
+    "detectedAt": "2026-12-24T10:24:22.905Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "What is included in the joining benefit vouchers?"
+      },
+      {
+        "type": "context",
+        "text": "Upon payment of the joining fee, Cardholders will receive welcome vouchers worth over ₹13,000 within 45 days. There are vouchers worth ₹3,000 from Tata CliQ, ₹4,000 from EaseMyTrip (4 vouchers of ₹1,000 each), ₹5,000 from Da Milano, ₹1,500 from Croma (3 vouchers of ₹500 each) and an EazyDiner Prime Membership (3 months’ subscription) worth ₹1,095."
+      },
+      {
+        "type": "removed",
+        "text": "For other terms and conditions,  click here ."
+      },
+      {
+        "type": "added",
+        "text": "For other terms and conditions,  click here .To know more about redemption of vouchers, Click here"
+      },
+      {
+        "type": "context",
+        "text": "How can I claim my joining benefit vouchers?"
+      },
+      {
+        "type": "context",
+        "text": "Step 1: Log in to ICICI Bank Rewards"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-emeralde-credit-card",
+    "cardName": "Emeralde Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/emeralde-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-24T10:24:22.904Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Buy One Get One on BookMyShow up to ₹750 off four times a month, on eligible spendings of ₹25,000 or more in the preceding spends quarter"
+      },
+      {
+        "type": "context",
+        "text": "Birthday Benefit"
+      },
+      {
+        "type": "removed",
+        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders"
+      },
+      {
+        "type": "added",
+        "text": "Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders. For more details, Click here"
+      },
+      {
+        "type": "context",
+        "text": "Birthday Benefit"
+      },
+      {
+        "type": "removed",
+        "text": "Voucher from PostCard Hotels worth ₹5,000 for Mastercard Cardholders"
+      },
+      {
+        "type": "added",
+        "text": "Hotel Voucher from The Postcard Hotel worth ₹5,000 for Mastercard Cardholders. For more details, Click here"
+      },
+      {
+        "type": "context",
+        "text": "2% off"
+      },
+      {
+        "type": "context",
+        "text": "Get a reduced mark-up fee on international transactions"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "icici-bank-emeralde-private-metal-credit-card",
+    "cardName": "Emeralde Private Metal Credit Card",
+    "issuerName": "ICICI Bank",
+    "issuerSlug": "icici-bank",
+    "officialUrl": "https://www.icici.bank.in/",
+    "productPageUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-private-metal-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-24T10:24:22.903Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Your Voucher Code and / or PIN and steps to redeem are displayed next to each voucher"
+      },
+      {
+        "type": "context",
+        "text": "Follow the on-screen instructions for membership activation and voucher redemption."
+      },
+      {
+        "type": "removed",
+        "text": "For details and T&Cs, click here"
+      },
+      {
+        "type": "added",
+        "text": "For details and T&Cs, click here For Tap Epicure redemption journey, click here"
+      },
+      {
+        "type": "context",
+        "text": "When will I get the Joining Benefits for my Emeralde Private Metal Credit Card?"
+      },
+      {
+        "type": "context",
+        "text": "You will receive an e-mail regarding the same within 45 business days after the payment of the Joining Fee."
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-privilege-credit-card-old-url",
+    "cardName": "Diners Privilege Credit Card (old URL)",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-privilege-old-credit-card",
+    "status": "Active",
+    "detectedAt": "2026-12-24T10:23:05.400Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed"
       },
       {
         "type": "context",
@@ -6280,42 +6624,6 @@
       {
         "type": "context",
         "text": "Before statement"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-club-black-credit-card",
-    "cardName": "Diners Club Black Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-21T10:35:30.008Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card - Benefits & Rewards | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card"
       }
     ],
     "community": {
@@ -19804,290 +20112,6 @@
       {
         "type": "context",
         "text": "Times Platinum Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-indianoil-hdfc-bank-credit-card",
-    "cardName": "IndianOil HDFC Bank Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-07T13:24:03.878Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Fuel Credit Card - Apply for Indianoil Credit Card Online | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View More About Savings Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Salary Account"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Rural Account"
-      },
-      {
-        "type": "added",
-        "text": "View All About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View More About Fixed Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View All About Safe Deposit Locker"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Business Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "Rupay Platinum debit card"
-      },
-      {
-        "type": "added",
-        "text": "View More About Debit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Forex Cards"
-      },
-      {
-        "type": "added",
-        "text": "categories View All About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Prepaid Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View More About Commercial Credit Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Salaried"
-      },
-      {
-        "type": "added",
-        "text": "View All About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Vehicle Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Home Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View More About Non-Housing Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View More About Loan for Self-Employed"
-      },
-      {
-        "type": "added",
-        "text": "View All About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View More About LOAN AGAINST ASSETS"
-      },
-      {
-        "type": "added",
-        "text": "View All About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View More About OTHER LOANS"
-      },
-      {
-        "type": "added",
-        "text": "View All About LIFE Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About HEALTH & ACCIDENT"
-      },
-      {
-        "type": "added",
-        "text": "View All About VEHICLE"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "View All About SOCIAL SECURITY SCHEMES"
-      },
-      {
-        "type": "added",
-        "text": "Bajaj General Cyber Insurance"
-      },
-      {
-        "type": "added",
-        "text": "View All About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View More About DEMAT"
-      },
-      {
-        "type": "added",
-        "text": "View All About BONDS & SECURITIES"
-      },
-      {
-        "type": "added",
-        "text": "View All About IPO"
-      },
-      {
-        "type": "added",
-        "text": "View All About MUTUAL FUNDS (ISA)"
-      },
-      {
-        "type": "added",
-        "text": "View All About Loans"
-      },
-      {
-        "type": "added",
-        "text": "View All About Cards"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About Deposits"
-      },
-      {
-        "type": "added",
-        "text": "View All About PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "View All About FASTAG"
-      },
-      {
-        "type": "added",
-        "text": "View All About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View More About MONEY TRANSFER"
-      },
-      {
-        "type": "added",
-        "text": "View All About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View More About BILL PAYMENTS"
-      },
-      {
-        "type": "added",
-        "text": "View All About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View More About Recharge"
-      },
-      {
-        "type": "added",
-        "text": "View All About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "View More About Other Payment Solutions"
-      },
-      {
-        "type": "added",
-        "text": "GIGA Current Account"
-      },
-      {
-        "type": "added",
-        "text": "View More about Current Account"
-      },
-      {
-        "type": "context",
-        "text": "Indianoil Hdfc Bank Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Earn up to 50 Litres of Free fuel annually"
       }
     ],
     "community": {

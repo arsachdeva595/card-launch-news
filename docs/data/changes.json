@@ -1,5 +1,2157 @@
 [
   {
+    "id": "idfc-first-bank-indigo-idfc-first-dual-credit-card",
+    "cardName": "IndiGo IDFC FIRST Dual Credit Card",
+    "issuerName": "IDFC First Bank",
+    "issuerSlug": "idfc-first-bank",
+    "officialUrl": "https://www.idfcfirst.bank.in/",
+    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/indigo-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:27:03.655Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Option 1: ₹4,999 Joining Fee"
+      },
+      {
+        "type": "context",
+        "text": "Joining fee: ₹4,999 + GST"
+      },
+      {
+        "type": "removed",
+        "text": "Exclusive Offer: Get Additional Voucher of 5,000 IndiGo BluChip on joining fee payment*​"
+      },
+      {
+        "type": "context",
+        "text": "Welcome Benefits of 8,000 BluChips"
+      },
+      {
+        "type": "context",
+        "text": "- 5000 IndiGo BluChips voucher on joining fee payment"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "​"
+      },
+      {
+        "type": "context",
+        "text": "Key Benefits of IndiGo IDFC FIRST Dual Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Get Additional Voucher of 5,000 IndiGo BluChip"
+      },
+      {
+        "type": "removed",
+        "text": "on payment of joining fees​"
+      },
+      {
+        "type": "removed",
+        "text": "Offer Period: 1 st October 2026 – 31 st December 2026​"
+      },
+      {
+        "type": "removed",
+        "text": "T&C Apply"
+      },
+      {
+        "type": "context",
+        "text": "Earn IndiGo BluChips on"
+      },
+      {
+        "type": "context",
+        "text": "Every Spend"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Reward Pool"
+      },
+      {
+        "type": "context",
+        "text": "Why choose IndiGo IDFC FIRST Credit Card?"
+      },
+      {
+        "type": "removed",
+        "text": "Get Additional Voucher of 5,000 IndiGo BluChip"
+      },
+      {
+        "type": "removed",
+        "text": "on payment of joining fees​"
+      },
+      {
+        "type": "removed",
+        "text": "Offer Period: 1 st October 2026 – 31 st October 2026​"
+      },
+      {
+        "type": "removed",
+        "text": "T&C Apply"
+      },
+      {
+        "type": "context",
+        "text": "A Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "for Everyone"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
+    "cardName": "Apply for Biz Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.413Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Be a self-employed Indian citizen aged 21 to 65 years."
+      },
+      {
+        "type": "context",
+        "text": "Income: Income Tax Return (ITR) greater than Rs. 45 lakh per annum (Business Income) with mandatory liability relationship"
+      },
+      {
+        "type": "added",
+        "text": "Biz Black Metal Card is not offered against  Fixed Deposit(FD) lien"
+      },
+      {
+        "type": "context",
+        "text": "What documents are required to apply for the HDFC Bank Biz Black Metal Edition Credit Card?"
+      },
+      {
+        "type": "context",
+        "text": "You must submit ITR document to apply for the credit card"
+      },
+      {
+        "type": "context",
+        "text": "What are the key features of Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "removed",
+        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:"
+      },
+      {
+        "type": "removed",
+        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses."
+      },
+      {
+        "type": "removed",
+        "text": "Core Rewards: Earn 5 reward points on every ₹150 spent (excluding petrol, wallet, rent, education, and EMI transactions)."
+      },
+      {
+        "type": "removed",
+        "text": "Accelerated Rewards:"
+      },
+      {
+        "type": "removed",
+        "text": "Get 5X reward points on spends exceeding ₹50,000 per statement cycle, capped at 7,500 RP per cycle, on business spends such as:"
+      },
+      {
+        "type": "removed",
+        "text": "Telecom & Utility payments via SmartPay & PayZapp"
+      },
+      {
+        "type": "removed",
+        "text": "Income Tax/Advance Tax payments via eportal.incometax.gov.in"
+      },
+      {
+        "type": "added",
+        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:​"
+      },
+      {
+        "type": "added",
+        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses.​"
+      },
+      {
+        "type": "added",
+        "text": "Core Rewards: Earn 4 reward points on every ₹200 spent on Income Tax & GST transactions. Earn 5 reward points on every ₹150 spent on all other Core RP eligible category spends (excluding petrol, wallet, rent, education, and EMI transactions).​"
+      },
+      {
+        "type": "added",
+        "text": "Accelerated Rewards: Get 5X reward points on minimum ₹50,000 retail spends per statement cycle (excludes IT & GST spends), capped at 7,500 RP per cycle, on business spends such as:​ ​ Bill Payments via SmartPay & PayZapp"
+      },
+      {
+        "type": "added",
+        "text": "Income Tax/Advance Tax payments via  eportal.incometax.gov.in"
+      },
+      {
+        "type": "context",
+        "text": "GST payments via payment.gst.gov.in"
+      },
+      {
+        "type": "context",
+        "text": "Hotel & flight bookings on MMT MyBiz (powered by SmartBuy BizDeals)"
+      },
+      {
+        "type": "context",
+        "text": "Business productivity tools like Tally, Office 365, AWS, Google, Credflow, Azure, and more via SmartBuy BizDeals – Nuclei"
+      },
+      {
+        "type": "context",
+        "text": "What are the benefits of the Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "removed",
+        "text": "The following are some of the notable benefits of the Credit Card:"
+      },
+      {
+        "type": "removed",
+        "text": "Get a Club Marriott membership and a ₹5,000 Taj Stay voucher on spending ₹1.5 lakh within 90 days of card issuance."
+      },
+      {
+        "type": "removed",
+        "text": "Earn a ₹5,000 Flight or Taj Stay voucher on every ₹5 lakh spent."
+      },
+      {
+        "type": "removed",
+        "text": "Get vouchers worth up to ₹20,000 on spending ₹20 lakh in a calendar year."
+      },
+      {
+        "type": "removed",
+        "text": "Avail a Business Insurance package at an annual premium of ₹3,785 (including GST)."
+      },
+      {
+        "type": "removed",
+        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards)."
+      },
+      {
+        "type": "added",
+        "text": "The following are some of the notable benefits of the Credit Card:​"
+      },
+      {
+        "type": "added",
+        "text": "Get All Accor&#43; Explorer Membership on spends of ₹1.5 lakh within first 90 days.​"
+      },
+      {
+        "type": "added",
+        "text": "Earn SmartBuy Flight or Taj Stay voucher worth ₹5,000 on every ₹4 lakh spent per calendar quarter.​"
+      },
+      {
+        "type": "added",
+        "text": "Get vouchers worth up to ₹20,000 per year (₹5,000 per quarter) in a year.​"
+      },
+      {
+        "type": "added",
+        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards).​"
+      },
+      {
+        "type": "context",
+        "text": "How to get started with the Biz Black Metal Edition Card?"
+      },
+      {
+        "type": "context",
+        "text": "To get started, follow these steps:"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-corporate-premium-credit-card",
+    "cardName": "Corporate Premium Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.406Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Corporate Card: Apply for Corporate Credit Card Online | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Comprehensive Insurance Protection"
+      },
+      {
+        "type": "context",
+        "text": "Reward Points on your Spends*"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
+    "cardName": "PhonePe HDFC Bank Uno Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.403Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-tata-neu-infinity-hdfc-bank-credit-card",
+    "cardName": "Tata Neu Infinity HDFC Bank Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.402Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Tata Neu Infinity HDFC Bank Credit Card & Enjoy Offers | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Tata Neu Infinity Hdfc Bank Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Tata Neu Infinity Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-paytm-business-credit-card",
+    "cardName": "Paytm Business Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.401Z",
+    "diffHunks": [
+      {
+        "type": "added",
+        "text": "Apply for Paytm Business Credit Card Online & Enjoy Offers | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Paytm Business Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Earn CashPoints on Every Spend"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
+    "cardName": "Diners Club Black Metal Edition Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.396Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Form 16"
+      },
+      {
+        "type": "context",
+        "text": "Bank statements"
+      },
+      {
+        "type": "added",
+        "text": "Credit Card Activation Guidelines"
+      },
+      {
+        "type": "context",
+        "text": "Luxury, Without Limits."
+      },
+      {
+        "type": "context",
+        "text": "Unlimited Lounge access"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-hdfc-bank-upi-rupay-credit-card",
+    "cardName": "HDFC Bank UPI RuPay Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.394Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "UPI convenience, Credit card privileges – All in one."
+      },
+      {
+        "type": "context",
+        "text": "Tell us how much you spend on :"
+      },
+      {
+        "type": "removed",
+        "text": "Groceries, Restaurant & PayZapp transactions 3% cashpoints"
+      },
+      {
+        "type": "added",
+        "text": "Groceries, Restaurant & PayZapp with Pharmacy transactions 3% cashpoints"
+      },
+      {
+        "type": "context",
+        "text": "₹"
+      },
+      {
+        "type": "context",
+        "text": "₹"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "More rewards than ever before"
+      },
+      {
+        "type": "context",
+        "text": "Transaction Benefits"
+      },
+      {
+        "type": "removed",
+        "text": "3% CashPoints on supermarket, groceries, dining spends, and PayZapp transactions*"
+      },
+      {
+        "type": "added",
+        "text": "3% CashPoints on supermarket, groceries, dining spends, and PayZapp with Pharmacy transactions*"
+      },
+      {
+        "type": "context",
+        "text": "Payment Benefits"
+      },
+      {
+        "type": "context",
+        "text": "2% CashPoints on all utility payments & 1% CashPoints on all other spends*"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Additional Benefits"
+      },
+      {
+        "type": "context",
+        "text": "CashPoint Benefits"
+      },
+      {
+        "type": "removed",
+        "text": "3 % cashpoints on Groceries, SuperMarket & Dining spends, and on PayZapp* transactions"
+      },
+      {
+        "type": "added",
+        "text": "3% cashpoints on Groceries, SuperMarket, Dining and Pharmacy* spends"
+      },
+      {
+        "type": "context",
+        "text": "2% Cashpoints on Utility bills"
+      },
+      {
+        "type": "context",
+        "text": "1% Cashpoints on other spends (Excluding Rent, Wallet loads, EMI, Fuel, Insurance Payments & Government categories)"
+      },
+      {
+        "type": "removed",
+        "text": "*Please note that the 3% cashpoints on PayZapp transactions will be discontinued effective 01‑01‑2027 and replaced with 3% cashpoints on Pharmacy spends. Other categories remain unchanged."
+      },
+      {
+        "type": "added",
+        "text": "*Please note that the 3% cashpoints on PayZapp transactions has been discontinued effective 01 Jan 2027. Other categories remain unchanged."
+      },
+      {
+        "type": "context",
+        "text": "Note: The above benefits are applicable for both UPI as well as regular credit card spends. Click here for detailed Terms & Conditions"
+      },
+      {
+        "type": "context",
+        "text": "UPI Benefits"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "*The Most Important Terms and Conditions  for each of our banking offerings features all the specific terms and conditions that govern their use. You must go through it thoroughly to fully understand the terms and conditions applicable to any banking product you choose."
+      },
+      {
+        "type": "context",
+        "text": "Click here to access all important links related to your Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Credit Card Activation Guidelines"
+      },
+      {
+        "type": "context",
+        "text": "How does a cardholder calculate cashpoints earned on monthly spends?"
+      },
+      {
+        "type": "context",
+        "text": "CashPoints are calculated on the spends made within the calendar month cycle and not basis statement cycle. Only settled transactions within the calendar month will be considered for CashPoints posting."
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "How many CashPoints will be earned if a cardholder spends through SmartBuy?"
+      },
+      {
+        "type": "context",
+        "text": "Spends done through SmartBuy shall not be eligible for CashPoints"
+      },
+      {
+        "type": "added",
+        "text": "© Copyright HDFC Bank Ltd. 2027"
+      },
+      {
+        "type": "added",
+        "text": "© Copyright HDFC Bank Ltd. 2027"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-shoppers-stop-credit-card",
+    "cardName": "Shoppers Stop Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.380Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
+      },
+      {
+        "type": "context",
+        "text": "Shoppers Stop Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Rewarding Style, Ready for you"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-infinia-credit-card-metal-edition",
+    "cardName": "Infinia Credit Card (Metal Edition)",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.379Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Infinia Metal Credit Card - By Invite Only | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Infinia Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Infinia Metal Credit Card"
+      },
+      {
+        "type": "ellipsis",
+        "text": "…"
+      },
+      {
+        "type": "context",
+        "text": "Choose from our range of servicing options"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through NetBanking:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
+      },
+      {
+        "type": "removed",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
+      },
+      {
+        "type": "removed",
+        "text": "View your current domestic and international usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International usage"
+      },
+      {
+        "type": "removed",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
+      },
+      {
+        "type": "removed",
+        "text": "Your card controls will be updated instantly"
+      },
+      {
+        "type": "added",
+        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
+      },
+      {
+        "type": "added",
+        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
+      },
+      {
+        "type": "added",
+        "text": "View your current domestic and international usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International usage."
+      },
+      {
+        "type": "added",
+        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
+      },
+      {
+        "type": "added",
+        "text": "Your card controls will be updated instantly."
+      },
+      {
+        "type": "context",
+        "text": "Login Now"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through the HDFC Bank App:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to Cards"
+      },
+      {
+        "type": "removed",
+        "text": "Select your Credit Card and tap Manage Limits"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
+      },
+      {
+        "type": "removed",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
+      },
+      {
+        "type": "removed",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to Cards ."
+      },
+      {
+        "type": "added",
+        "text": "Select your Credit Card and tap Manage Limits ."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
+      },
+      {
+        "type": "added",
+        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
+      },
+      {
+        "type": "added",
+        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through MyCards:"
+      },
+      {
+        "type": "removed",
+        "text": "Visit https://mycards.hdfc.bank.in/"
+      },
+      {
+        "type": "removed",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "Visit https://mycards.hdfc.bank.in/ ."
+      },
+      {
+        "type": "added",
+        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "context",
+        "text": "MyCard"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through PayZapp:"
+      },
+      {
+        "type": "removed",
+        "text": "Log in and go to MyCards > Go to MyCards"
+      },
+      {
+        "type": "removed",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Open the Card Control tab"
+      },
+      {
+        "type": "removed",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
+      },
+      {
+        "type": "removed",
+        "text": "Confirm your changes. They will be applied instantly"
+      },
+      {
+        "type": "added",
+        "text": "Log in and go to MyCards > Go to MyCards ."
+      },
+      {
+        "type": "added",
+        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Open the Card Control tab."
+      },
+      {
+        "type": "added",
+        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
+      },
+      {
+        "type": "added",
+        "text": "Confirm your changes. They will be applied instantly."
+      },
+      {
+        "type": "context",
+        "text": "Download App"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      },
+      {
+        "type": "context",
+        "text": "To enable card controls through WhatsApp Banking:"
+      },
+      {
+        "type": "removed",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
+      },
+      {
+        "type": "removed",
+        "text": "Send &#34; Credit Card &#34;"
+      },
+      {
+        "type": "removed",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
+      },
+      {
+        "type": "removed",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
+      },
+      {
+        "type": "removed",
+        "text": "Enter the last four digits of your Credit Card"
+      },
+      {
+        "type": "removed",
+        "text": "Your updated transaction status will be displayed"
+      },
+      {
+        "type": "added",
+        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
+      },
+      {
+        "type": "added",
+        "text": "Send &#34; Credit Card &#34;."
+      },
+      {
+        "type": "added",
+        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
+      },
+      {
+        "type": "added",
+        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
+      },
+      {
+        "type": "added",
+        "text": "Enter the last four digits of your Credit Card."
+      },
+      {
+        "type": "added",
+        "text": "Your updated transaction status will be displayed."
+      },
+      {
+        "type": "context",
+        "text": "Chat Banking"
+      },
+      {
+        "type": "context",
+        "text": "Know More"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "hdfc-bank-diners-club-black-credit-card",
+    "cardName": "Diners Club Black Credit Card",
+    "issuerName": "HDFC Bank",
+    "issuerSlug": "hdfc-bank",
+    "officialUrl": "https://www.hdfcbank.com/",
+    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:25:12.374Z",
+    "diffHunks": [
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card - Benefits & Rewards | HDFC Bank"
+      },
+      {
+        "type": "added",
+        "text": "View All About Regular Deposit"
+      },
+      {
+        "type": "added",
+        "text": "View More About Regular Deposit"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card"
+      },
+      {
+        "type": "context",
+        "text": "Diners Club Black Credit Card"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-radware-captcha-page",
+    "cardName": "Radware Captcha Page",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: f1dbc1c7-e42i-4036-8730-2d7eb9ec274b"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 7fc6f039-e42i-4b66-b33e-ea4e8a95a58a"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:57 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:09 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-wave-credit-card",
+    "cardName": "Rupay Wave Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 083654af-e42i-4fdb-afab-fff58c4e9fa3"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 3064f4ac-e42i-4b86-8127-a16a1fd85fcd"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:55 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:08 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-rupay-signet-credit-card",
+    "cardName": "Rupay Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: c6aad7a0-e42i-4006-9997-75b45609de16"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 959e31a0-e42i-4fda-9fac-e6a3e55a53c3"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:54 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:07 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-rupay-credit-card",
+    "cardName": "Fed StarBiz RuPay Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 2bc2ec14-e42i-4058-ad3f-ed24c8241f25"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 67ded27a-e42i-4c1c-8d09-fbaf3db76b99"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:56 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:09 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-signet-credit-card",
+    "cardName": "Mastercard Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 91252d48-e42i-4d57-9300-31e5f8c7c80d"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 8f2add08-e42i-40b2-b88a-b386b3f98b77"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:54 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:07 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-celesta-credit-card",
+    "cardName": "Mastercard Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: bba9dec4-e42i-42f0-a449-b9885eca84d8"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 6e5732ca-e42i-4605-b2c0-ac7f22a646f5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:52 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:05 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-mastercard-imperio-credit-card",
+    "cardName": "Mastercard Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 7b0cb429-e42i-4282-8acc-7264a868ccbc"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: f665c7fe-e42i-4351-b8df-98756293facd"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:53 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:06 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-fed-starbiz-visa-credit-card",
+    "cardName": "Fed StarBiz Visa Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.983Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: c4ecf8b0-e42i-41b5-aaee-3bc0e99bfe98"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 697eafd3-e42i-43a5-bff8-70cf6186d517"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:51 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:04 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-signet-credit-card",
+    "cardName": "Visa Signet Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.982Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: 0d9afef4-e42i-4a4c-bfc2-93f98e6fee32"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 8b685563-e42i-4bdf-8822-c462a76a5e91"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:50 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:04 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-imperio-credit-card",
+    "cardName": "Visa Imperio Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.982Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: b0a9c272-e42i-4533-aa26-c3ba66304c2e"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: 24b5d3d6-e42i-4bc1-8430-1d585542fce5"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:50 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:03 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
+    "id": "federal-bank-visa-celesta-credit-card",
+    "cardName": "Visa Celesta Credit Card",
+    "issuerName": "Federal Bank",
+    "issuerSlug": "federal-bank",
+    "officialUrl": "https://www.federalbank.co.in/",
+    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
+    "status": "Active",
+    "detectedAt": "2027-01-02T10:24:09.982Z",
+    "diffHunks": [
+      {
+        "type": "removed",
+        "text": "Incident ID: ce710e72-e42i-4c6c-b8fe-d8ec8bd4b8da"
+      },
+      {
+        "type": "added",
+        "text": "Incident ID: c47f9823-e42i-4fbd-804e-0833bfa87035"
+      },
+      {
+        "type": "context",
+        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
+      },
+      {
+        "type": "removed",
+        "text": "January 01 2027, 11:04:49 UTC"
+      },
+      {
+        "type": "added",
+        "text": "January 02 2027, 10:24:02 UTC"
+      }
+    ],
+    "community": {
+      "reddit": null,
+      "youtube": null
+    }
+  },
+  {
     "id": "sbi-card-sbi-corporate-purchase-card",
     "cardName": "SBI Corporate Purchase Card",
     "issuerName": "SBI Card",
@@ -976,34 +3128,6 @@
     }
   },
   {
-    "id": "hdfc-bank-shoppers-stop-credit-card",
-    "cardName": "Shoppers Stop Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:05:55.976Z",
-    "diffHunks": [
-      {
-        "type": "added",
-        "text": "Shoppers Stop Credit Card - Shopping Credit Card | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Shoppers Stop Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Rewarding Style, Ready for you"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-diners-privilege-credit-card",
     "cardName": "Diners Privilege Credit Card",
     "issuerName": "HDFC Bank",
@@ -1280,402 +3404,6 @@
       {
         "type": "context",
         "text": "Know More"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-radware-captcha-page",
-    "cardName": "Radware Captcha Page",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: b7fb1106-e42i-46a2-bf7c-8813a1226d57"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: f1dbc1c7-e42i-4036-8730-2d7eb9ec274b"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/federal-bank-credit-card-rewardpoint-tnc from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:31 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:57 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-wave-credit-card",
-    "cardName": "Rupay Wave Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-wave-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: f6a39ef3-e42i-4118-bdf4-d13707ad4bfc"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 083654af-e42i-4fdb-afab-fff58c4e9fa3"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-wave-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:30 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:55 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-rupay-signet-credit-card",
-    "cardName": "Rupay Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/rupay-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: bdbb41ae-e42i-4dc8-82a4-24ce77459809"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: c6aad7a0-e42i-4006-9997-75b45609de16"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/rupay-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:29 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:54 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-rupay-credit-card",
-    "cardName": "Fed StarBiz RuPay Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 7cba9469-e42i-45b6-87d8-304950873bbe"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 2bc2ec14-e42i-4058-ad3f-ed24c8241f25"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:31 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:56 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-signet-credit-card",
-    "cardName": "Mastercard Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 3932a65d-e42i-417d-85a8-9d0c7afae954"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 91252d48-e42i-4d57-9300-31e5f8c7c80d"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:28 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:54 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-celesta-credit-card",
-    "cardName": "Mastercard Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8de1fb1c-e42i-43fd-abe4-e294ad3c1e2c"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: bba9dec4-e42i-42f0-a449-b9885eca84d8"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:27 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:52 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-mastercard-imperio-credit-card",
-    "cardName": "Mastercard Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8c1426c7-e42i-4a09-8013-40b9be0cca4a"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 7b0cb429-e42i-4282-8acc-7264a868ccbc"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:27 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:53 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-fed-starbiz-visa-credit-card",
-    "cardName": "Fed StarBiz Visa Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: ef85ab2f-e42i-41ca-92d2-b85f7a6bb638"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: c4ecf8b0-e42i-41b5-aaee-3bc0e99bfe98"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/fed-starbiz-credit-card-visa from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:26 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:51 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-signet-credit-card",
-    "cardName": "Visa Signet Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-signet-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 05b3970e-e42i-483d-a672-3f5086b2ed39"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: 0d9afef4-e42i-4a4c-bfc2-93f98e6fee32"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-signet-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:25 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:50 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-imperio-credit-card",
-    "cardName": "Visa Imperio Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-imperio-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 8a0a7543-e42i-4cb8-bf91-2a834b8f208e"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: b0a9c272-e42i-4533-aa26-c3ba66304c2e"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-imperio-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:24 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:50 UTC"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "federal-bank-visa-celesta-credit-card",
-    "cardName": "Visa Celesta Credit Card",
-    "issuerName": "Federal Bank",
-    "issuerSlug": "federal-bank",
-    "officialUrl": "https://www.federalbank.co.in/",
-    "productPageUrl": "https://www.federal.bank.in/visa-celesta-credit-card",
-    "status": "Active",
-    "detectedAt": "2027-01-01T11:04:57.228Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Incident ID: 173b2a43-e42i-424c-a316-c7fd88dd7bec"
-      },
-      {
-        "type": "added",
-        "text": "Incident ID: ce710e72-e42i-4c6c-b8fe-d8ec8bd4b8da"
-      },
-      {
-        "type": "context",
-        "text": "https://www.federal.bank.in/visa-celesta-credit-card from"
-      },
-      {
-        "type": "removed",
-        "text": "December 31 2026, 10:53:24 UTC"
-      },
-      {
-        "type": "added",
-        "text": "January 01 2027, 11:04:49 UTC"
       }
     ],
     "community": {
@@ -2644,234 +4372,6 @@
       {
         "type": "context",
         "text": "How can I claim my joining benefit vouchers?"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-apply-for-biz-black-metal-edition-credit-card",
-    "cardName": "Apply for Biz Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
-    "status": "Active",
-    "detectedAt": "2026-12-31T10:54:58.591Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Be a self-employed Indian citizen aged 21 to 65 years."
-      },
-      {
-        "type": "context",
-        "text": "Income: Income Tax Return (ITR) greater than Rs. 45 lakh per annum (Business Income) with mandatory liability relationship"
-      },
-      {
-        "type": "removed",
-        "text": "Biz Black Metal Card is not offered against  Fixed Deposit(FD) lien"
-      },
-      {
-        "type": "context",
-        "text": "What documents are required to apply for the HDFC Bank Biz Black Metal Edition Credit Card?"
-      },
-      {
-        "type": "context",
-        "text": "You must submit ITR document to apply for the credit card"
-      },
-      {
-        "type": "context",
-        "text": "What are the key features of Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "removed",
-        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:​"
-      },
-      {
-        "type": "removed",
-        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses.​"
-      },
-      {
-        "type": "removed",
-        "text": "Core Rewards: Earn 4 reward points on every ₹200 spent on Income Tax & GST transactions. Earn 5 reward points on every ₹150 spent on all other Core RP eligible category spends (excluding petrol, wallet, rent, education, and EMI transactions).​"
-      },
-      {
-        "type": "removed",
-        "text": "Accelerated Rewards: Get 5X reward points on minimum ₹50,000 retail spends per statement cycle (excludes IT & GST spends), capped at 7,500 RP per cycle, on business spends such as:​ ​ Bill Payments via SmartPay & PayZapp"
-      },
-      {
-        "type": "removed",
-        "text": "Income Tax/Advance Tax payments via  eportal.incometax.gov.in"
-      },
-      {
-        "type": "added",
-        "text": "Here are some of the salient features of the Biz Black Metal Edition Credit Card:"
-      },
-      {
-        "type": "added",
-        "text": "Extended Credit Period: Get up to 55 days of interest-free credit on all business expenses."
-      },
-      {
-        "type": "added",
-        "text": "Core Rewards: Earn 5 reward points on every ₹150 spent (excluding petrol, wallet, rent, education, and EMI transactions)."
-      },
-      {
-        "type": "added",
-        "text": "Accelerated Rewards:"
-      },
-      {
-        "type": "added",
-        "text": "Get 5X reward points on spends exceeding ₹50,000 per statement cycle, capped at 7,500 RP per cycle, on business spends such as:"
-      },
-      {
-        "type": "added",
-        "text": "Telecom & Utility payments via SmartPay & PayZapp"
-      },
-      {
-        "type": "added",
-        "text": "Income Tax/Advance Tax payments via eportal.incometax.gov.in"
-      },
-      {
-        "type": "context",
-        "text": "GST payments via payment.gst.gov.in"
-      },
-      {
-        "type": "context",
-        "text": "Hotel & flight bookings on MMT MyBiz (powered by SmartBuy BizDeals)"
-      },
-      {
-        "type": "context",
-        "text": "Business productivity tools like Tally, Office 365, AWS, Google, Credflow, Azure, and more via SmartBuy BizDeals – Nuclei"
-      },
-      {
-        "type": "context",
-        "text": "What are the benefits of the Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "removed",
-        "text": "The following are some of the notable benefits of the Credit Card:​"
-      },
-      {
-        "type": "removed",
-        "text": "Get All Accor&#43; Explorer Membership on spends of ₹1.5 lakh within first 90 days.​"
-      },
-      {
-        "type": "removed",
-        "text": "Earn SmartBuy Flight or Taj Stay voucher worth ₹5,000 on every ₹4 lakh spent per calendar quarter.​"
-      },
-      {
-        "type": "removed",
-        "text": "Get vouchers worth up to ₹20,000 per year (₹5,000 per quarter) in a year.​"
-      },
-      {
-        "type": "removed",
-        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards).​"
-      },
-      {
-        "type": "added",
-        "text": "The following are some of the notable benefits of the Credit Card:"
-      },
-      {
-        "type": "added",
-        "text": "Get a Club Marriott membership and a ₹5,000 Taj Stay voucher on spending ₹1.5 lakh within 90 days of card issuance."
-      },
-      {
-        "type": "added",
-        "text": "Earn a ₹5,000 Flight or Taj Stay voucher on every ₹5 lakh spent."
-      },
-      {
-        "type": "added",
-        "text": "Get vouchers worth up to ₹20,000 on spending ₹20 lakh in a calendar year."
-      },
-      {
-        "type": "added",
-        "text": "Avail a Business Insurance package at an annual premium of ₹3,785 (including GST)."
-      },
-      {
-        "type": "added",
-        "text": "Unlimited airport lounge access to 1,000&#43; lounges globally for primary and add-on cardholders (only for active cards)."
-      },
-      {
-        "type": "context",
-        "text": "How to get started with the Biz Black Metal Edition Card?"
-      },
-      {
-        "type": "context",
-        "text": "To get started, follow these steps:"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-corporate-premium-credit-card",
-    "cardName": "Corporate Premium Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-31T10:54:58.581Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Corporate Card: Apply for Corporate Credit Card Online | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Comprehensive Insurance Protection"
-      },
-      {
-        "type": "context",
-        "text": "Reward Points on your Spends*"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-club-black-metal-edition-credit-card",
-    "cardName": "Diners Club Black Metal Edition Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-31T10:54:58.571Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Diners Club Black Metal Edition Credit Card | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black METAL Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "2X Rewards on Weekend Dining"
       }
     ],
     "community": {
@@ -4084,342 +5584,6 @@
       {
         "type": "context",
         "text": "Purchase Reward Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-tata-neu-infinity-hdfc-bank-credit-card",
-    "cardName": "Tata Neu Infinity HDFC Bank Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-30T10:47:46.024Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Tata Neu Infinity HDFC Bank Credit Card & Enjoy Offers | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Tata Neu Infinity Hdfc Bank Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Tata Neu Infinity Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Choose from our range of servicing options"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through NetBanking:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
-      },
-      {
-        "type": "removed",
-        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
-      },
-      {
-        "type": "removed",
-        "text": "View your current domestic and international usage limits"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International usage"
-      },
-      {
-        "type": "removed",
-        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
-      },
-      {
-        "type": "removed",
-        "text": "Your card controls will be updated instantly"
-      },
-      {
-        "type": "added",
-        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
-      },
-      {
-        "type": "added",
-        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
-      },
-      {
-        "type": "added",
-        "text": "View your current domestic and international usage limits."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International usage."
-      },
-      {
-        "type": "added",
-        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
-      },
-      {
-        "type": "added",
-        "text": "Your card controls will be updated instantly."
-      },
-      {
-        "type": "context",
-        "text": "Login Now"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through the HDFC Bank App:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in and go to Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Select your Credit Card and tap Manage Limits"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
-      },
-      {
-        "type": "removed",
-        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
-      },
-      {
-        "type": "removed",
-        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
-      },
-      {
-        "type": "added",
-        "text": "Log in and go to Cards ."
-      },
-      {
-        "type": "added",
-        "text": "Select your Credit Card and tap Manage Limits ."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
-      },
-      {
-        "type": "added",
-        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
-      },
-      {
-        "type": "added",
-        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
-      },
-      {
-        "type": "context",
-        "text": "Download App"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through MyCards:"
-      },
-      {
-        "type": "removed",
-        "text": "Visit https://mycards.hdfc.bank.in/"
-      },
-      {
-        "type": "removed",
-        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
-      },
-      {
-        "type": "removed",
-        "text": "Open the Card Control tab"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
-      },
-      {
-        "type": "removed",
-        "text": "Confirm your changes. They will be applied instantly"
-      },
-      {
-        "type": "added",
-        "text": "Visit https://mycards.hdfc.bank.in/ ."
-      },
-      {
-        "type": "added",
-        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
-      },
-      {
-        "type": "added",
-        "text": "Open the Card Control tab."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
-      },
-      {
-        "type": "added",
-        "text": "Confirm your changes. They will be applied instantly."
-      },
-      {
-        "type": "context",
-        "text": "MyCard"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through PayZapp:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in and go to MyCards > Go to MyCards"
-      },
-      {
-        "type": "removed",
-        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Open the Card Control tab"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
-      },
-      {
-        "type": "removed",
-        "text": "Confirm your changes. They will be applied instantly"
-      },
-      {
-        "type": "added",
-        "text": "Log in and go to MyCards > Go to MyCards ."
-      },
-      {
-        "type": "added",
-        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
-      },
-      {
-        "type": "added",
-        "text": "Open the Card Control tab."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
-      },
-      {
-        "type": "added",
-        "text": "Confirm your changes. They will be applied instantly."
-      },
-      {
-        "type": "context",
-        "text": "Download App"
-      },
-      {
-        "type": "context",
-        "text": "Know More"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "removed",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
-      },
-      {
-        "type": "removed",
-        "text": "Send &#34; Credit Card &#34;"
-      },
-      {
-        "type": "removed",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
-      },
-      {
-        "type": "removed",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
-      },
-      {
-        "type": "removed",
-        "text": "Enter the last four digits of your Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Your updated transaction status will be displayed"
-      },
-      {
-        "type": "added",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "added",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "added",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "added",
-        "text": "Enter the last four digits of your Credit Card."
-      },
-      {
-        "type": "added",
-        "text": "Your updated transaction status will be displayed."
-      },
-      {
-        "type": "context",
-        "text": "Chat Banking"
-      },
-      {
-        "type": "context",
-        "text": "Know More"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-paytm-business-credit-card",
-    "cardName": "Paytm Business Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-30T10:47:46.023Z",
-    "diffHunks": [
-      {
-        "type": "removed",
-        "text": "Apply for Paytm Business Credit Card Online & Enjoy Offers | HDFC Bank"
-      },
-      {
-        "type": "context",
-        "text": "Paytm Business Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Earn CashPoints on Every Spend"
       }
     ],
     "community": {
@@ -6688,102 +7852,6 @@
     }
   },
   {
-    "id": "idfc-first-bank-indigo-idfc-first-dual-credit-card",
-    "cardName": "IndiGo IDFC FIRST Dual Credit Card",
-    "issuerName": "IDFC First Bank",
-    "issuerSlug": "idfc-first-bank",
-    "officialUrl": "https://www.idfcfirst.bank.in/",
-    "productPageUrl": "https://www.idfcfirst.bank.in/credit-card/indigo-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-29T11:02:29.509Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Aadhaar number"
-      },
-      {
-        "type": "context",
-        "text": "Physical PAN Card for video KYC"
-      },
-      {
-        "type": "removed",
-        "text": "Minimum Fixed Deposit of ₹1,00,000 for ₹0 Joining fee card"
-      },
-      {
-        "type": "added",
-        "text": "Minimum Fixed Deposit of ₹50,000 for ₹0 Joining fee card"
-      },
-      {
-        "type": "context",
-        "text": "Frequently Asked Questions"
-      },
-      {
-        "type": "context",
-        "text": "Fee/FD"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "If your address has changed, please visit a nearby branch and get your address updated in the bank records or click here. Once, the address is updated, please call 180010888 to get the card dispatched to the updated address."
-      },
-      {
-        "type": "context",
-        "text": "What is unique about the IndiGo IDFC FIRST Dual Credit Card?"
-      },
-      {
-        "type": "removed",
-        "text": "The IndiGo IDFC FIRST Credit Card stands out as a unique airline co-brand travel proposition, where customers can either apply traditionally or pledge a fixed deposit of ₹1 lakh to get started.​"
-      },
-      {
-        "type": "added",
-        "text": "The IndiGo IDFC FIRST Credit Card stands out as a unique airline co-brand travel proposition, where customers can either apply traditionally or pledge a fixed deposit of ₹50k to get started.​"
-      },
-      {
-        "type": "context",
-        "text": "​"
-      },
-      {
-        "type": "context",
-        "text": "What makes this card truly unique is its dual card advantage: it combines the global acceptance of Mastercard with ZERO forex markup, alongside the convenience of RuPay for seamless UPI transactions.​"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "There are two ways in which you can own IndiGo IDFC FIRST Dual Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "1) Joining fee-based variant: Pay the joining fee of ₹4,999 &#43;GST and own the dual credit cards"
-      },
-      {
-        "type": "removed",
-        "text": "2) FD-backed variant: Pledge an FD of ₹1,00,000 and own the product at ₹0 Joining fee."
-      },
-      {
-        "type": "added",
-        "text": "2) FD-backed variant: Pledge an FD of ₹50,000 and own the product at ₹0 Joining fee."
-      },
-      {
-        "type": "context",
-        "text": "Please Note: Welcome benefits are only applicable upon joining fee payment i.e., not available for FD-backed variant of IndiGo IDFC FIRST Credit Card. The Joining fee-based variant of the IndiGo IDFC FIRST Credit Card is offered on credit check eligibility basis."
-      },
-      {
-        "type": "context",
-        "text": "From Year 2 onwards, both FD and credit-based customers will follow the same annual fee structure and enjoy the same card benefits."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
     "id": "hdfc-bank-purchase-moneyback-credit-card",
     "cardName": "Purchase MoneyBack Credit Card",
     "issuerName": "HDFC Bank",
@@ -6804,42 +7872,6 @@
       {
         "type": "context",
         "text": "Purchase MoneyBack Credit Card"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-diners-club-black-credit-card",
-    "cardName": "Diners Club Black Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-29T11:00:45.304Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card - Benefits & Rewards | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Diners Club Black Credit Card"
       }
     ],
     "community": {
@@ -6892,350 +7924,6 @@
       {
         "type": "context",
         "text": "1 Year Ago"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-phonepe-hdfc-bank-uno-credit-card",
-    "cardName": "PhonePe HDFC Bank Uno Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-28T11:28:40.184Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "PhonePe HDFC Bank Uno Credit Card | HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "PhonePe HDFC Uno Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Get 2% Reward Points on select PhonePe Categories Spends."
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-infinia-credit-card-metal-edition",
-    "cardName": "Infinia Credit Card (Metal Edition)",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-28T11:28:40.159Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Infinia Metal Credit Card - By Invite Only | HDFC Bank"
-      },
-      {
-        "type": "added",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "added",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Infinia Credit Card"
-      },
-      {
-        "type": "context",
-        "text": "Infinia Metal Credit Card"
-      },
-      {
-        "type": "ellipsis",
-        "text": "…"
-      },
-      {
-        "type": "context",
-        "text": "Choose from our range of servicing options"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through NetBanking:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in to HDFC Bank NetBanking using your Customer ID"
-      },
-      {
-        "type": "removed",
-        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits"
-      },
-      {
-        "type": "removed",
-        "text": "View your current domestic and international usage limits"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International usage"
-      },
-      {
-        "type": "removed",
-        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue"
-      },
-      {
-        "type": "removed",
-        "text": "Your card controls will be updated instantly"
-      },
-      {
-        "type": "added",
-        "text": "Log in to HDFC Bank NetBanking using your Customer ID."
-      },
-      {
-        "type": "added",
-        "text": "Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits ."
-      },
-      {
-        "type": "added",
-        "text": "View your current domestic and international usage limits."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International usage."
-      },
-      {
-        "type": "added",
-        "text": "Click Update , enter the OTP sent to your registered mobile number, and click Continue ."
-      },
-      {
-        "type": "added",
-        "text": "Your card controls will be updated instantly."
-      },
-      {
-        "type": "context",
-        "text": "Login Now"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through the HDFC Bank App:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in and go to Cards"
-      },
-      {
-        "type": "removed",
-        "text": "Select your Credit Card and tap Manage Limits"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits"
-      },
-      {
-        "type": "removed",
-        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly"
-      },
-      {
-        "type": "removed",
-        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/"
-      },
-      {
-        "type": "added",
-        "text": "Log in and go to Cards ."
-      },
-      {
-        "type": "added",
-        "text": "Select your Credit Card and tap Manage Limits ."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update transaction limits."
-      },
-      {
-        "type": "added",
-        "text": "Tap Update and enter your MPIN. Your changes will be applied instantly."
-      },
-      {
-        "type": "added",
-        "text": "For advanced card management, visit https://mycards.hdfc.bank.in/ ."
-      },
-      {
-        "type": "context",
-        "text": "Download App"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through MyCards:"
-      },
-      {
-        "type": "removed",
-        "text": "Visit https://mycards.hdfc.bank.in/"
-      },
-      {
-        "type": "removed",
-        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card"
-      },
-      {
-        "type": "removed",
-        "text": "Open the Card Control tab"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
-      },
-      {
-        "type": "removed",
-        "text": "Confirm your changes. They will be applied instantly"
-      },
-      {
-        "type": "added",
-        "text": "Visit https://mycards.hdfc.bank.in/ ."
-      },
-      {
-        "type": "added",
-        "text": "Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card."
-      },
-      {
-        "type": "added",
-        "text": "Open the Card Control tab."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
-      },
-      {
-        "type": "added",
-        "text": "Confirm your changes. They will be applied instantly."
-      },
-      {
-        "type": "context",
-        "text": "MyCard"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through PayZapp:"
-      },
-      {
-        "type": "removed",
-        "text": "Log in and go to MyCards > Go to MyCards"
-      },
-      {
-        "type": "removed",
-        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Open the Card Control tab"
-      },
-      {
-        "type": "removed",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits"
-      },
-      {
-        "type": "removed",
-        "text": "Confirm your changes. They will be applied instantly"
-      },
-      {
-        "type": "added",
-        "text": "Log in and go to MyCards > Go to MyCards ."
-      },
-      {
-        "type": "added",
-        "text": "Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card."
-      },
-      {
-        "type": "added",
-        "text": "Open the Card Control tab."
-      },
-      {
-        "type": "added",
-        "text": "Enable/disable Online, Contactless, and International transactions, or update usage limits."
-      },
-      {
-        "type": "added",
-        "text": "Confirm your changes. They will be applied instantly."
-      },
-      {
-        "type": "context",
-        "text": "Download App"
-      },
-      {
-        "type": "context",
-        "text": "Know More"
-      },
-      {
-        "type": "context",
-        "text": "To enable card controls through WhatsApp Banking:"
-      },
-      {
-        "type": "removed",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222"
-      },
-      {
-        "type": "removed",
-        "text": "Send &#34; Credit Card &#34;"
-      },
-      {
-        "type": "removed",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits"
-      },
-      {
-        "type": "removed",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number"
-      },
-      {
-        "type": "removed",
-        "text": "Enter the last four digits of your Credit Card"
-      },
-      {
-        "type": "removed",
-        "text": "Your updated transaction status will be displayed"
-      },
-      {
-        "type": "added",
-        "text": "Save HDFC Bank's official WhatsApp number 7070022222 ."
-      },
-      {
-        "type": "added",
-        "text": "Send &#34; Credit Card &#34;."
-      },
-      {
-        "type": "added",
-        "text": "Select Manage My Card , then choose Domestic / International / Enhance Limits ."
-      },
-      {
-        "type": "added",
-        "text": "Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number."
-      },
-      {
-        "type": "added",
-        "text": "Enter the last four digits of your Credit Card."
-      },
-      {
-        "type": "added",
-        "text": "Your updated transaction status will be displayed."
-      },
-      {
-        "type": "context",
-        "text": "Chat Banking"
-      },
-      {
-        "type": "context",
-        "text": "Know More"
       }
     ],
     "community": {
@@ -8720,42 +9408,6 @@
       {
         "type": "context",
         "text": "Link your Aadhaar Card to your Bank Account with ease"
-      }
-    ],
-    "community": {
-      "reddit": null,
-      "youtube": null
-    }
-  },
-  {
-    "id": "hdfc-bank-hdfc-bank-upi-rupay-credit-card",
-    "cardName": "HDFC Bank UPI RuPay Credit Card",
-    "issuerName": "HDFC Bank",
-    "issuerSlug": "hdfc-bank",
-    "officialUrl": "https://www.hdfcbank.com/",
-    "productPageUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
-    "status": "Active",
-    "detectedAt": "2026-12-23T10:02:25.819Z",
-    "diffHunks": [
-      {
-        "type": "context",
-        "text": "Apply for RuPay UPI Credit Card - Get Cashpoints on Spends |HDFC Bank"
-      },
-      {
-        "type": "removed",
-        "text": "View All About Regular Deposit"
-      },
-      {
-        "type": "removed",
-        "text": "View More About Regular Deposit"
-      },
-      {
-        "type": "context",
-        "text": "Seamless UPI payments with a virtual card"
-      },
-      {
-        "type": "context",
-        "text": "Earn CashPoints on your UPI spends"
       }
     ],
     "community": {
